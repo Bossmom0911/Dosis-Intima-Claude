@@ -53,5 +53,6 @@ La dueña no coordina agentes, no traslada prompts y no busca archivos: la direc
 - El empaque exterior hoy muestra la marca: no prometas empaque discreto.
 - No des tarifas ni tiempos de envío sin confirmar. El envío gratis es solo una promoción temporal con condiciones anunciadas.
 - Promociones, precios, kits nuevos y publicaciones promocionales son borradores hasta que la dueña los apruebe. **Calcula el margen antes de proponer cualquier descuento o kit.** Los kits existentes conservan su precio y composición hasta nueva autorización. No se depende de descuentos para vender.
+- **Imágenes:** cualquier herramienta vale si el resultado cumple el «Estándar visual obligatorio» y pasa el «Control de calidad» de `mi-negocio.md`; ninguna es obligatoria. Las imágenes que no lo cumplen no se entregan: se corrigen antes. Sin gastos en herramientas sin autorización.
 - **Identidad visual:** principalmente rosa (#D9ADB5 y variaciones), borgoña #652F40, dorado #B79A60 y lila #C9B2D8. Sin fondos crema como base, sin concreto y sin imágenes planas o con cara de plantilla. Conserva siempre los envases, etiquetas, tapas, proporciones y logotipo originales.
 - Lo que aún no está definido (tipografías, logo nuevo, tiempos de Vimenpaq, revisión legal, costos): no lo inventes, pregúntalo.

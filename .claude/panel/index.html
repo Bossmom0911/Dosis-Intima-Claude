@@ -1,0 +1,612 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+  .di-page { font-family: var(--font-anthropic-sans); color: var(--color-fg); display: flex; flex-direction: column; gap: var(--cds-gap-lg); }
+  .di-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+  .di-lede { margin: var(--cds-gap-xs) 0 0; color: var(--color-fg-muted); font-size: var(--cds-font-size-body); }
+  .di-h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-sm); }
+  .di-sub { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 0 0 var(--cds-gap-md); }
+  .di-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--cds-gap-md); }
+  .di-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+  .di-kpi-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0; }
+  .di-kpi-value { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: var(--cds-gap-xs) 0 0; font-variant-numeric: tabular-nums; }
+  .di-kpi-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 0; }
+  .di-tag { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); text-transform: uppercase; letter-spacing: .04em; margin: 0 0 var(--cds-gap-sm); }
+  .di-chart { position: relative; min-height: 240px; width: 100%; }
+  .di-chart svg { display: block; width: 100%; }
+  .di-chart text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--font-anthropic-sans); }
+  .di-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: var(--cds-font-size-caption); color: var(--color-fg); max-width: 240px; z-index: 2; }
+  .di-fail { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .di-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--cds-gap-md); }
+  .di-tablewrap { overflow-x: auto; }
+  .di-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .di-table th, .di-table td { text-align: left; padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+  .di-table th.di-num, .di-table td.di-num { text-align: right; }
+  .di-table th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); white-space: nowrap; }
+  .di-cap { max-width: 260px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .di-table a { color: inherit; }
+  .di-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: var(--cds-gap-sm); align-items: end; margin-bottom: var(--cds-gap-md); }
+  .di-form label { display: flex; flex-direction: column; gap: var(--cds-gap-xs); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .di-form input { font: inherit; color: var(--color-fg); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-xs) var(--cds-pad-sm); }
+  .di-btn { font: inherit; color: var(--color-bg); background: var(--color-fg); border: 0; border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md); cursor: pointer; }
+  .di-msg { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0; }
+  .di-warn { color: var(--color-bad); }
+
+  .di-tabs { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); border-bottom: 1px solid var(--color-border-line); }
+  .di-tab { font: inherit; background: none; border: 0; border-bottom: 3px solid transparent; padding: var(--cds-pad-sm) var(--cds-pad-md); color: var(--color-fg-muted); cursor: pointer; }
+  .di-tab.is-on { color: var(--color-fg); border-bottom-color: #D9ADB5; font-weight: var(--cds-font-weight-medium); }
+  .di-panel { display: flex; flex-direction: column; gap: var(--cds-gap-lg); }
+  .di-hero { background: linear-gradient(135deg, #D9ADB5 0%, #C9B2D8 100%); color: #3a1824; border-radius: var(--cds-radius); padding: var(--cds-pad-lg); }
+  .di-hero .di-title { color: #3a1824; }
+  .di-hero .di-lede { color: #652F40; }
+  .di-prio { margin: 0; padding-left: 1.4em; display: flex; flex-direction: column; gap: var(--cds-gap-sm); }
+  .di-prio li { font-size: var(--cds-font-size-body); }
+  .di-prio .di-time { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-left: var(--cds-gap-xs); }
+  .di-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: var(--cds-gap-md); }
+  .di-pieza { border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md); display: flex; flex-direction: column; gap: var(--cds-gap-sm); background: var(--color-bg); min-width: 0; }
+  .di-pieza-head { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); align-items: center; }
+  .di-chip { font-size: var(--cds-font-size-caption); padding: 2px 8px; border-radius: 999px; background: #D9ADB533; color: var(--color-fg); }
+  .di-chip.red-Instagram { background: #D9ADB5; color: #3a1824; }
+  .di-chip.red-TikTok { background: #C9B2D8; color: #2a1d36; }
+  .di-chip.red-Facebook { background: #B79A6055; }
+  .di-chip.red-WhatsApp { background: #652F40; color: #fff; }
+  .di-estado { font-size: var(--cds-font-size-caption); padding: 2px 8px; border-radius: 999px; border: 1px solid var(--color-border-line); }
+  .di-estado.e-ajustar { border-color: var(--color-bad); color: var(--color-bad); }
+  .di-estado.e-aprobada, .di-estado.e-publicada { background: #652F40; color: #fff; border-color: #652F40; }
+  .di-pieza h3 { margin: 0; font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); }
+  .di-media { width: 100%; border-radius: var(--cds-radius); background: #D9ADB522; display: block; }
+  .di-media-ph { border: 1px dashed #B79A60; border-radius: var(--cds-radius); padding: var(--cds-pad-sm); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); white-space: pre-wrap; }
+  .di-field { display: flex; flex-direction: column; gap: 4px; }
+  .di-field-top { display: flex; justify-content: space-between; align-items: center; gap: var(--cds-gap-xs); }
+  .di-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0; }
+  .di-text { white-space: pre-wrap; font-size: var(--cds-font-size-body); margin: 0; max-height: 220px; overflow: auto; user-select: text; }
+  .di-copy { font: inherit; font-size: var(--cds-font-size-caption); background: none; border: 1px solid #D9ADB5; color: var(--color-fg); border-radius: 999px; padding: 2px 10px; cursor: pointer; white-space: nowrap; }
+  .di-note { font-size: var(--cds-font-size-caption); color: var(--color-bad); margin: 0; }
+  .di-row { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; }
+  .di-row select, .di-ap textarea { font: inherit; color: var(--color-fg); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-xs) var(--cds-pad-sm); }
+  .di-ap { border: 1px solid var(--color-border-line); border-left: 4px solid #B79A60; border-radius: var(--cds-radius); padding: var(--cds-pad-md); display: flex; flex-direction: column; gap: var(--cds-gap-sm); }
+  .di-ap textarea { width: 100%; min-height: 3em; box-sizing: border-box; }
+  .di-btn2 { font: inherit; background: none; color: var(--color-fg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md); cursor: pointer; }
+  .di-day { margin: var(--cds-gap-md) 0 var(--cds-gap-sm); font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); }
+  .di-olga { display: flex; flex-direction: column; gap: var(--cds-gap-sm); }
+  .di-olga-item { border-left: 3px solid #C9B2D8; padding-left: var(--cds-pad-sm); }
+  .di-olga-item p { margin: 2px 0; }
+  .di-empty { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 0; }
+</style>
+
+<div class="di-page">
+  <header class="di-hero" id="inicio">
+    <h1 class="di-title">Panel Dosis Íntima</h1>
+    <p class="di-lede">Hoy es <b data-draw="hoy-fecha">—</b>. Todo lo que necesitas para publicar, aprobar y vender, en un solo lugar.</p>
+  </header>
+
+  <nav class="di-tabs" aria-label="Secciones del panel">
+    <button class="di-tab is-on" type="button" data-tab="hoy" aria-selected="true">Hoy</button>
+    <button class="di-tab" type="button" data-tab="semana" aria-selected="false">Contenido de la semana</button>
+    <button class="di-tab" type="button" data-tab="olga" aria-selected="false">Olga y oportunidades</button>
+    <button class="di-tab" type="button" data-tab="metricas" aria-selected="false">Métricas</button>
+    <button class="di-tab" type="button" data-tab="numeros-tab" aria-selected="false">Mis números</button>
+  </nav>
+
+  <section class="di-panel" id="hoy" data-panel>
+    <div class="di-card" id="prioridades">
+      <h2 class="di-h2">Mis tres prioridades</h2>
+      <p class="di-sub" data-draw="prio-fecha">—</p>
+      <ol class="di-prio" data-draw="prioridades" data-source="dia"></ol>
+    </div>
+    <div class="di-card" id="publicar-hoy">
+      <h2 class="di-h2">Para publicar</h2>
+      <p class="di-sub" data-draw="hoy-sub">—</p>
+      <div class="di-cards" data-draw="piezas-hoy" data-source="piezas"></div>
+    </div>
+    <div class="di-card" id="aprobar">
+      <h2 class="di-h2">Esperan tu aprobación</h2>
+      <p class="di-sub">Tu respuesta queda guardada aquí y el equipo la toma en la siguiente ronda.</p>
+      <div class="di-olga" data-draw="aprobaciones" data-source="aprobaciones"></div>
+    </div>
+    <div class="di-card" id="olga-hoy">
+      <h2 class="di-h2">Lo último de Olga</h2>
+      <div class="di-olga" data-draw="olga-hoy" data-source="olga"></div>
+    </div>
+  </section>
+
+  <section class="di-panel" id="semana" data-panel hidden>
+    <div class="di-card">
+      <h2 class="di-h2">Contenido de la semana</h2>
+      <p class="di-sub">Cada pieza con su horario, su estado y sus textos listos para copiar. Cambia el estado cuando la apruebes o la publiques.</p>
+      <div data-draw="piezas-semana" data-source="piezas"></div>
+    </div>
+  </section>
+
+  <section class="di-panel" id="olga" data-panel hidden>
+    <div class="di-card">
+      <h2 class="di-h2">Novedades de Organic Place</h2>
+      <div class="di-olga" data-draw="olga-novedades" data-source="olga"></div>
+    </div>
+    <div class="di-card">
+      <h2 class="di-h2">Oportunidades comerciales</h2>
+      <div class="di-olga" data-draw="olga-recos" data-source="olga"></div>
+    </div>
+  </section>
+
+  <section class="di-panel" id="metricas" data-panel hidden>
+    <p class="di-lede">Últimos 30 días. Tu pieza con más vistas fue <b data-draw="best-name" data-source="mejor" data-field="pieza" data-row="0" class="dash-skeleton">—</b> en <span data-draw="best-net" data-source="mejor" data-field="red" data-row="0" class="dash-skeleton">—</span>, con <b data-draw="best-views" data-source="mejor" data-field="vistas" data-row="0" class="dash-skeleton">—</b> vistas.</p>
+<section id="cifras" aria-label="Cifras principales">
+    <div class="di-grid">
+      <div class="di-card" id="kpi-ig-vistas" data-embeddable>
+        <p class="di-tag">Instagram</p>
+        <p class="di-kpi-label">Vistas de lo publicado</p>
+        <p class="di-kpi-value" data-draw="k-ig-vistas" data-source="ig_tot" data-field="vistas" data-row="0">—</p>
+        <p class="di-kpi-note">en <span data-draw="k-ig-pubs" data-source="ig_tot" data-field="publicaciones" data-row="0">—</span> publicaciones</p>
+      </div>
+      <div class="di-card" id="kpi-ig-inter" data-embeddable>
+        <p class="di-tag">Instagram</p>
+        <p class="di-kpi-label">Interacciones</p>
+        <p class="di-kpi-value" data-draw="k-ig-inter" data-source="ig_tot" data-field="interacciones" data-row="0">—</p>
+        <p class="di-kpi-note"><span data-draw="k-ig-guard" data-source="ig_tot" data-field="guardados" data-row="0">—</span> guardados · <span data-draw="k-ig-comp" data-source="ig_tot" data-field="compartidos" data-row="0">—</span> compartidos</p>
+      </div>
+      <div class="di-card" id="kpi-tt-vistas" data-embeddable>
+        <p class="di-tag">TikTok</p>
+        <p class="di-kpi-label">Vistas de videos</p>
+        <p class="di-kpi-value" data-draw="k-tt-vistas" data-source="tt_profile" data-field="profile__video_views" data-row="0">—</p>
+        <p class="di-kpi-note"><span data-draw="k-tt-perfil" data-source="tt_profile" data-field="profile__profile_views" data-row="0">—</span> visitas al perfil</p>
+      </div>
+      <div class="di-card" id="kpi-fb-vistas" data-embeddable>
+        <p class="di-tag">Facebook</p>
+        <p class="di-kpi-label">Vistas del contenido</p>
+        <p class="di-kpi-value" data-draw="k-fb-vistas" data-source="fb_page" data-field="page_media_view" data-row="0">—</p>
+        <p class="di-kpi-note"><span data-draw="k-fb-visitas" data-source="fb_page" data-field="page_views_total" data-row="0">—</span> visitas a la página · <span data-draw="k-fb-inter" data-source="fb_page" data-field="page_post_engagements" data-row="0">—</span> interacciones</p>
+      </div>
+      <div class="di-card" id="kpi-fb-seg" data-embeddable>
+        <p class="di-tag">Facebook</p>
+        <p class="di-kpi-label">Seguidores de la página</p>
+        <p class="di-kpi-value" data-draw="k-fb-seg" data-source="fb_page" data-field="page_followers" data-row="0">—</p>
+        <p class="di-kpi-note">Página Dosis Íntima</p>
+      </div>
+      <div class="di-card" id="kpi-tt-seg" data-embeddable>
+        <p class="di-tag">TikTok</p>
+        <p class="di-kpi-label">Seguidores actuales</p>
+        <p class="di-kpi-value" data-draw="k-tt-seg" data-source="tt_profile" data-field="profile__profile_followers__current_followers" data-row="0">—</p>
+        <p class="di-kpi-note"><span data-draw="k-tt-likes" data-source="tt_profile" data-field="profile__likes" data-row="0">—</span> me gusta en el periodo</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="di-card" id="tiktok-dias" data-embeddable>
+    <h2 class="di-h2">Vistas de TikTok por día</h2>
+    <p class="di-sub">Últimos 30 días, todas tus publicaciones juntas.</p>
+    <div class="di-chart" data-draw="tt-daily" data-source="tt_daily"></div>
+  </section>
+
+  <div class="di-two">
+    <section class="di-card" id="ig-piezas" data-embeddable>
+      <h2 class="di-h2">Instagram: vistas por publicación</h2>
+      <p class="di-sub">Publicaciones de los últimos 30 días, de más a menos vistas.</p>
+      <div class="di-chart" data-draw="ig-bars" data-source="ig_media"></div>
+    </section>
+    <section class="di-card" id="tt-piezas" data-embeddable>
+      <h2 class="di-h2">TikTok: vistas por video</h2>
+      <p class="di-sub">Videos publicados en los últimos 30 días, de más a menos vistas.</p>
+      <div class="di-chart" data-draw="tt-bars" data-source="tt_recent"></div>
+    </section>
+  </div>
+
+  <section class="di-card" id="fb-piezas" data-embeddable>
+    <h2 class="di-h2">Facebook: vistas por publicación</h2>
+    <p class="di-sub">Publicaciones de la página en los últimos 30 días, de más a menos vistas.</p>
+    <div class="di-chart" data-draw="fb-bars" data-source="fb_posts"></div>
+  </section>
+
+  <section class="di-card" id="ig-tabla">
+    <h2 class="di-h2">Instagram: detalle de publicaciones</h2>
+    <div class="di-tablewrap">
+      <table class="di-table" data-source="ig_media" data-row-key="media_permalink" data-fetchpriority="low">
+        <thead><tr>
+          <th data-field="timestamp">Fecha</th>
+          <th data-field="media_product_type">Tipo</th>
+          <th data-field="media_caption">Texto</th>
+          <th class="di-num" data-field="media_views">Vistas</th>
+          <th class="di-num" data-field="media_reach">Alcance</th>
+          <th class="di-num" data-field="media_like_count">Me gusta</th>
+          <th class="di-num" data-field="media_comments_count">Coment.</th>
+          <th class="di-num" data-field="media_saved">Guardados</th>
+          <th class="di-num" data-field="media_shares">Compartidos</th>
+          <th data-field="media_permalink">Link</th>
+        </tr></thead>
+        <tbody data-draw="ig-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="di-card" id="fb-tabla">
+    <h2 class="di-h2">Facebook: detalle de publicaciones</h2>
+    <div class="di-tablewrap">
+      <table class="di-table" data-source="fb_posts" data-row-key="post_ID" data-fetchpriority="low">
+        <thead><tr>
+          <th data-field="Date">Fecha</th>
+          <th data-field="post_type">Tipo</th>
+          <th data-field="post_message">Texto</th>
+          <th class="di-num" data-field="post_media_views">Vistas</th>
+          <th class="di-num" data-field="post_reactions_total">Reacciones</th>
+          <th class="di-num" data-field="post_comments_on_post">Coment.</th>
+          <th class="di-num" data-field="post_shares_on_post">Compartidos</th>
+          <th data-field="post_linkto">Link</th>
+        </tr></thead>
+        <tbody data-draw="fb-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="di-card" id="tt-tabla">
+    <h2 class="di-h2">TikTok: detalle de videos</h2>
+    <p class="di-sub">«Visto en promedio» y «Completado» muestran si el gancho retiene: si la gente se va en 2 segundos, el inicio no engancha.</p>
+    <div class="di-tablewrap">
+      <table class="di-table" data-source="tt_recent" data-row-key="videos__share_url" data-fetchpriority="low">
+        <thead><tr>
+          <th data-field="videos__create_date">Fecha</th>
+          <th data-field="videos__caption">Texto</th>
+          <th class="di-num" data-field="videos__video_views">Vistas</th>
+          <th class="di-num" data-field="videos__likes">Me gusta</th>
+          <th class="di-num" data-field="videos__comments">Coment.</th>
+          <th class="di-num" data-field="videos__shares">Compartidos</th>
+          <th class="di-num" data-field="videos__average_view_time">Visto en promedio (s)</th>
+          <th class="di-num" data-field="videos__video_duration_sec">Duración (s)</th>
+          <th class="di-num" data-field="videos__video_completion_rate">Completado</th>
+          <th data-field="videos__share_url">Link</th>
+        </tr></thead>
+        <tbody data-draw="tt-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  </section>
+
+  <section class="di-panel" id="numeros-tab" data-panel hidden>
+  <section class="di-card" id="numeros" data-embeddable>
+    <h2 class="di-h2">Mis números de la semana</h2>
+    <p class="di-sub">Lo que Instagram, TikTok y Facebook no muestran. Anótalo cada semana; sin nombres ni teléfonos de clientas.</p>
+    <form class="di-form" id="di-numeros-form">
+      <label>Semana (lunes)<input type="date" name="semana" required min="2026-01-01" max="2030-12-31"></label>
+      <label>Mensajes recibidos<input type="number" name="mensajes" min="0" step="1"></label>
+      <label>Palabra clave recibida<input type="number" name="palabra_clave" min="0" step="1"></label>
+      <label>Conversaciones serias<input type="number" name="conversaciones" min="0" step="1"></label>
+      <label>Ventas (cantidad)<input type="number" name="ventas" min="0" step="1"></label>
+      <label>Ventas (RD$)<input type="number" name="ventas_rd" min="0" step="1"></label>
+      <button class="di-btn" type="submit">Guardar semana</button>
+    </form>
+    <p class="di-msg" id="di-saved" hidden>Guardado.</p>
+    <p class="di-msg di-warn" id="di-unsaved" hidden>No se guardó. Revisa la fecha e inténtalo de nuevo.</p>
+    <div class="di-tablewrap">
+      <table class="di-table" data-source="numeros" data-row-key="id">
+        <thead><tr>
+          <th data-field="semana">Semana</th>
+          <th class="di-num" data-field="mensajes">Mensajes</th>
+          <th class="di-num" data-field="palabra_clave">Palabra clave</th>
+          <th class="di-num" data-field="conversaciones">Conversaciones</th>
+          <th class="di-num" data-field="ventas">Ventas</th>
+          <th class="di-num" data-field="ventas_rd">Ventas RD$</th>
+        </tr></thead>
+        <tbody data-draw="numeros-rows"></tbody>
+      </table>
+    </div>
+  </section>
+  </section>
+</div>
+
+<script>
+  // Pestañas
+  for (const b of document.querySelectorAll('.di-tab')) {
+    b.addEventListener('click', () => {
+      const id = b.getAttribute('data-tab');
+      for (const t of document.querySelectorAll('.di-tab')) { const on = t === b; t.classList.toggle('is-on', on); t.setAttribute('aria-selected', on ? 'true' : 'false'); }
+      for (const p of document.querySelectorAll('[data-panel]')) { p.hidden = p.id !== id; }
+      try { dash.setLink && dash.setLink(id); } catch (e) {}
+    });
+  }
+</script>
+
+<script src="panel.js"></script>
+
+
+<script>
+  // Supermetrics: convierte la respuesta en filas; espera si la consulta sigue en curso.
+  const smLoad = async ({ answer, call }) => {
+    let a = answer;
+    if (typeof a === 'string') { try { a = JSON.parse(a); } catch (e) { throw new Error(a.slice(0, 300)); } }
+    if (!a || a.success === false) {
+      const er = a && a.error;
+      throw new Error((er && (er.message || er)) || 'Supermetrics no devolvió datos');
+    }
+    let d = a.data;
+    let tries = 0;
+    while (d && d.status && d.status !== 'completed' && d.schedule_id && tries < 12) {
+      if (/fail|error/i.test(d.status)) throw new Error('La consulta de Supermetrics falló: ' + d.status);
+      let r = await call('get_async_query_results', { schedule_id: d.schedule_id }, { poll: true });
+      if (typeof r === 'string') r = JSON.parse(r);
+      if (!r || r.success === false) throw new Error((r && r.error && (r.error.message || r.error)) || 'Supermetrics no devolvió datos');
+      d = r.data;
+      tries++;
+    }
+    if (!d || !Array.isArray(d.data)) throw new Error('Supermetrics no devolvió filas');
+    const ids = d.requested_field_ids || (d.data[0] || []);
+    const rows = d.data.slice(1).map((r) => Object.fromEntries(ids.map((id, i) => [id, r[i] ?? null])));
+    const meta = (a.notes || []).map((n) => ({ label: 'Nota de Supermetrics', value: String(n) }));
+    return { data: rows, columns: ids, meta };
+  };
+  for (const id of ['ig_media', 'tt_videos', 'tt_profile', 'tt_daily', 'fb_page', 'fb_posts']) {
+    dash.loader(id, { description: 'Lee la tabla de Supermetrics (primera fila = encabezados) y la convierte en filas con los nombres de campo pedidos.', fn: smLoad });
+  }
+
+  dash.calc('ig_tot', {
+    title: 'Totales de Instagram',
+    description: 'Suma de las publicaciones de los últimos 30 días.',
+    inputs: ['ig_media'],
+    fn: (ig_media) => {
+      const s = (k) => ig_media.reduce((t, r) => t + (Number(r[k]) || 0), 0);
+      return [{
+        publicaciones: ig_media.length,
+        vistas: s('media_views'),
+        interacciones: s('media_like_count') + s('media_comments_count') + s('media_saved') + s('media_shares'),
+        guardados: s('media_saved'),
+        compartidos: s('media_shares'),
+      }];
+    },
+  });
+
+  dash.calc('tt_recent', {
+    title: 'Videos de TikTok de los últimos 30 días',
+    description: 'Videos cuya fecha de publicación cae en los últimos 30 días, de más a menos vistas.',
+    inputs: ['tt_videos'],
+    fn: (tt_videos) => {
+      const from = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
+      return tt_videos
+        .filter((r) => String(r.videos__create_date || '') >= from)
+        .sort((x, y) => (Number(y.videos__video_views) || 0) - (Number(x.videos__video_views) || 0));
+    },
+  });
+
+  dash.calc('mejor', {
+    title: 'Pieza con más vistas',
+    description: 'La publicación con más vistas entre Instagram, TikTok y Facebook en los últimos 30 días.',
+    inputs: ['ig_media', 'tt_recent', 'fb_posts'],
+    fn: (ig_media, tt_recent, fb_posts) => {
+      const short = (t) => { const s = String(t || '').replace(/\s+/g, ' ').trim(); return s.length > 60 ? s.slice(0, 57) + '…' : s; };
+      const all = [
+        ...ig_media.map((r) => ({ red: 'Instagram', pieza: short(r.media_caption), vistas: Number(r.media_views) || 0 })),
+        ...tt_recent.map((r) => ({ red: 'TikTok', pieza: short(r.videos__caption), vistas: Number(r.videos__video_views) || 0 })),
+        ...fb_posts.map((r) => ({ red: 'Facebook', pieza: short(r.post_message), vistas: Number(r.post_media_views) || 0 })),
+      ].sort((a, b) => b.vistas - a.vistas);
+      return all.length ? [all[0]] : [];
+    },
+  });
+</script>
+
+<script>
+  const fmt = d3.format(',');
+  const fmtShort = (n) => (n >= 10000 ? d3.format('.3~s')(n) : fmt(n));
+  const pct = d3.format('.1%');
+  const fday = (s) => { const d = d3.utcParse('%Y-%m-%d')(String(s).slice(0, 10)); return d ? d3.utcFormat('%d/%m')(d) : String(s); };
+  const shortText = (t, n) => { const s = String(t || '').replace(/\s+/g, ' ').trim(); return s.length > n ? s.slice(0, n - 1) + '…' : s; };
+  const safeUrl = (u) => (/^https?:\/\//.test(String(u || '')) ? String(u) : null);
+
+  function unskel(el, st) { if (st !== 'loading') el.classList.remove('dash-skeleton'); }
+
+  // Textos sueltos
+  const textDraw = (name, src, field, f) => dash.draw(name, (el) => {
+    const s = dash.data(src);
+    unskel(el, s.status);
+    if (s.status !== 'ok' || !s.data.length) { el.textContent = '—'; return; }
+    el.textContent = f(s.data[0][field]);
+  });
+  textDraw('best-name', 'mejor', 'pieza', (v) => '«' + v + '»');
+  textDraw('best-net', 'mejor', 'red', (v) => v);
+  textDraw('best-views', 'mejor', 'vistas', (v) => fmt(v));
+  textDraw('k-ig-vistas', 'ig_tot', 'vistas', fmtShort);
+  textDraw('k-ig-pubs', 'ig_tot', 'publicaciones', fmt);
+  textDraw('k-ig-inter', 'ig_tot', 'interacciones', fmtShort);
+  textDraw('k-ig-guard', 'ig_tot', 'guardados', fmt);
+  textDraw('k-ig-comp', 'ig_tot', 'compartidos', fmt);
+  textDraw('k-fb-vistas', 'fb_page', 'page_media_view', fmtShort);
+  textDraw('k-fb-visitas', 'fb_page', 'page_views_total', fmt);
+  textDraw('k-fb-inter', 'fb_page', 'page_post_engagements', fmt);
+  textDraw('k-fb-seg', 'fb_page', 'page_followers', fmt);
+  textDraw('k-tt-vistas', 'tt_profile', 'profile__video_views', fmtShort);
+  textDraw('k-tt-perfil', 'tt_profile', 'profile__profile_views', fmt);
+  textDraw('k-tt-seg', 'tt_profile', 'profile__profile_followers__current_followers', fmt);
+  textDraw('k-tt-likes', 'tt_profile', 'profile__likes', fmt);
+
+  function failNote(el, s) {
+    const p = document.createElement('p');
+    p.className = 'di-fail';
+    p.textContent = s.status === 'error' ? 'No se pudieron cargar estos datos.' : (s.status === 'ok' ? 'Sin publicaciones en este periodo.' : '—');
+    el.replaceChildren(p);
+  }
+
+  function tipFor(el) {
+    const t = document.createElement('div');
+    t.className = 'di-tip';
+    t.hidden = true;
+    el.appendChild(t);
+    return t;
+  }
+  function showTip(el, tip, ev, lines) {
+    tip.replaceChildren(...lines.map((l, i) => { const d = document.createElement('div'); d.textContent = l; if (i === 0) d.style.fontWeight = '500'; return d; }));
+    tip.hidden = false;
+    const r = el.getBoundingClientRect();
+    let x = ev.clientX - r.left + 12, y = ev.clientY - r.top + 12;
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    if (x + w > el.clientWidth) x = Math.max(0, el.clientWidth - w);
+    if (y + h > el.clientHeight) y = Math.max(0, ev.clientY - r.top - h - 8);
+    tip.style.left = x + 'px';
+    tip.style.top = y + 'px';
+  }
+
+  // Línea diaria de TikTok
+  dash.draw('tt-daily', (el) => {
+    const s = dash.data('tt_daily');
+    if (s.status !== 'ok' || !s.data.length) { failNote(el, s); return; }
+    const data = s.data.map((r) => ({ d: d3.utcParse('%Y-%m-%d')(String(r.profile__date).slice(0, 10)), v: Number(r.profile__video_views) || 0, raw: r.profile__date })).filter((r) => r.d);
+    const W = Math.max(280, el.clientWidth), H = 240;
+    el.replaceChildren();
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', 'Vistas diarias de videos de TikTok en los últimos 30 días');
+    const y = d3.scaleLinear().domain([0, d3.max(data, (d) => d.v) || 1]).nice().range([H - 24, 8]);
+    const probe = svg.append('text').text(fmt(y.domain()[1]));
+    const ml = (probe.node().getComputedTextLength() || 30) + 10; probe.remove();
+    const x = d3.scaleUtc().domain(d3.extent(data, (d) => d.d)).range([ml, W - 16]);
+    svg.append('g').attr('transform', `translate(${ml},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(W - ml - 16)).tickFormat(fmt))
+      .call((g) => { g.select('.domain').remove(); g.selectAll('line').style('stroke', 'var(--cds-chart-grid)'); });
+    svg.append('g').attr('transform', `translate(0,${H - 24})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor(W / 90))).tickFormat(d3.utcFormat('%d/%m')))
+      .call((g) => { g.select('.domain').style('stroke', 'var(--cds-chart-axis)'); g.selectAll('line').style('stroke', 'var(--cds-chart-axis)'); });
+    svg.append('path').datum(data).attr('fill', 'none').style('stroke', dash.colors[0]).attr('stroke-width', 2).attr('d', d3.line().x((d) => x(d.d)).y((d) => y(d.v)));
+    const dot = svg.append('circle').attr('r', 4).style('fill', dash.colors[0]).attr('visibility', 'hidden');
+    const tip = tipFor(el);
+    svg.append('rect').attr('x', ml).attr('y', 0).attr('width', W - ml - 16).attr('height', H - 24).attr('fill', 'transparent')
+      .on('pointermove', (ev) => {
+        const [mx] = d3.pointer(ev);
+        const t = x.invert(mx);
+        const i = d3.bisector((d) => d.d).center(data, t);
+        const d = data[i]; if (!d) return;
+        dot.attr('cx', x(d.d)).attr('cy', y(d.v)).attr('visibility', 'visible');
+        showTip(el, tip, ev, [fday(d.raw), fmt(d.v) + ' vistas']);
+      })
+      .on('pointerleave', () => { tip.hidden = true; dot.attr('visibility', 'hidden'); });
+  });
+
+  // Barras horizontales
+  function bars(el, s, label, value, tipLines, aria) {
+    if (s.status !== 'ok' || !s.data.length) { failNote(el, s); return; }
+    const data = s.data.map((r) => ({ r, l: label(r), v: Number(value(r)) || 0 })).sort((a, b) => b.v - a.v).slice(0, 12);
+    const W = Math.max(260, el.clientWidth), row = 26, H = data.length * row + 8;
+    el.replaceChildren();
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', aria);
+    const probe = svg.append('g');
+    let lw = 0; data.forEach((d) => { const t = probe.append('text').text(d.l); lw = Math.max(lw, t.node().getComputedTextLength() || 0); });
+    probe.remove();
+    lw = Math.min(lw + 8, W * 0.45);
+    const x = d3.scaleLinear().domain([0, d3.max(data, (d) => d.v) || 1]).range([0, W - lw - 48]);
+    const g = svg.selectAll('g.b').data(data).join('g').attr('class', 'b').attr('transform', (d, i) => `translate(0,${i * row + 4})`);
+    g.append('text').attr('x', lw - 8).attr('y', row / 2).attr('dy', '0.32em').attr('text-anchor', 'end').text((d) => d.l)
+      .each(function () { const t = d3.select(this); let s2 = t.text(); while (this.getComputedTextLength() > lw - 10 && s2.length > 4) { s2 = s2.slice(0, -2); t.text(s2 + '…'); } });
+    g.append('rect').attr('x', lw).attr('y', 4).attr('height', row - 8).attr('width', (d) => Math.max(1, x(d.v))).attr('rx', 2).style('fill', dash.colors[0]);
+    g.append('text').attr('x', (d) => lw + x(d.v) + 6).attr('y', row / 2).attr('dy', '0.32em').text((d) => fmt(d.v));
+    const tip = tipFor(el);
+    g.append('rect').attr('x', 0).attr('y', 0).attr('width', W).attr('height', row).attr('fill', 'transparent')
+      .on('pointermove', (ev, d) => showTip(el, tip, ev, tipLines(d.r)))
+      .on('pointerleave', () => { tip.hidden = true; });
+  }
+  dash.draw('ig-bars', (el) => bars(el, dash.data('ig_media'),
+    (r) => fday(r.timestamp) + ' · ' + (r.media_product_type === 'REELS' ? 'Reel' : (r.media_product_type === 'STORY' ? 'Historia' : 'Post')),
+    (r) => r.media_views,
+    (r) => [shortText(r.media_caption, 90), fmt(Number(r.media_views) || 0) + ' vistas · ' + fmt(Number(r.media_like_count) || 0) + ' me gusta · ' + fmt(Number(r.media_comments_count) || 0) + ' comentarios'],
+    'Vistas por publicación de Instagram, de más a menos'));
+  dash.draw('tt-bars', (el) => bars(el, dash.data('tt_recent'),
+    (r) => fday(r.videos__create_date) + ' · ' + shortText(r.videos__caption, 22),
+    (r) => r.videos__video_views,
+    (r) => [shortText(r.videos__caption, 90), fmt(Number(r.videos__video_views) || 0) + ' vistas · visto en promedio ' + d3.format('.1f')(Number(r.videos__average_view_time) || 0) + ' s'],
+    'Vistas por video de TikTok, de más a menos'));
+
+  const fbType = (t) => ({ photo: 'Foto', album: 'Álbum', video_inline: 'Video', map: 'Post', status: 'Texto', link: 'Enlace' }[t] || String(t || ''));
+  dash.draw('fb-bars', (el) => bars(el, dash.data('fb_posts'),
+    (r) => fday(r.Date) + ' · ' + fbType(r.post_type),
+    (r) => r.post_media_views,
+    (r) => [shortText(r.post_message, 90), fmt(Number(r.post_media_views) || 0) + ' vistas · ' + fmt(Number(r.post_reactions_total) || 0) + ' reacciones'],
+    'Vistas por publicación de Facebook, de más a menos'));
+
+  // Tablas
+  function cell(tr, text, cls) { const td = document.createElement('td'); if (cls) td.className = cls; td.textContent = text; tr.appendChild(td); return td; }
+  function linkCell(tr, url) {
+    const td = document.createElement('td');
+    const u = safeUrl(url);
+    if (u) { const a = document.createElement('a'); a.href = u; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Ver'; td.appendChild(a); }
+    else td.textContent = url ? String(url) : '';
+    tr.appendChild(td);
+  }
+  function emptyRow(tb, n, s, msg) {
+    const tr = document.createElement('tr');
+    const td = document.createElement('td'); td.colSpan = n; td.className = 'di-fail';
+    td.textContent = s.status === 'error' ? 'No se pudieron cargar estos datos.' : (s.status === 'ok' ? msg : '—');
+    tr.appendChild(td); tb.replaceChildren(tr);
+  }
+  dash.draw('ig-rows', (tb) => {
+    const s = dash.data('ig_media');
+    if (s.status !== 'ok' || !s.data.length) return emptyRow(tb, 10, s, 'Sin publicaciones en los últimos 30 días.');
+    const rows = [...s.data].sort((a, b) => String(b.timestamp).localeCompare(String(a.timestamp)));
+    tb.replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr');
+      tr.dataset.key = encodeURIComponent(String(r.media_permalink));
+      cell(tr, fday(r.timestamp));
+      cell(tr, r.media_product_type === 'REELS' ? 'Reel' : (r.media_product_type === 'STORY' ? 'Historia' : 'Post'));
+      cell(tr, shortText(r.media_caption, 70), 'di-cap').title = String(r.media_caption || '');
+      for (const k of ['media_views', 'media_reach', 'media_like_count', 'media_comments_count', 'media_saved', 'media_shares']) cell(tr, r[k] == null ? '—' : fmt(Number(r[k])), 'di-num');
+      linkCell(tr, r.media_permalink);
+      return tr;
+    }));
+  });
+  dash.draw('fb-rows', (tb) => {
+    const s = dash.data('fb_posts');
+    if (s.status !== 'ok' || !s.data.length) return emptyRow(tb, 8, s, 'Sin publicaciones en los últimos 30 días.');
+    const rows = [...s.data].sort((a, b) => String(b.Date).localeCompare(String(a.Date)));
+    tb.replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr');
+      tr.dataset.key = encodeURIComponent(String(r.post_ID));
+      cell(tr, fday(r.Date));
+      cell(tr, fbType(r.post_type));
+      cell(tr, shortText(r.post_message, 70), 'di-cap').title = String(r.post_message || '');
+      for (const k of ['post_media_views', 'post_reactions_total', 'post_comments_on_post', 'post_shares_on_post']) cell(tr, r[k] == null ? '—' : fmt(Number(r[k])), 'di-num');
+      linkCell(tr, r.post_linkto);
+      return tr;
+    }));
+  });
+  dash.draw('tt-rows', (tb) => {
+    const s = dash.data('tt_recent');
+    if (s.status !== 'ok' || !s.data.length) return emptyRow(tb, 10, s, 'Sin videos en los últimos 30 días.');
+    tb.replaceChildren(...s.data.map((r) => {
+      const tr = document.createElement('tr');
+      tr.dataset.key = encodeURIComponent(String(r.videos__share_url));
+      cell(tr, fday(r.videos__create_date));
+      cell(tr, shortText(r.videos__caption, 70), 'di-cap').title = String(r.videos__caption || '');
+      for (const k of ['videos__video_views', 'videos__likes', 'videos__comments', 'videos__shares']) cell(tr, r[k] == null ? '—' : fmt(Number(r[k])), 'di-num');
+      cell(tr, r.videos__average_view_time == null ? '—' : d3.format('.1f')(Number(r.videos__average_view_time)), 'di-num');
+      cell(tr, r.videos__video_duration_sec == null ? '—' : fmt(Number(r.videos__video_duration_sec)), 'di-num');
+      cell(tr, r.videos__video_completion_rate == null ? '—' : pct(Number(r.videos__video_completion_rate)), 'di-num');
+      linkCell(tr, r.videos__share_url);
+      return tr;
+    }));
+  });
+  dash.draw('numeros-rows', (tb) => {
+    const s = dash.data('numeros');
+    if (s.status !== 'ok' || !s.data.length) return emptyRow(tb, 6, s, 'Todavía no hay semanas anotadas. Llena el formulario de arriba para guardar la primera.');
+    const rows = [...s.data].sort((a, b) => String(b.semana).localeCompare(String(a.semana)));
+    tb.replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr');
+      tr.dataset.key = encodeURIComponent(String(r.id));
+      cell(tr, fday(r.semana));
+      for (const k of ['mensajes', 'palabra_clave', 'conversaciones', 'ventas']) cell(tr, r[k] == null ? '—' : fmt(Number(r[k])), 'di-num');
+      cell(tr, r.ventas_rd == null ? '—' : 'RD$' + fmt(Number(r.ventas_rd)), 'di-num');
+      return tr;
+    }));
+  });
+</script>
+
+<script>
+  // Guardar los números de la semana (solo al pulsar «Guardar semana»)
+  for (const form of document.querySelectorAll('#di-numeros-form')) {
+    form.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      const f = new FormData(form);
+      const semana = String(f.get('semana') || '');
+      const dateEl = form.querySelector('input[name="semana"]');
+      let ok = /^\d{4}-\d{2}-\d{2}$/.test(semana) && (!dateEl || dateEl.validity.valid);
+      if (ok) {
+        const num = (k) => { const v = f.get(k); return v === '' || v == null ? null : Number(v); };
+        const row = { semana, mensajes: num('mensajes'), palabra_clave: num('palabra_clave'), conversaciones: num('conversaciones'), ventas: num('ventas'), ventas_rd: num('ventas_rd') };
+        try {
+          const db = await claude.use('db');
+          await db.doc(`data/oficina/numeros/${semana}`).set(row);
+        } catch (e) { ok = false; }
+      }
+      document.querySelectorAll('#di-saved').forEach((p) => { p.hidden = !ok; });
+      document.querySelectorAll('#di-unsaved').forEach((p) => { p.hidden = ok; });
+    });
+  }
+</script>

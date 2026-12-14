@@ -15,9 +15,9 @@ Lee `mi-negocio.md`. Ya quedó configurado el 14/12/2026 con mi definición estr
 2. ¿A quién le vendes y qué le duele? (cómo lo dice ella con sus palabras)
 3. ¿Cuál es tu objetivo del mes, con un número?
 4. ¿De qué temas hablas?
-5. ¿Cuál es tu palabra clave y qué recibe quien la escribe?
+5. ¿Qué palabras clave usas (una por intención) y qué recibe quien escribe cada una?
 6. ¿Cuánto publicas por semana? (reels, carruseles, historias)
-7. ¿Cómo hablas, qué palabras nunca usas y cuáles son tus tres historias reales?
+7. ¿Cómo hablas, qué palabras nunca usas y qué historias reales quieres contar? (solo hechos reales; no se presiona)
 8. ¿Cuál es tu @ y qué cuentas de tu nicho admiras?
 
 Con mis respuestas, completa `mi-negocio.md` sin inventar nada; lo que no respondí queda entre corchetes. Muéstrame qué quedó vacío.

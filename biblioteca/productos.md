@@ -2,6 +2,7 @@
 
 > Mantiene: olga. Los precios y kits están en `mi-negocio.md`; aquí no se repiten para no duplicar información.
 > «Confirmado» significa que la dueña o la etiqueta lo dicen. Todo lo demás queda entre corchetes.
+> «Argumentos de venta» (14/12/2026, criterio de la dueña: beneficios cálidos, femeninos y sensoriales, sin sonar clínico ni frío). Salen solo de lo confirmado en cada ficha y de la columna C de `ingredientes.md`. Lo que va entre corchetes se completa cuando se confirme; no se publica con el corchete. Las feromonas se nombran como ingrediente y como curiosidad, nunca como promesa de atracción.
 
 ## Mía · fragancia roll-on con feromonas
 - **Confirmado:** fragancia roll-on, aroma dulce, con feromonas, inspirada en Olympéa (referencia de la dueña; ver la regla de marca sobre marcas de terceros).
@@ -9,10 +10,24 @@
 - **Pendiente:** [notas olfativas según la suplidora] · [duración en la piel] · [modo de uso según la etiqueta] · [mililitros].
 - **Argumentos posibles:** formato práctico para la cartera, el ritual de aplicarla, el aroma dulce y la curiosidad por las feromonas (ver `ingredientes.md`).
 
+### Argumentos de venta
+- **Un aroma dulce que se queda contigo:** una fragancia dulce para sentirte arreglada y oler rico, sea un día cualquiera o una noche especial.
+- **El ritual del roll-on:** un gesto pequeño y tuyo; la aplicas con calma en los puntos que tú elijas [modo de uso según la etiqueta].
+- **Te acompaña en la cartera:** el formato roll-on es práctico para llevarla contigo y retocarte cuando quieras [mililitros por confirmar].
+- **Con feromonas, para las curiosas:** parte de su encanto es la curiosidad por las feromonas y el ritual de ponértela; te contamos con honestidad qué son y qué dice la ciencia (`ingredientes.md`, columna C).
+- **Para quién es:** para la mujer que disfruta oler bien y darse un gusto, y un regalo con intención para quien quiere sorprender a una mujer especial.
+
 ## Roce Original · aceite corporal con feromonas y vitamina E
 - **Confirmado:** aceite corporal, feromonas, vitamina E, aroma dulce y suave.
 - **Rol:** experiencia sensorial.
 - **Pendiente:** [aceite base] · [modo de uso] · [mililitros].
+
+### Argumentos de venta
+- **Aroma dulce y suave sobre tu piel:** un aceite que perfuma con delicadeza, para disfrutar cómo hueles después del baño.
+- **Textura suave, piel que se siente cuidada:** con vitamina E, para ese momento de mimarte sin prisa (`ingredientes.md`, vitamina E, columna C).
+- **Un momento sensorial:** el ritual de aplicarlo con tus manos, sola o en pareja, convierte el cuidado en experiencia.
+- **Con feromonas, parte del encanto:** la curiosidad por las feromonas suma al ritual, sin promesas (`ingredientes.md`, feromonas, columna C).
+- **Por qué elegir el Original:** si te enamora un aroma dulce y suave y quieres la versión con vitamina E, es tu aceite.
 
 ## Roce Rosa Mosqueta · aceite corporal de rosa mosqueta con feromonas
 - **Confirmado:** aceite de rosa mosqueta con feromonas. La suplidora lo comercializa como afrodisíaco. Nombre provisional.
@@ -20,10 +35,27 @@
 - **Por qué cuesta RD$50 más:** solo con características verificadas (el ingrediente rosa mosqueta, [textura], [aroma]). Nunca diciendo que el Original es «menos».
 - **Pendiente:** [porcentaje de rosa mosqueta] · [modo de uso] · [mililitros].
 
+### Argumentos de venta
+- **Rosa mosqueta en un aceite que se queda en tu piel:** un aceite vegetal rico en omega 3 y 6, en el formato donde el ingrediente se queda más tiempo contigo (`ingredientes.md`, rosa mosqueta, columnas B y C).
+- **Tu ritual después del baño:** sobre la piel aún tibia, para terminar tu cuidado sintiéndola suave al tacto.
+- **Una experiencia sensorial con feromonas:** el ritual de aplicarlo, la curiosidad por las feromonas y [aroma por confirmar en mano], sin promesas de efectos. Nota: la suplidora lo comercializa como afrodisíaco; eso es un *claim* comercial de ella y no se usa como argumento ni en anuncios (Meta y TikTok restringen la «mejora sexual»).
+- **Para quién es:** para la mujer que quiere un aceite corporal con rosa mosqueta y disfruta de los rituales largos de autocuidado.
+- **Cuidado sencillo:** guárdalo bien cerrado y en un lugar fresco, y si tienes la piel sensible, pruébalo primero en una zona pequeña (`ingredientes.md`, rosa mosqueta, columna A).
+
+### Cómo elegir: Roce Rosa Mosqueta o Roce Original
+«Los dos son aceites corporales con feromonas: si te enamora el aroma dulce y suave con vitamina E, el Original es tu aceite; si quieres sumar a tu ritual la rosa mosqueta, rica en omega 3 y 6, elige la de Rosa Mosqueta.»
+
 ## Caricia Original · jabón corporal con feromonas y vitamina E
 - **Confirmado:** jabón corporal, feromonas, vitamina E, aroma dulce y suave.
 - **Rol:** producto de descubrimiento y entrada a la marca.
 - **Pendiente:** [tipo de jabón (barra o líquido)] · [peso o mililitros] · [modo de uso].
+
+### Argumentos de venta
+- **La puerta de entrada a la marca:** una forma sencilla de conocer Dosis Íntima y empezar tu ritual desde el baño.
+- **Aroma dulce y suave en la ducha:** para que el momento del baño se sienta tuyo y salgas oliendo rico.
+- **Con vitamina E:** un jabón pensado para que tu piel se sienta cuidada (`ingredientes.md`, vitamina E, columna C; como se enjuaga, no se prometen efectos).
+- **Con feromonas, el primer paso del ritual:** la curiosidad empieza en el baño, sin promesas (`ingredientes.md`, feromonas, columna C).
+- **Para quién es:** para quien quiere un detalle diario de autocuidado o un regalo pequeño y bonito.
 
 ## Caricia Rosa Mosqueta · jabón corporal de rosa mosqueta con vitamina C
 - **Confirmado:** jabón de rosa mosqueta con vitamina C. **Sin feromonas confirmadas.** Nombre provisional.
@@ -31,9 +63,34 @@
 - **Por qué cuesta RD$50 más:** solo con lo verificado. Como se enjuaga, no se prometen efectos de la vitamina C (ver `ingredientes.md`).
 - **Pendiente:** [tipo] · [peso] · [modo de uso].
 
+### Argumentos de venta
+- **Un baño que se siente fresco:** jabón de rosa mosqueta con vitamina C para empezar tu día o tu noche con una sensación limpia (`ingredientes.md`, vitamina C, columna C).
+- **El primer paso de tu ritual:** prepara tu piel en la ducha para seguir con Roce Rosa Mosqueta después.
+- **Rosa mosqueta desde la ducha:** un jabón con aceite de rosa mosqueta, un ingrediente vegetal rico en omega 3 y 6 [aroma y espuma por confirmar en mano].
+- **Para quién es:** para la mujer que prefiere un jabón sin feromonas, con rosa mosqueta y vitamina C como ingredientes.
+- Recordatorio: no se dice que ilumina, aclara ni quita manchas; no tiene feromonas confirmadas.
+
+### Cómo elegir: Caricia Rosa Mosqueta o Caricia Original
+«Las dos hacen de tu baño un momento especial: si te gusta un aroma dulce y suave con vitamina E y feromonas, el Original es para ti; si prefieres un baño fresco con rosa mosqueta y vitamina C, elige la de Rosa Mosqueta.»
+
 ## Besos · exfoliante labial
 - **Confirmado:** exfoliante (scrub) labial. **Sin feromonas confirmadas.**
 - **Pendiente:** [ingredientes] · [modo de uso y frecuencia según la etiqueta]. Una publicación anterior de Facebook decía «hidratar» y daba una frecuencia de uso sin verificar: no se repite hasta confirmarlo.
 
+### Argumentos de venta
+- **Un mimo para tus labios:** un exfoliante labial para regalarte un pequeño momento de cuidado.
+- **El ritual antes de tu labial:** un gesto rápido para preparar tus labios [modo de uso y frecuencia según la etiqueta].
+- **Un detalle coqueto para regalar:** pequeño, bonito y fácil de sumar a un regalo; también va con Mía en un kit existente (ver `mi-negocio.md`).
+- **Para quién es:** para la mujer que disfruta los detalles de su rutina de belleza [textura y sabor o aroma por confirmar en mano].
+- Recordatorio: sin feromonas confirmadas; no se dice «hidrata» ni se da frecuencia hasta confirmarlo.
+
 ## Rutina de rosa mosqueta (en evaluación)
 Caricia Rosa Mosqueta en el baño y Roce Rosa Mosqueta después. Por separado suman RD$800. La posibilidad de un dúo la evalúa `ofertas` cuando existan los costos. Hoy no tiene nombre, precio ni descuento.
+
+### Cómo recomendarla
+- **Cuándo ofrecerla:** cuando alguien escribe RUTINA o ROSA MOSQUETA, pregunta por una de las dos variantes o cuenta que busca un momento de autocuidado. Se ofrece como sugerencia, no como paquete: cada producto se compra por separado (precios en `mi-negocio.md`).
+- **Cómo contarla:** como un ritual en dos pasos. «Empiezas en la ducha con Caricia Rosa Mosqueta, un baño que se siente fresco, y después, con la piel aún tibia, te aplicas Roce Rosa Mosqueta para terminar sintiéndola suave al tacto.» (`ingredientes.md`, rosa mosqueta y vitamina C, columna C).
+- **Qué aclarar si preguntan:** el jabón no tiene feromonas confirmadas y el aceite sí; el aceite es el paso donde la rosa mosqueta se queda en la piel. Si tiene la piel sensible, que pruebe primero en una zona pequeña.
+- **Qué no decir:** que borra cicatrices, quita manchas, regenera o ilumina; ni que la rutina «funciona mejor» que la versión Original.
+- **Venta cruzada suave:** si ya compró una de las dos, en la posventa (3 a 5 días) se le puede contar cómo se complementa con la otra, sin insistir.
+- **Pendiente:** [modo de uso de ambas según la etiqueta] · [aroma de cada una en mano] · [decisión de la dueña sobre un posible dúo].

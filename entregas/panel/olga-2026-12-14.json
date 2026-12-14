@@ -1,0 +1,66 @@
+{
+  "novedades": [
+    {
+      "id": "suplidora-perfil-sin-verificar",
+      "fecha": "2026-12-14",
+      "titulo": "Perfil candidato de Organic Place sin verificar",
+      "detalle": "Candidato @organicplacerd_srl. No se pudo leer el perfil: Instagram está bloqueado en la red de la oficina y Supermetrics no tiene conectada la fuente Instagram Public Data. Las búsquedas web no encontraron Facebook, WhatsApp, sitio web, menciones ni registro de la empresa. Falta que la dueña confirme el @.",
+      "enlace": "https://www.instagram.com/organicplacerd_srl",
+      "impacto": "Sin perfil verificado no hay monitoreo ni novedades de productos; no se usa nada de la suplidora en contenido."
+    },
+    {
+      "id": "suplidora-publicaciones-no-leidas",
+      "fecha": "2026-12-14",
+      "titulo": "No se pudieron leer las publicaciones de la suplidora",
+      "detalle": "Sin acceso a Instagram ni a Instagram Public Data, hoy no hay lectura de publicaciones, lanzamientos ni precios de Organic Place. No se supone lo que publicaron.",
+      "enlace": "https://www.instagram.com/organicplacerd_srl",
+      "impacto": "El monitoreo sigue NO operativo. Para activarlo: confirmar el @, conectar Instagram Public Data en Supermetrics o permitir instagram.com, y hacer una lectura de prueba."
+    },
+    {
+      "id": "referencia-cs-organic-sin-verificar",
+      "fecha": "2026-12-14",
+      "titulo": "Referencia CS Organic sin verificar",
+      "detalle": "Candidato @csorganico. No se pudo leer el perfil y la búsqueda web no encontró qué es, de dónde es ni a qué se dedica. Sigue siendo referencia de estética y de cómo explicar ingredientes, según la dueña.",
+      "enlace": "https://www.instagram.com/csorganico",
+      "impacto": "La estratega no debe citar datos de CS Organic hasta confirmar el @; se estudia, no se copia."
+    }
+  ],
+  "recomendaciones": [
+    {
+      "id": "rutina-rosa-mosqueta",
+      "tipo": "venta cruzada",
+      "titulo": "Recomendar la rutina de rosa mosqueta en dos pasos",
+      "detalle": "Ante RUTINA o ROSA MOSQUETA, sugerir Caricia Rosa Mosqueta en la ducha y Roce Rosa Mosqueta después, sobre la piel aún tibia. Cada producto por separado; sin dúo, nombre, precio ni descuento hasta que la dueña lo apruebe. Guion en biblioteca/productos.md."
+    },
+    {
+      "id": "posventa-complemento-rosa-mosqueta",
+      "tipo": "recompra",
+      "titulo": "Posventa que presenta el producto complementario",
+      "detalle": "A los 3 a 5 días de una compra de jabón o aceite de rosa mosqueta, un solo mensaje amable que cuente cómo se complementa con el otro paso del ritual, sin insistir y respetando a quien no quiere más mensajes."
+    },
+    {
+      "id": "elegir-version-sin-desvalorizar",
+      "tipo": "contenido",
+      "titulo": "Pieza educativa: Original o Rosa Mosqueta, ¿cuál es para ti?",
+      "detalle": "Carrusel o reel del pilar Educación de producto con las frases de elección de Roce y Caricia de biblioteca/productos.md. Responde a la pregunta frecuente sobre diferencias entre versiones sin decir que una es menos. Aroma y textura de las variantes de rosa mosqueta quedan pendientes de confirmar en mano."
+    },
+    {
+      "id": "feromonas-con-honestidad",
+      "tipo": "contenido",
+      "titulo": "Qué son las feromonas y qué dice la ciencia",
+      "detalle": "Pieza del pilar Inteligencia de ingredientes basada en la columna C de biblioteca/ingredientes.md: curiosidad y ritual, sin prometer atracción. Revisar normas de Meta y TikTok antes de pautarla."
+    },
+    {
+      "id": "pedir-inci-concentraciones",
+      "tipo": "suplidora",
+      "titulo": "Pedir a Organic Place la ficha técnica de cada producto",
+      "detalle": "Lista INCI, concentración o posición de rosa mosqueta, vitaminas C y E, tipo de feromona, modo de uso y precauciones de la etiqueta, mililitros o peso y vencimiento o PAO. Desbloquea los corchetes de productos.md y nuevos argumentos de venta."
+    },
+    {
+      "id": "confirmar-perfil-suplidora",
+      "tipo": "suplidora",
+      "titulo": "Confirmar el @ de la suplidora y activar la lectura",
+      "detalle": "La dueña confirma si @organicplacerd_srl es su suplidora (o comparte el RNC de una factura). Luego se conecta Instagram Public Data en Supermetrics, se hace una lectura de prueba y solo entonces se programa la revisión de lunes, miércoles y viernes."
+    }
+  ]
+}

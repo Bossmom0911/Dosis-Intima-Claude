@@ -6,7 +6,7 @@
 ## Qué vendo
 - **Marca:** Dosis Íntima, marca dominicana de cuidado femenino, productos con feromonas y experiencias sensoriales (lanzada el 23/10/2026). Eslogan: «Una esencia deja huella». Solo en República Dominicana.
 - **Visión:** crecer más allá de las fragancias y ser una marca integral de cuidado femenino, con productos para la vida cotidiana.
-- **Suplidora:** Organic Place (República Dominicana). Perfil oficial: [@ de Organic Place por confirmar].
+- **Suplidora:** Organic Place (República Dominicana). Perfil oficial: candidato @organicplacerd_srl, sin verificar: el 14/12/2026 no se pudo leer Instagram (bloqueado desde la oficina y sin conexión «Instagram Public Data» en Supermetrics) y la búsqueda web no encontró menciones, Facebook, WhatsApp ni registro. [La dueña confirma que es su suplidora].
 
 ### Productos individuales (RD$)
 | Producto | Qué es | Precio |
@@ -26,11 +26,11 @@
 |---|---|---|
 | Dúo Besos | Mía + Besos | 750 |
 | Piel de Tentación | Mía + Caricia | 800 |
-| Dúo Sensual | Mía + Roce | 1,000 [confirmar: antes figuraba 1,050] |
+| Dúo Sensual | Mía + Roce | 1,000 |
 | Tres Deseos | Mía + Roce + Caricia | 1,200 |
 | Experiencia Dosis Íntima | Mía + Roce + Caricia + Besos | 1,400 |
 
-- Los kits llevan las versiones **Original** de Roce y Caricia [confirmar].
+- Los kits llevan las versiones **Original** de Roce y Caricia (confirmado por la dueña el 14/12/2026). Precios y kits definitivos: no volver a pedir confirmación salvo que ella comunique un cambio.
 - Las variantes de rosa mosqueta **no** entran en los kits hasta nueva autorización. Jabón + aceite de rosa mosqueta suman RD$800 por separado; un posible dúo queda en evaluación, sin nombre, precio ni descuento hasta que la dueña lo apruebe.
 
 ### Envíos
@@ -111,13 +111,16 @@ Las respuestas orientan, explican y facilitan la compra sin presionar. El seguim
 - **Estilo:** fotografía editorial de belleza, iluminación profesional, composiciones comerciales, texturas sensoriales, elementos botánicos, profundidad, jerarquía tipográfica, escenarios creativos, storytelling visual. Cada producto e ingrediente puede tener su propio universo visual dentro de la identidad.
 - **Siempre:** conservar envases, etiquetas, tapas, proporciones y logotipo originales.
 - **Avatar de la fundadora:** solo cuando aporte al concepto; conservar rasgos faciales, tono de piel y proporciones naturales; variar vestuario, peinado, expresión y escenario.
-- **Herramienta:** Gemini como herramienta visual principal **una vez comprobada su integración** [hoy la oficina no tiene conexión a Gemini: entrega prompts y referencias para usarlos allí].
+- **Herramientas:** libertad total para elegir la herramienta de cada concepto: fotografía real, IA (Gemini u otra), composición fotográfica, diseño y edición profesional. Gemini es una referencia de calidad, no una obligación. Lo que importa es el resultado. Ninguna herramienta, crédito o suscripción se contrata sin autorización de la dueña. Si no hay una herramienta conectada, la producción no se detiene: se usa otra que alcance el estándar.
+- **Estándar visual obligatorio:** imágenes llamativas, profesionales y comercialmente atractivas; estética femenina, elegante, sensual y sofisticada; fondos predominantemente rosas con variaciones creativas; profundidad, iluminación, texturas y personalidad; el producto como protagonista, con su envase y su etiqueta originales intactos; textos legibles, atractivos y bien distribuidos; elementos que comuniquen ingredientes, aromas, texturas y experiencias; creatividad distinta según el objetivo de cada pieza. Se estudian campañas profesionales de belleza y cuidado corporal, sin copiar marcas.
+- **Prohibido en imágenes:** diseños básicos, fondos planos sin intención, degradados improvisados, productos flotando, textos diminutos, espacios vacíos injustificados y estructura repetida de plantilla.
+- **Control de calidad (antes de entregar cualquier imagen):** ¿llama la atención en el feed? ¿Despierta curiosidad? ¿Transmite calidad? ¿El producto se ve atractivo? ¿Comunica su valor? ¿Se diferencia de una imagen genérica? ¿Tiene una intención comercial, educativa o emocional? ¿Respeta la identidad? ¿Da un motivo para detenerse, leer, deslizar o comprar? Si falla una, se corrige internamente antes de entregarla. El rendimiento de las imágenes se mide con las métricas reales y se usa para mejorar las siguientes.
 - **Tipografías y logo nuevo:** [por definir].
 
 ## Mi @ y referencias
 - **Mi @:** Instagram @dosis_intima · TikTok @dosis_intimard · Facebook: página «Dosis Íntima».
-- **Referencia que admiro:** CS Organic, por su estética, presentación de producto y forma de explicar ingredientes sin vender agresivamente. Se estudia, no se copia. [@ exacto por confirmar]
-- **Suplidora a seguir:** Organic Place RD [@ por confirmar].
+- **Referencia que admiro:** CS Organic, por su estética, presentación de producto y forma de explicar ingredientes sin vender agresivamente. Se estudia, no se copia. Candidato @csorganico, sin verificar: el 14/12/2026 no se pudo leer el perfil y la búsqueda web no encontró qué es, de dónde es ni a qué se dedica. [La dueña confirma el @]
+- **Suplidora a seguir:** Organic Place RD, candidato @organicplacerd_srl, sin verificar (ver `biblioteca/organic-place.md`).
 
 ## Expansión (visión, sin compras todavía)
 Jabón íntimo · desodorante íntimo · cuidado durante y después del afeitado · otras categorías compatibles. Antes de recomendar inventario: interés de la comunidad, costos, margen, demanda y recompra.

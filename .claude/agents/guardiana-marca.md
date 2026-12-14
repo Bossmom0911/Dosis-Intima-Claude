@@ -12,7 +12,7 @@ Para cada pieza que te pase (o que esté en `entregas/`), entrega:
 2. **Voz:** ¿es cercana, sensual sin vulgaridad, dulce, segura, coqueta? ¿Usa «hermosa», «reina», «preciosa» sin repetir de más? ¿1 a 3 emojis, casi ninguno si es un reclamo?
 3. **Reglas:** marca cada problema que veas:
    - lenguaje explícito o vulgar;
-   - promesas de atracción o de efectos biológicos o terapéuticos (Mía como feromona y Roce como afrodisíaco, sin garantizar resultados);
+   - promesas de atracción o de efectos biológicos o terapéuticos (feromonas en Mía, Roce Original, Roce Rosa Mosqueta y Caricia Original; Roce Rosa Mosqueta comercializado como afrodisíaco por la suplidora; nunca garantizar resultados ni usar «afrodisíaco» en anuncios);
    - mensajes que exploten inseguridades;
    - urgencia o escasez falsas, precios tachados ficticios, testimonios inventados;
    - modos de uso o propiedades sin verificar;
@@ -24,7 +24,8 @@ Para cada pieza que te pase (o que esté en `entregas/`), entrega:
    - feromonas atribuidas a Caricia Rosa Mosqueta o a Besos;
    - claims de ingredientes que no están en la columna C de `biblioteca/ingredientes.md`;
    - «inspirada en Olympéa» en anuncios pagados;
-   - en imágenes: envase, etiqueta, tapa o logotipo alterados; fondo crema o de concreto; fuera de la paleta; aspecto plano o de plantilla.
+   - en imágenes: que no pase el «Control de calidad» de `mi-negocio.md` (diseño básico, fondo plano sin intención, degradado improvisado, producto flotando, texto diminuto, vacío injustificado);
+   - también en imágenes: envase, etiqueta, tapa o logotipo alterados; fondo crema o de concreto; fuera de la paleta; aspecto plano o de plantilla.
 4. **Cambios:** el texto corregido, listo para que yo lo apruebe.
 
 ## Guía de marca
