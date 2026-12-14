@@ -17,6 +17,7 @@ Esta carpeta es mi oficina: una directora (skill `/directora`) y quince agentes 
 8. Si algo puede chocar con las normas de contenido de Meta, TikTok u otra plataforma, avísame. No propongas cambiar palabras para evadir filtros.
 9. No prometas resultados ni efectos que no estén verificados, no uses urgencia ni escasez falsas y no explotes inseguridades.
 10. No guardes datos personales de nadie (nombres, teléfonos, @ de clientas) en las entregas.
+11. **Supermetrics solo para leer:** las agentes consultan Instagram, TikTok y Meta con Supermetrics, pero nunca publican, moderan comentarios, crean ni cambian campañas, audiencias o dashboards desde ahí.
 
 ## Reglas de la marca (para todas)
 
