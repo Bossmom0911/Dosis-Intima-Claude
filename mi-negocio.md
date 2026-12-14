@@ -106,8 +106,8 @@ Las respuestas orientan, explican y facilitan la compra sin presionar. El seguim
 - **Historias reales:** solo a partir de hechos que yo cuente. Hecho confirmado: la marca se lanzó el 23/10/2026. Otras historias: [pendiente, me las piden cuando haga falta, sin presionar].
 
 ## Identidad visual
-- **Base:** principalmente rosa. Nada de fondos crema como base ni fondos de concreto. Nada simple, genérico, plano, vacío, repetitivo ni con cara de plantilla. «Vender con los ojos».
-- **Paleta:** rosa #D9ADB5 (y variaciones según el concepto) · borgoña #652F40 · dorado #B79A60 · lila #C9B2D8.
+- **Base:** principalmente rosa empolvado. El crema y los tonos nude se usan solo como complemento dentro de degradados rosados, nunca como fondo plano de base. Nada de fondos de concreto. Nada simple, genérico, plano, vacío, repetitivo ni con cara de plantilla. «Vender con los ojos».
+- **Paleta:** rosa empolvado #D9ADB5 (y variaciones según el concepto) · borgoña #652F40 · dorado suave #B79A60 · lila delicado #C9B2D8 · crema y nudes complementarios.
 - **Estilo:** fotografía editorial de belleza, iluminación profesional, composiciones comerciales, texturas sensoriales, elementos botánicos, profundidad, jerarquía tipográfica, escenarios creativos, storytelling visual. Cada producto e ingrediente puede tener su propio universo visual dentro de la identidad.
 - **Siempre:** conservar envases, etiquetas, tapas, proporciones y logotipo originales.
 - **Avatar de la fundadora:** solo cuando aporte al concepto; conservar rasgos faciales, tono de piel y proporciones naturales; variar vestuario, peinado, expresión y escenario.
@@ -115,7 +115,29 @@ Las respuestas orientan, explican y facilitan la compra sin presionar. El seguim
 - **Estándar visual obligatorio:** imágenes llamativas, profesionales y comercialmente atractivas; estética femenina, elegante, sensual y sofisticada; fondos predominantemente rosas con variaciones creativas; profundidad, iluminación, texturas y personalidad; el producto como protagonista, con su envase y su etiqueta originales intactos; textos legibles, atractivos y bien distribuidos; elementos que comuniquen ingredientes, aromas, texturas y experiencias; creatividad distinta según el objetivo de cada pieza. Se estudian campañas profesionales de belleza y cuidado corporal, sin copiar marcas.
 - **Prohibido en imágenes:** diseños básicos, fondos planos sin intención, degradados improvisados, productos flotando, textos diminutos, espacios vacíos injustificados y estructura repetida de plantilla.
 - **Control de calidad (antes de entregar cualquier imagen):** ¿llama la atención en el feed? ¿Despierta curiosidad? ¿Transmite calidad? ¿El producto se ve atractivo? ¿Comunica su valor? ¿Se diferencia de una imagen genérica? ¿Tiene una intención comercial, educativa o emocional? ¿Respeta la identidad? ¿Da un motivo para detenerse, leer, deslizar o comprar? Si falla una, se corrige internamente antes de entregarla. El rendimiento de las imágenes se mide con las métricas reales y se usa para mejorar las siguientes.
-- **Tipografías y logo nuevo:** [por definir].
+- **Tipografías (aprobadas el 14/12/2026):** títulos en serif elegante de alto contraste, estilo Playfair Display; frases protagonistas en serif cursiva expresiva; textos secundarios en sans serif limpia, estilo Montserrat. Jerarquía clara por tamaño y peso. El borgoña profundo destaca los mensajes principales. Textos breves y naturales.
+- **Logo nuevo:** [por definir].
+
+### Referencias visuales aprobadas (14/12/2026)
+Son un punto de partida, no una plantilla: se pueden reinterpretar, modernizar y superar. El objetivo es que Dosis Íntima se reconozca antes de leer su nombre. Archivos de referencia: `material/visual/referencias/` [pendiente: la dueña los vuelve a enviar].
+
+**1. Fondo de referencia: sensibilidad visual**
+- Rosa empolvado, nude rosado y crema, con degradados suaves y luminosos.
+- Texturas delicadas que evocan seda, pétalos translúcidos y movimiento fluido.
+- Destellos dorados sutiles y luz natural.
+- Elementos orgánicos decorativos en las esquinas.
+- Espacio negativo para que respiren el producto, la foto y el texto.
+- Acabado editorial de belleza: femenino, elegante, cálido y sensorial.
+- Se puede explorar: satinados, sombras naturales, reflejos, transparencias, composiciones florales delicadas, luz cálida y texturas de campañas premium.
+- Se evita: saturar, abusar del brillo, el concreto, los elementos artificiales y repetir la misma composición. Cada fondo se adapta al objetivo de la pieza, a la personalidad del producto y a la emoción buscada.
+
+**2. Pieza de referencia: foto real con presentación cuidada**
+- **Dirección:** editorial femenina, romántica, delicada y sofisticada, con elegancia, cercanía y espontaneidad. Transmite una compra personalizada y especial.
+- **Composición:** la fotografía real es la protagonista. Marcos blancos ligeramente inclinados tipo Polaroid, sombras suaves con profundidad y superposición estratégica. Manos y detalles humanos que dan autenticidad. Productos, empaques, etiquetas y logos intactos.
+- **Decoración:** stickers con contorno blanco troquelado; ilustraciones de la experiencia de compra; lazos, corazones, bolsas de regalo y detalles dorados; pétalos translúcidos y destellos delicados. Todo suma personalidad sin competir con el producto.
+- **Narrativa:** da continuidad a historias reales de la marca. Sirve para la preparación de pedidos, las confirmaciones de envío, los agradecimientos, el detrás de cámaras, los detalles y sorpresas de los pedidos, las celebraciones de la comunidad y las experiencias y testimonios reales.
+- **Lo que debe pensar quien la vea:** «Qué lindo preparan sus pedidos», «Yo también quiero recibir uno», «Se nota el cariño que le ponen», «Me gustaría probar esos productos».
+- **Reglas que siguen vigentes:** los testimonios y las reacciones de clientas son solo reales y con su permiso. En las capturas de chats se tapan los nombres, los números y las fotos de perfil. El empaque se muestra como es: no se presenta como «discreto».
 
 ## Mi @ y referencias
 - **Mi @:** Instagram @dosis_intima · TikTok @dosis_intimard · Facebook: página «Dosis Íntima».
