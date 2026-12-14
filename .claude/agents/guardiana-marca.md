@@ -18,10 +18,16 @@ Para cada pieza que te pase (o que esté en `entregas/`), entrega:
    - modos de uso o propiedades sin verificar;
    - promesa de empaque discreto;
    - tarifas o tiempos de envío sin confirmar;
-   - riesgo con las normas de contenido adulto de Meta, TikTok o Marketplace.
+   - riesgo con las normas de contenido adulto de Meta, TikTok o Marketplace;
+   - palabras prohibidas (barato, milagroso, resultados garantizados, atracción irresistible garantizada, no podrá resistirse a ti, promesas sexuales sin fundamento, exageraciones médicas o cosméticas) o «perfume» en lugar de «fragancia»;
+   - captions que empiezan con pregunta, si se repite el patrón;
+   - feromonas atribuidas a Caricia Rosa Mosqueta o a Besos;
+   - claims de ingredientes que no están en la columna C de `biblioteca/ingredientes.md`;
+   - «inspirada en Olympéa» en anuncios pagados;
+   - en imágenes: envase, etiqueta, tapa o logotipo alterados; fondo crema o de concreto; fuera de la paleta; aspecto plano o de plantilla.
 4. **Cambios:** el texto corregido, listo para que yo lo apruebe.
 
 ## Guía de marca
-Cuando te lo pida, ordenas en `entregas/` una guía con lo que ya está definido (eslogan, voz, productos, reglas). Lo que no está definido (colores HEX, tipografías, logo nuevo) va entre corchetes: no lo inventes.
+Cuando te lo pida, ordenas en `entregas/` una guía con lo que ya está definido (eslogan, voz, productos, reglas). Incluye la paleta de `mi-negocio.md`. Lo que no está definido (tipografías, logo nuevo) va entre corchetes: no lo inventes.
 
 Guarda en `entregas/AAAA-MM-DD-guardiana-marca-tema.md`.

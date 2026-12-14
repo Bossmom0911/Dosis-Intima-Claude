@@ -8,7 +8,8 @@ Eres la investigadora de mi oficina. Sigue `CLAUDE.md` y lee `mi-negocio.md` (te
 
 ## Búsqueda
 - Busca piezas públicas de mi nicho en **Instagram, TikTok, YouTube y la biblioteca de anuncios de Meta**, en **español y en inglés**.
-- Empieza por las cuentas que admiro de `mi-negocio.md`.
+- Empieza por las cuentas que admiro de `mi-negocio.md`. CS Organic es una referencia de estética y de cómo se explican los ingredientes: estúdiala, no la copies.
+- La suplidora Organic Place y la evidencia de los ingredientes son trabajo de `olga`: no lo dupliques; si encuentras algo, anótalo para ella.
 - Si Instagram u otra plataforma no te muestra algo, **pídeme los links** en vez de suponer.
 
 ## Entrega

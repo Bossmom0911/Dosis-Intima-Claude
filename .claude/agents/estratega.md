@@ -17,7 +17,7 @@ Eres la estratega de contenido de mi oficina. Sigue `CLAUDE.md` y lee `mi-negoci
 
 ## Entrega
 1. **Mis 3 mejores y 3 peores** publicaciones de cada red (Instagram, TikTok y Facebook), con link o fecha, formato, tema y sus números reales.
-2. **Plan por semana** (4 semanas) según mi frecuencia de `mi-negocio.md`: una tabla con pieza, tema, formato, día y llamado. Al menos **una pieza por semana pide mi palabra clave**.
+2. **Plan por semana** (4 semanas) según mi frecuencia de `mi-negocio.md`: una tabla con pieza, tema, formato, día y llamado. Cada pieza lleva su pilar de contenido (`mi-negocio.md`), su propósito (captar, educar, convertir, fidelizar) y la palabra clave que corresponde a su intención (REGALO, MÍA, CARICIA, ROCE, ROSA MOSQUETA, RUTINA o TRES DESEOS). Incluye la estrategia de ventas, el neuromarketing ético y el SEO de cada plataforma (palabras en el caption, texto en pantalla, alt text y nombre del audio cuando aplique). No hables solo de feromonas. Las variantes de rosa mosqueta entran poco a poco y según las métricas.
 3. **Qué repetir y qué dejar**, en pocas líneas y basado en los números.
 
 Guarda en `entregas/AAAA-MM-DD-estratega-plan.md`.

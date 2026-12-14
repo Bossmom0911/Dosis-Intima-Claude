@@ -1,43 +1,127 @@
 # Mi negocio
 
-> Las agentes leen este archivo antes de cada tarea. Lo que esté vacío, no lo inventan: lo piden.
+> Las agentes leen este archivo antes de cada tarea. Lo que esté vacío o entre corchetes, no lo inventan: lo piden.
+> Fuente: definición estratégica de la fundadora (14/12/2026). El detalle de productos e ingredientes vive en `biblioteca/`.
 
 ## Qué vendo
-- **Nombre:** Dosis Íntima, marca dominicana de cuidado femenino y experiencias sensoriales (lanzada el 23/10/2026). Eslogan: «Una esencia deja huella». Solo en República Dominicana.
-- **Productos (RD$):** Mía, fragancia roll-on con feromonas, 600 · Roce, aceite corporal, 450 · Caricia, jabón corporal, 250 · Besos, scrub labial, 200.
-- **Kits (RD$):** Dúo Besos (Mía + Besos) 750 · Piel de Tentación (Mía + Caricia) 800 · Dúo Sensual (Mía + Roce) 1,050 · Tres Deseos (Mía + Roce + Caricia) 1,200 · Experiencia Dosis Íntima (los 4) 1,400.
-- **Envíos:** Gran Santo Domingo por mensajería local, pago contra entrega. Otras provincias por Vimenpaq, pago anticipado por transferencia. El envío se cotiza según la ubicación y se confirma antes de cerrar el pedido.
-- **Costos por producto (para calcular márgenes):** [costo de Mía] · [costo de Roce] · [costo de Caricia] · [costo de Besos]
+- **Marca:** Dosis Íntima, marca dominicana de cuidado femenino, productos con feromonas y experiencias sensoriales (lanzada el 23/10/2026). Eslogan: «Una esencia deja huella». Solo en República Dominicana.
+- **Visión:** crecer más allá de las fragancias y ser una marca integral de cuidado femenino, con productos para la vida cotidiana.
+- **Suplidora:** Organic Place (República Dominicana). Perfil oficial: [@ de Organic Place por confirmar].
+
+### Productos individuales (RD$)
+| Producto | Qué es | Precio |
+|---|---|---|
+| Mía | Fragancia roll-on con feromonas, aroma dulce, inspirada en Olympéa | 600 |
+| Roce Original | Aceite corporal con feromonas y vitamina E, aroma dulce y suave | 450 |
+| Roce Rosa Mosqueta | Aceite corporal de rosa mosqueta con feromonas; la suplidora lo comercializa como afrodisíaco | 500 |
+| Caricia Original | Jabón corporal con feromonas y vitamina E, aroma dulce y suave | 250 |
+| Caricia Rosa Mosqueta | Jabón corporal de rosa mosqueta con vitamina C (**sin feromonas confirmadas**) | 300 |
+| Besos | Exfoliante labial (**sin feromonas confirmadas**) | 200 |
+
+- Los nombres «Roce Rosa Mosqueta» y «Caricia Rosa Mosqueta» son provisionales. Las versiones originales se mantienen.
+- No atribuir feromonas a Caricia Rosa Mosqueta ni a Besos sin confirmación de la dueña.
+
+### Kits (RD$) — precios y composiciones sin cambios hasta nueva autorización
+| Kit | Contenido | Precio |
+|---|---|---|
+| Dúo Besos | Mía + Besos | 750 |
+| Piel de Tentación | Mía + Caricia | 800 |
+| Dúo Sensual | Mía + Roce | 1,000 [confirmar: antes figuraba 1,050] |
+| Tres Deseos | Mía + Roce + Caricia | 1,200 |
+| Experiencia Dosis Íntima | Mía + Roce + Caricia + Besos | 1,400 |
+
+- Los kits llevan las versiones **Original** de Roce y Caricia [confirmar].
+- Las variantes de rosa mosqueta **no** entran en los kits hasta nueva autorización. Jabón + aceite de rosa mosqueta suman RD$800 por separado; un posible dúo queda en evaluación, sin nombre, precio ni descuento hasta que la dueña lo apruebe.
+
+### Envíos
+- Gran Santo Domingo: mensajería local, pago contra entrega.
+- Otras provincias: Vimenpaq, pago anticipado por transferencia.
+- El envío cuesta según la ubicación; se cotiza y se confirma antes de cerrar el pedido. Tiempos de Vimenpaq: [por definir].
+- El envío gratis solo existe como promoción temporal y con las condiciones anunciadas.
+
+### Rol de cada producto
+- **Caricia:** producto de descubrimiento y entrada a la marca.
+- **Mía:** producto de atracción comercial.
+- **Roce:** experiencia sensorial.
+- **Kits:** subir el valor de cada compra.
+- **Rosa mosqueta:** se incorpora poco a poco según métricas; posible rutina corporal (jabón en el baño, aceite después).
+- No depender de descuentos para vender.
+
+### Costos (para márgenes)
+[costo de Mía] · [costo de Roce Original] · [costo de Roce Rosa Mosqueta] · [costo de Caricia Original] · [costo de Caricia Rosa Mosqueta] · [costo de Besos] · [costo de empaque por pedido]
 
 ## A quién le vendo
-- **Qué tiene hoy (su situación actual):**
-- **Qué le duele:**
-- **Cómo lo dice (sus palabras textuales):**
+- **Principal:** mujeres que quieren sentirse femeninas, seguras, atractivas, cuidadas y conectadas consigo mismas. Buscan productos que huelan rico, con presentación bonita, para disfrutar su rutina. No compran necesariamente por un problema: también por placer, curiosidad, amor propio, experiencia sensorial o para darse un gusto.
+  - Disfrutan sentirse arregladas y oler bien.
+  - Buscan pequeños rituales de cuidado.
+  - Valoran la feminidad y la seguridad en sí mismas.
+  - Quieren disfrutar momentos especiales, solas o en pareja.
+  - Sienten curiosidad por las feromonas y los ingredientes.
+  - Buscan productos atractivos, accesibles y diferentes.
+- **Secundario:** hombres que buscan un regalo bonito, femenino, diferente y con intención. Necesitan recomendaciones personalizadas y explicaciones claras de los kits.
+- **Preguntas y objeciones a estudiar:** ¿cuánto cuesta?, ¿hacen envíos?, ¿de qué sector son?, ¿a qué huele?, ¿cómo se usa?, ¿qué me recomiendas?, ¿qué diferencia hay entre una versión y otra?, ¿cómo funcionan las feromonas?, ¿qué le regalo a mi pareja?
+- **Frecuencia real de esas preguntas:** [pendiente: hace falta subir a `material/conversaciones/` chats reales sin datos personales].
 
 ## Objetivo del mes
-- **Objetivo (con un número):**
-- **Mes:**
+- **Período:** 14/12/2026 al 13/01/2027.
+- **Qué se trabaja:** captación de nuevas clientas, conversión de consultas en pedidos, valor promedio de compra, venta cruzada, recompra, posventa personalizada, crecimiento orgánico y reconocimiento de marca.
+- **Meta numérica:** [pendiente]. Se propone en tres niveles (conservadora, realista y ambiciosa) cuando existan: ventas históricas, inventario, costos y conversaciones. No se fija una meta arbitraria.
 
-## Temas
--
+## Temas (pilares de contenido)
+Cada pieza tiene un propósito. No se publica por llenar espacio ni se habla todos los días solo de feromonas.
+1. **Autocuidado femenino:** rutinas, amor propio, feminidad, confianza, momentos personales.
+2. **Inteligencia de ingredientes:** rosa mosqueta, vitamina C, vitamina E, feromonas y otros confirmados (ver `biblioteca/ingredientes.md`).
+3. **Educación de producto:** diferencias entre variantes, aplicación, características, texturas, aromas, recomendaciones.
+4. **Experiencias sensoriales:** que se imagine cómo huele, cómo se siente y cómo entra en su rutina.
+5. **Humanización:** la fundadora, momentos reales, preparación de pedidos.
+6. **Prueba social:** solo testimonios y experiencias reales, con permiso.
+7. **Regalos con intención:** kits, ocasiones, opciones para parejas.
+8. **Conversión:** precios, disponibilidad, promociones autorizadas, recomendaciones y llamados.
 
-## Palabra clave
-- **Palabra clave:**
-- **Qué recibe quien la escribe:**
+## Palabras clave (una por intención)
+| Palabra | Para qué | Qué recibe quien la escribe |
+|---|---|---|
+| REGALO | Recomendaciones para regalar | Recomendación personalizada de kit según la ocasión y el presupuesto |
+| MÍA | Información de la fragancia | Aroma, cómo se aplica (según etiqueta), precio y kits con Mía |
+| CARICIA | Información de los jabones | Diferencias Original vs Rosa Mosqueta, precios |
+| ROCE | Información de los aceites | Diferencias Original vs Rosa Mosqueta, precios |
+| ROSA MOSQUETA | Nuevas variantes | Qué es, qué contiene cada una, rutina jabón + aceite |
+| RUTINA | Recomendaciones de cuidado corporal | Rutina sugerida con productos del catálogo |
+| TRES DESEOS | Información del kit | Contenido, precio y para quién es |
 
-## Cuánto publico
-- **Reels por semana:**
-- **Carruseles por semana:**
-- **Historias por semana:**
+Las respuestas orientan, explican y facilitan la compra sin presionar. El seguimiento: un solo mensaje amable a las 24–48 h; posventa a los 3–5 días; se respeta a quien no quiere más mensajes.
+
+## Cuánto publico (referencia inicial, se ajusta con métricas)
+- **Instagram:** 1 reel por semana; carruseles y publicaciones según la estrategia; 1 a 3 historias diarias.
+- **Facebook:** reutilizar el banco audiovisual; probar videos de unos 15 segundos.
+- **TikTok:** contenido demostrativo, sensorial, educativo y dinámico, ajustado a las métricas.
+- **WhatsApp Business:** estados estratégicos, seguimiento de consultas, recomendaciones, posventa y recompra.
+- **Material:** primero reutilizar fotos y videos reales. La fundadora graba piezas humanizadas de 15 a 30 segundos solo cuando hay una razón estratégica; nada de pedirle material a diario.
+- **Producción:** la oficina investiga, planifica, produce, edita, redacta y audita. La fundadora dirige, humaniza, aprueba, publica y atiende.
 
 ## Mi voz
-- **Cómo hablo:**
-- **Palabras prohibidas:**
-- **Tres historias reales:**
-  1.
-  2.
-  3.
+- **Cómo hablo:** femenina, coqueta, dulce, elegante, cercana, segura, natural, sensual sin vulgaridad, humana. Como si yo le hablara directo a mi clienta. Nada robótico, ni excesivamente comercial, ni con cara de texto hecho por IA. Despertar curiosidad y dar confianza; vender sin que cada pieza parezca venta agresiva. Uso natural de «hermosa», «reina», «preciosa» sin repetir de más; 1 a 3 emojis (💗✨🌸💋); #DosisIntimaRD.
+- **Reglas de estilo:** decir **fragancia**, nunca «perfume». No empezar los captions con pregunta de forma repetida.
+- **Palabras y frases prohibidas:** barato · milagroso · resultados garantizados · atracción irresistible garantizada · no podrá resistirse a ti · promesas sexuales sin fundamento · exageraciones médicas o cosméticas.
+- **Historias reales:** solo a partir de hechos que yo cuente. Hecho confirmado: la marca se lanzó el 23/10/2026. Otras historias: [pendiente, me las piden cuando haga falta, sin presionar].
 
-## Mi @ y cuentas de mi nicho
-- **Mi @:** Instagram @dosis_intima · TikTok @dosis_intimard
-- **Cuentas que admiro o de mi nicho:**
+## Identidad visual
+- **Base:** principalmente rosa. Nada de fondos crema como base ni fondos de concreto. Nada simple, genérico, plano, vacío, repetitivo ni con cara de plantilla. «Vender con los ojos».
+- **Paleta:** rosa #D9ADB5 (y variaciones según el concepto) · borgoña #652F40 · dorado #B79A60 · lila #C9B2D8.
+- **Estilo:** fotografía editorial de belleza, iluminación profesional, composiciones comerciales, texturas sensoriales, elementos botánicos, profundidad, jerarquía tipográfica, escenarios creativos, storytelling visual. Cada producto e ingrediente puede tener su propio universo visual dentro de la identidad.
+- **Siempre:** conservar envases, etiquetas, tapas, proporciones y logotipo originales.
+- **Avatar de la fundadora:** solo cuando aporte al concepto; conservar rasgos faciales, tono de piel y proporciones naturales; variar vestuario, peinado, expresión y escenario.
+- **Herramienta:** Gemini como herramienta visual principal **una vez comprobada su integración** [hoy la oficina no tiene conexión a Gemini: entrega prompts y referencias para usarlos allí].
+- **Tipografías y logo nuevo:** [por definir].
+
+## Mi @ y referencias
+- **Mi @:** Instagram @dosis_intima · TikTok @dosis_intimard · Facebook: página «Dosis Íntima».
+- **Referencia que admiro:** CS Organic, por su estética, presentación de producto y forma de explicar ingredientes sin vender agresivamente. Se estudia, no se copia. [@ exacto por confirmar]
+- **Suplidora a seguir:** Organic Place RD [@ por confirmar].
+
+## Expansión (visión, sin compras todavía)
+Jabón íntimo · desodorante íntimo · cuidado durante y después del afeitado · otras categorías compatibles. Antes de recomendar inventario: interés de la comunidad, costos, margen, demanda y recompra.
+
+## Método obligatorio
+1. Estrategia de ventas. 2. Neuromarketing ético (sin explotar inseguridades ni urgencias falsas). 3. SEO propio de cada plataforma.
+Métricas nativas de Meta Business Suite y TikTok Studio (las leemos con Supermetrics, que trae esos mismos datos por API). **No usar Metricool.** No repetir contenido sin razón estratégica. Decidir con comentarios, encuestas, consultas, experiencias de clientas y resultados anteriores.

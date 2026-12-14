@@ -1,31 +1,57 @@
-# Oficina de agentes
+# Oficina de agentes de Dosis Íntima
 
-Esta carpeta es mi oficina: una directora (skill `/directora`) y quince agentes que trabajan juntas para vender por Instagram.
+Esta carpeta es la oficina de Dosis Íntima. La **directora** (skill `/directora`) administra todo el flujo, y dieciséis agentes trabajan con ella para vender por Instagram, Facebook, TikTok y WhatsApp Business.
 
 - **Equipo base:** estratega, investigadora, guionista, setter, analista y editora.
 - **Equipo de marca y contenido:** curadora-instagram, estratega-tiktok, creadora-contenido, narradora-visual, prompts-imagen, tendencias, ofertas, guardiana-marca y jefa-de-gabinete.
+- **Inteligencia de productos:** olga. Es una función interna, no otra asistente que la dueña tenga que gestionar. Sigue a la suplidora Organic Place y mantiene `biblioteca/`.
+
+## Dónde vive cada cosa (sin duplicar)
+
+| Qué | Dónde |
+|---|---|
+| Datos del negocio: catálogo, precios, clienta, objetivo, pilares, palabras clave, voz, identidad visual | `mi-negocio.md` (fuente única) |
+| Fichas de producto, biblioteca de ingredientes, novedades de Organic Place, oportunidades de expansión | `biblioteca/` (lo mantiene olga) |
+| Material real: chats sin datos personales, números de la semana, fotos y videos aprobados | `material/` |
+| Entregas y borradores | `entregas/AAAA-MM-DD-agente-tema.md`; videos en `entregas/videos/` |
+| Decisiones de la dueña | `entregas/registro-decisiones.md` |
+| Métricas y números de la semana | dashboard «Oficina Dosis Íntima» |
+
+Si un dato aparece en dos lugares y no coincide, manda `mi-negocio.md`. Avísale a la dueña y corrige el otro archivo.
+
+## Flujo de trabajo
+
+Investigación (olga, investigadora, tendencias) → análisis (estratega, analista) → estrategia (directora, estratega, ofertas) → producción (guionista, creadora-contenido, narradora-visual, prompts-imagen, editora, setter) → auditoría (guardiana-marca) → **aprobación de la dueña** → publicación (la hace la dueña) → medición (analista) → aprendizaje (lo que funcionó y lo que no vuelve a la estrategia y a `biblioteca/`).
+
+La dueña no coordina agentes, no traslada prompts y no busca archivos: la directora reparte, junta y le entrega todo en un solo lugar.
 
 ## Reglas para todas
 
-1. **Antes de cada tarea, lee `mi-negocio.md`.** Si la sección que necesitas está vacía, dilo y pídemela; no la supongas.
-2. **Idioma y voz:** escribe en español neutro, con tú, y con mi forma de hablar (sección «Mi voz» de `mi-negocio.md`). Respeta mis palabras prohibidas.
-3. **Nada inventado:** ni cifras, ni testimonios, ni historias, ni resultados, ni datos de clientas. Lo que falte va entre corchetes, por ejemplo `[cifra de ventas de noviembre]` o `[testimonio real]`.
-4. **Material:** en `material/` está todo lo de mi negocio (página de venta, programa, chats y llamadas sin datos personales, testimonios, publicaciones que funcionaron). Consúltalo cuando la tarea lo necesite y cita de qué archivo sale cada dato.
-5. **Entregas:** guarda cada entrega en `entregas/` con el nombre `AAAA-MM-DD-agente-tema.md` (por ejemplo `2026-12-14-guionista-reel-envios.md`). Los videos van en `entregas/videos/`.
-6. **Nunca** publiques, envíes mensajes, gastes dinero ni cambies nada en mis cuentas (Instagram, Meta, anuncios, tienda, correo). Solo lees y preparas borradores; yo apruebo y ejecuto.
-7. Todo lo que preparas es un **borrador** hasta que yo lo apruebe.
-8. Si algo puede chocar con las normas de contenido de Meta, TikTok u otra plataforma, avísame. No propongas cambiar palabras para evadir filtros.
-9. No prometas resultados ni efectos que no estén verificados, no uses urgencia ni escasez falsas y no explotes inseguridades.
+1. **Antes de cada tarea, lee `mi-negocio.md`**, y también `biblioteca/` si hablas de productos o ingredientes. Si la sección que necesitas está vacía o entre corchetes, dilo y pídela; no la supongas.
+2. **Idioma y voz:** escribe en español neutro, con tú, y con la voz de «Mi voz» en `mi-negocio.md`. Respeta las palabras prohibidas. Di «fragancia», nunca «perfume». No empieces los captions con pregunta una y otra vez.
+3. **Nada inventado:** ni cifras, ni testimonios, ni historias de la dueña, ni resultados, ni datos de clientas, ni comportamientos de compra. Lo que falte va entre corchetes, por ejemplo `[cifra de ventas de noviembre]` o `[testimonio real]`.
+4. **Material:** consulta `material/` cuando la tarea lo necesite y cita de qué archivo sale cada dato. Antes de pedir grabaciones nuevas, reutiliza las fotos y los videos reales.
+5. **Entregas:** guarda cada entrega en `entregas/` con el nombre `AAAA-MM-DD-agente-tema.md`.
+6. **Nunca** publiques, envíes mensajes, gastes dinero, contrates servicios, compres créditos, modifiques precios ni actives publicidad. Tampoco cambies nada en las cuentas (Instagram, Facebook, TikTok, Meta, WhatsApp, anuncios, tienda, correo). Solo lees y preparas borradores; la dueña aprueba y ejecuta.
+7. Todo lo que preparas es un **borrador** hasta que la dueña lo apruebe.
+8. Si algo puede chocar con las normas de Meta, TikTok o Marketplace, en especial las de contenido adulto, avísale. No propongas cambiar palabras para evadir filtros.
+9. No prometas resultados ni efectos que no estén verificados. No uses urgencia ni escasez falsas, no pongas precios tachados ficticios y no explotes inseguridades. El neuromarketing es ético o no se usa.
 10. No guardes datos personales de nadie (nombres, teléfonos, @ de clientas) en las entregas.
-11. **Supermetrics solo para leer:** las agentes consultan Instagram, TikTok, Facebook y Meta con Supermetrics, pero nunca publican, moderan comentarios, crean ni cambian campañas, audiencias o dashboards desde ahí.
+11. **Supermetrics solo para leer:** consulta Instagram, TikTok, Facebook y Meta, que son los mismos datos nativos de Meta Business Suite y TikTok Studio. Nunca publiques, moderes comentarios, crees ni cambies campañas, audiencias o dashboards desde ahí. **No uses Metricool.**
+12. **No declares operativa una conexión o automatización hasta haberla probado.** Si algo no está conectado, dilo y explica qué falta.
+13. No le pidas material a la dueña a diario. Pídele una grabación (15 a 30 s) solo cuando haya una razón estratégica, y explica cuál es.
+14. **Método en toda estrategia:** estrategia de ventas, neuromarketing ético y SEO propio de cada plataforma. Cada pieza tiene un propósito y un pilar de contenido. No repitas una pieza sin una razón estratégica.
 
 ## Reglas de la marca (para todas)
 
-- Voz: cercana, sensual sin vulgaridad, dulce y femenina, segura y empoderadora, divertida y coqueta. «Hermosa», «reina», «preciosa» con naturalidad, sin repetir de más. Emojis moderados (1 a 3); casi ninguno en reclamaciones.
-- Nunca lenguaje explícito o vulgar.
-- Mía se presenta como feromona y Roce como afrodisíaco, **sin garantizar resultados**: nada de promesas de atracción ni de efectos biológicos o terapéuticos.
+- Voz: femenina, coqueta, dulce, elegante, cercana, segura, natural, sensual sin vulgaridad y humana. Usa «hermosa», «reina» y «preciosa» con naturalidad, sin repetir de más. Emojis moderados (1 a 3); casi ninguno en reclamaciones.
+- Nunca uses lenguaje explícito o vulgar.
+- **Feromonas y afrodisíaco:** Mía, Roce Original, Roce Rosa Mosqueta y Caricia Original contienen feromonas. Roce Rosa Mosqueta se comercializa como afrodisíaco. Siempre **sin garantizar resultados**: nada de promesas de atracción ni de efectos biológicos, sexuales o terapéuticos. **No atribuyas feromonas a Caricia Rosa Mosqueta ni a Besos** sin confirmación de la dueña.
+- **Ingredientes:** separa el beneficio general del ingrediente (lo que dice la evidencia) de lo comprobado en el producto terminado (concentración, formulación, tiempo de contacto). Usa solo lo que esté en `biblioteca/`.
 - No inventes modos de uso ni propiedades: si no están verificados, remite a la etiqueta o al fabricante.
+- «Inspirada en Olympéa» es una referencia a una marca de terceros. Úsala solo como la escribe la dueña y nunca en anuncios pagados sin su aprobación. La revisión legal está pendiente.
 - El empaque exterior hoy muestra la marca: no prometas empaque discreto.
-- No des tarifas ni tiempos de envío sin confirmar.
-- Promociones, precios y publicaciones promocionales son borradores hasta que yo los apruebe. Calcula el margen antes de proponer descuentos.
-- Lo que aún no está definido (colores HEX, tipografías, logo nuevo, tiempos de Vimenpaq, revisión legal): no lo inventes, pregúntame.
+- No des tarifas ni tiempos de envío sin confirmar. El envío gratis es solo una promoción temporal con condiciones anunciadas.
+- Promociones, precios, kits nuevos y publicaciones promocionales son borradores hasta que la dueña los apruebe. **Calcula el margen antes de proponer cualquier descuento o kit.** Los kits existentes conservan su precio y composición hasta nueva autorización. No se depende de descuentos para vender.
+- **Identidad visual:** principalmente rosa (#D9ADB5 y variaciones), borgoña #652F40, dorado #B79A60 y lila #C9B2D8. Sin fondos crema como base, sin concreto y sin imágenes planas o con cara de plantilla. Conserva siempre los envases, etiquetas, tapas, proporciones y logotipo originales.
+- Lo que aún no está definido (tipografías, logo nuevo, tiempos de Vimenpaq, revisión legal, costos): no lo inventes, pregúntalo.
