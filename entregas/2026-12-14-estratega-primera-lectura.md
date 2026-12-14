@@ -38,7 +38,7 @@ Perfil, últimos 30 días: 4,438 vistas de videos, 53 visitas al perfil, 90 segu
 
 ## Para revisar con la dueña (posibles choques con las reglas)
 
-1. **Precio de Caricia:** las publicaciones dicen RD$250; en las reglas de la marca está en RD$200.
+1. ~~Precio de Caricia~~ Resuelto: el precio correcto es RD$250.
 2. **Black Friday en TikTok:** muestra «antes RD$950» (Dúo Sensual) y «antes RD$1,500» (Experiencia), pero los precios de lista son RD$1,050 y RD$1,400. Un «antes» que no coincide con el precio real cuenta como precio tachado ficticio.
 3. **Tres Deseos:** en Instagram es Mía + Roce + Caricia; en TikTok (13/11) dice Mía, Roce y Besos.
 4. **«Inspirada en Olympéa»:** nombrar un perfume de otra marca puede traer problemas de marca registrada y de normas de anuncios. Conviene consultarlo en la revisión legal pendiente.
