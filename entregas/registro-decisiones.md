@@ -1,0 +1,11 @@
+# Registro de decisiones de la dueña
+
+| Fecha | Decisión |
+|---|---|
+| 14/12/2026 | Caricia Original a RD$250. |
+| 14/12/2026 | Catálogo de seis productos: Roce Rosa Mosqueta RD$500 y Caricia Rosa Mosqueta RD$300 (nombres provisionales). Las versiones originales se mantienen. |
+| 14/12/2026 | Los kits conservan su precio y su composición. Las variantes de rosa mosqueta no entran en los kits. El dúo de rosa mosqueta queda en evaluación, sin nombre, precio ni descuento. |
+| 14/12/2026 | Paleta: rosa #D9ADB5, borgoña #652F40, dorado #B79A60, lila #C9B2D8. Sin fondos crema como base ni fondos de concreto. |
+| 14/12/2026 | Palabras clave por intención: REGALO, MÍA, CARICIA, ROCE, ROSA MOSQUETA, RUTINA, TRES DESEOS. |
+| 14/12/2026 | Se usan las métricas nativas de Meta Business Suite y TikTok Studio. No se usa Metricool. |
+| 14/12/2026 | Olga se incorpora como función interna para seguir a Organic Place y mantener `biblioteca/`. |
