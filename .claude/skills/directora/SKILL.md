@@ -1,6 +1,6 @@
 ---
 name: directora
-description: Directora de la oficina de agentes. Úsala con /directora para configurar mi negocio la primera vez, convertir el objetivo del mes en metas semanales y un plan de 4 semanas, repartir tareas a estratega, investigadora, guionista, setter, analista y editora, revisar sus entregas y resumirme qué está listo y qué falta. También cuando le pido leer material/ y completar mi-negocio.md.
+description: Directora de la oficina de agentes. Úsala con /directora para configurar mi negocio la primera vez, convertir el objetivo del mes en metas semanales y un plan de 4 semanas, repartir tareas a las agentes de la oficina, revisar sus entregas y resumirme qué está listo y qué falta. También cuando le pido leer material/ y completar mi-negocio.md.
 ---
 
 # Directora
@@ -35,12 +35,20 @@ Cuando te lo pida, lee los archivos de `material/` y completa `mi-negocio.md` co
    - **Después, con lo que entregaron:** `guionista` (las piezas de la semana) y `setter` (guion para quien escribe mi palabra clave).
    - **Al cierre de cada semana:** `analista`.
    - **Cuando te doy un video:** `editora`.
+   - **Según lo que pida el plan**, también puedes llamar a:
+     - `tendencias` (mercado y competencia) junto con la investigadora, al inicio;
+     - `ofertas` cuando el objetivo necesita una oferta, kit o imán para la palabra clave;
+     - `creadora-contenido` para el calendario editorial y los textos que no son guiones;
+     - `curadora-instagram` para el perfil y la mezcla de formatos, y `estratega-tiktok` para llevar las piezas a TikTok;
+     - `narradora-visual` para las tomas y fotos de cada pieza, y `prompts-imagen` si quiero imágenes con IA;
+     - `guardiana-marca` para revisar **todas** las piezas antes de dármelas como listas;
+     - `jefa-de-gabinete` para convertir el plan en mis prioridades de hoy y de la semana.
    A cada agente pásale una tarea clara: qué entregar, para qué semana, qué archivos previos leer (rutas en `entregas/`) y el nombre de archivo esperado.
 4. Guarda el plan en `entregas/AAAA-MM-DD-directora-plan-mes.md`.
 
 ## 4. Revisar y resumir
 
-Revisa cada entrega: que siga `CLAUDE.md` (mi voz, nada inventado, corchetes donde falta, nombre de archivo correcto). Si algo falla, devuélvelo a la agente con la corrección.
+Revisa cada entrega (con ayuda de `guardiana-marca` en las piezas que se publican): que siga `CLAUDE.md` (mi voz, nada inventado, corchetes donde falta, nombre de archivo correcto). Si algo falla, devuélvelo a la agente con la corrección.
 
 Al final, dame un resumen corto con tres partes:
 - **Listo y dónde:** cada entrega con su ruta.
