@@ -9,3 +9,5 @@
 | 14/12/2026 | Palabras clave por intención: REGALO, MÍA, CARICIA, ROCE, ROSA MOSQUETA, RUTINA, TRES DESEOS. |
 | 14/12/2026 | Se usan las métricas nativas de Meta Business Suite y TikTok Studio. No se usa Metricool. |
 | 14/12/2026 | Olga se incorpora como función interna para seguir a Organic Place y mantener `biblioteca/`. |
+| 14/12/2026 | Suplidora: @organicplacerd_srl. Referencia: @csorganico. Precios y kits definitivos; Dúo Sensual RD$1,000; kits con Roce y Caricia Original. |
+| 14/12/2026 | Revisiones de Olga lunes, miércoles y viernes, una vez comprobado el acceso a las publicaciones reales. |

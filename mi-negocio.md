@@ -6,7 +6,7 @@
 ## Qué vendo
 - **Marca:** Dosis Íntima, marca dominicana de cuidado femenino, productos con feromonas y experiencias sensoriales (lanzada el 23/10/2026). Eslogan: «Una esencia deja huella». Solo en República Dominicana.
 - **Visión:** crecer más allá de las fragancias y ser una marca integral de cuidado femenino, con productos para la vida cotidiana.
-- **Suplidora:** Organic Place (República Dominicana). Perfil oficial: candidato @organicplacerd_srl, sin verificar: el 14/12/2026 no se pudo leer Instagram (bloqueado desde la oficina y sin conexión «Instagram Public Data» en Supermetrics) y la búsqueda web no encontró menciones, Facebook, WhatsApp ni registro. [La dueña confirma que es su suplidora].
+- **Suplidora:** Organic Place (República Dominicana). Perfil oficial: **@organicplacerd_srl** (https://www.instagram.com/organicplacerd_srl), confirmado por la dueña el 14/12/2026.
 
 ### Productos individuales (RD$)
 | Producto | Qué es | Precio |
@@ -119,8 +119,8 @@ Las respuestas orientan, explican y facilitan la compra sin presionar. El seguim
 
 ## Mi @ y referencias
 - **Mi @:** Instagram @dosis_intima · TikTok @dosis_intimard · Facebook: página «Dosis Íntima».
-- **Referencia que admiro:** CS Organic, por su estética, presentación de producto y forma de explicar ingredientes sin vender agresivamente. Se estudia, no se copia. Candidato @csorganico, sin verificar: el 14/12/2026 no se pudo leer el perfil y la búsqueda web no encontró qué es, de dónde es ni a qué se dedica. [La dueña confirma el @]
-- **Suplidora a seguir:** Organic Place RD, candidato @organicplacerd_srl, sin verificar (ver `biblioteca/organic-place.md`).
+- **Referencia que admiro:** CS Organic, **@csorganico** (https://www.instagram.com/csorganico), confirmado por la dueña el 14/12/2026. La admira por su estética, su presentación de producto y su forma de explicar ingredientes sin vender agresivamente. Se estudia, no se copia.
+- **Suplidora a seguir:** Organic Place RD, **@organicplacerd_srl** (confirmado por la dueña). Ver `biblioteca/organic-place.md`.
 
 ## Expansión (visión, sin compras todavía)
 Jabón íntimo · desodorante íntimo · cuidado durante y después del afeitado · otras categorías compatibles. Antes de recomendar inventario: interés de la comunidad, costos, margen, demanda y recompra.
