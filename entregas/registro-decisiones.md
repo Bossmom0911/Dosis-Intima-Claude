@@ -66,3 +66,11 @@
   - 29/12: vitamina C, con Caricia Rosa Mosqueta, que lleva a CARICIA.
 - Todo queda en el panel en estado «ajustar».
 - Entrega: entregas/2026-12-15-directora-serie-ingredientes.md
+
+## 15/12/2026 · Solo beneficios en el contenido y antes y después de la dueña
+- En el contenido no se escriben frases negativas o de límite («no prometemos magia», «aún se estudia», «el jabón se enjuaga…»). Solo beneficios.
+  - Las notas de evidencia quedan internas, en la biblioteca, columnas A y B.
+  - Sigue prohibido prometer atracción o resultados garantizados.
+- La dueña comparte su propio antes y después usando Caricia + Roce Rosa Mosqueta.
+  - Queda en borrador para el 22/12: «Antes de vendértelo, lo usé yo».
+  - Pendiente confirmar el tiempo de uso. Solo orgánico.

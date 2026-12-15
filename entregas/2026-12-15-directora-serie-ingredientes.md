@@ -39,61 +39,41 @@ Portada: «Ingredientes 2/4 · Edición de temporada / con vitamina E». El rest
 
 ---
 
-## 3/4 · Feromonas (23/12): carrusel nuevo para IG y FB, 19:00
-
-**Propósito:** quitar la duda de «¿eso funciona?» con honestidad. Esa honestidad genera confianza y nos distingue de quien promete de más. Lleva a Mía.
-
-Láminas:
-1. **Ingredientes 3/4 · Feromonas** / el secreto que llevan casi todos nuestros productos
-2. **¿Qué son?** Señales químicas naturales que muchos seres vivos usan para comunicarse. En el cuidado personal se agregan como parte de la experiencia.
-3. **¿Dónde están?** En Mía, en Roce (Original y Rosa Mosqueta) y en Caricia (Original y Rosa Mosqueta). Besos no lleva.
-4. **Lo que dice la ciencia, sin cuentos:** en las personas todavía se estudia. Hay estudios que hablan de cambios en el ánimo de quien las huele y otros que no encuentran efecto. Por eso aquí no te prometemos magia.
-5. **Lo que sí es nuestro:** una fragancia que se queda contigo, un ritual que es solo tuyo y la curiosidad de llevar algo especial en tu piel.
-6. **Mía, fragancia roll-on con feromonas:** tu toque antes de salir.
-7. **Escríbeme MÍA** / y te comparto los detalles 💗 · Mía RD$600 · también en todos los kits
-
-Caption:
-> Feromonas: te cuento la verdad 🌸
->
-> Casi todos nuestros productos las llevan: Mía, Roce y Caricia. Besos no. En las personas todavía se estudian, y por eso no te prometo magia. Lo que sí te doy es una fragancia que se queda contigo y un ritual que es solo tuyo ✨
->
-> Para mí, el encanto está en la curiosidad y en ese momento para ti antes de salir. Escríbeme MÍA y con gusto te comparto los detalles 💗
-
-Hashtags: #DosisIntimaRD #feromonas #feromonasrd #fraganciaconferomonas #autocuidado #RepublicaDominicana
-Primer comentario: «Guárdalo y compártelo con quien siempre pregunta “¿y eso funciona?” 🌸»
-SEO: según la lectura de Supermetrics del 15/12, #feromonasrd casi no tiene contenido de producto, así que hay espacio para posicionarnos ahí.
-Visual: foto real de Mía sobre satén rosado, pétalos y título serif borgoña. Las láminas 2 a 5 llevan texto sobre degradado rosado con textura, nunca un fondo plano.
+## 3/4 · Feromonas (23/12): carrusel IG y FB, 19:00
+Versión 2, solo con beneficios, como lo pidió la dueña el 15/12. El texto final está en el panel.
+- **Título:** «Feromonas: el toque secreto».
+- **Láminas:**
+  - qué son;
+  - dónde están (Mía, Roce y Caricia);
+  - por qué las llevamos: convierten tu rutina en un ritual;
+  - lo que vas a disfrutar: un aroma que se queda contigo y un momento solo tuyo;
+  - Mía;
+  - CTA MÍA.
+- **SEO:** #feromonasrd casi no tiene contenido de producto (lectura de Supermetrics del 15/12).
 
 ## 4/4 · Vitamina C (29/12): carrusel IG y FB, historia y estado
+Versión 2, solo con beneficios. El texto final está en el panel.
+- **Láminas:**
+  - dónde está (Caricia Rosa Mosqueta);
+  - «conocida por su poder antioxidante»;
+  - un baño que se siente fresco, el primer paso para consentir tu piel;
+  - el ritual en dos pasos;
+  - CTA CARICIA.
 
-**Propósito:** presentar Caricia Rosa Mosqueta como el primer paso del ritual. Lleva a CARICIA.
-
-Láminas:
-1. **Ingredientes 4/4 · Vitamina C** / el primer paso de tu ritual
-2. **¿Dónde está?** En Caricia Rosa Mosqueta, nuestro jabón cuadrado rosado con rosa mosqueta, vitamina C y feromonas.
-3. **Conocida por…** su poder antioxidante.
-4. **Te hablo claro:** un jabón se enjuaga en segundos, así que no hace lo que hace un sérum. Lo que sí te da es un baño que se siente fresco y un momento para ti.
-5. **Tu ritual en dos pasos:** Caricia Rosa Mosqueta en la ducha y, con la piel aún tibia, Roce Rosa Mosqueta.
-6. **Escríbeme CARICIA** / y te comparto los detalles 💗 · Caricia Rosa Mosqueta RD$300 · Roce Rosa Mosqueta RD$500
-
-Caption:
-> Vitamina C en tu ducha 🌸
->
-> Caricia Rosa Mosqueta es nuestro jabón cuadrado rosado, con rosa mosqueta, feromonas y vitamina C, conocida por su poder antioxidante. Es el primer paso de tu ritual: un baño que se siente fresco, y después Roce Rosa Mosqueta sobre la piel aún tibia ✨
->
-> Escríbeme CARICIA y con gusto te comparto los detalles 💗
-
-Hashtags: #DosisIntimaRD #vitaminaC #rosamosqueta #jabonartesanal #autocuidado #RepublicaDominicana
-Historia (IG): encuesta «¿Ducha de mañana o de noche?» y después «Caricia Rosa Mosqueta, vitamina C y rosa mosqueta. Escríbeme CARICIA».
-Estado (WA): «Vitamina C, conocida por su poder antioxidante, en tu jabón Caricia Rosa Mosqueta 🌸 Escríbeme CARICIA».
-Visual: fotos reales del jabón cuadrado rosado; puede salir de las fotos nuevas del 16/12.
-
----
+## Extra · «Antes de vendértelo, lo usé yo» (22/12, 12:00, IG, FB y estado)
+- **La foto:** el antes y después real de la dueña, rehecho en la estética de la marca. Las fotos no tienen ningún retoque.
+  - Original: `material/visual/fotos/2026-12-15-antes-despues-duena-rosa-mosqueta.png`.
+- **Por confirmar:**
+  - `[tiempo de uso]` entre las dos fotos;
+  - que en esa zona usó solo Caricia + Roce Rosa Mosqueta;
+  - que las fotos no tienen filtro.
+- **Seguimiento:** cuando tenga una foto más reciente, se hace la segunda parte («así voy»).
+- **Dónde se publica:** solo en orgánico. Nunca en anuncios ni en Marketplace, porque Meta rechaza los antes y después.
 
 ## Revisión de la guardiana
-
-- ✅ Cada beneficio va ligado al ingrediente que de verdad lleva el producto (columna C de la biblioteca), con «cada piel es diferente» donde corresponde.
-- ✅ Feromonas: es una pieza educativa y honesta, sin «atrae» ni «no podrá resistirse». Rosa mosqueta: sin «elimina», «cura» ni «garantizado».
-- ✅ Vitamina C: sin «ilumina», «aclara» ni «antimanchas», porque es un jabón. Vitamina E: sin «repara» ni «antiedad».
-- ⚠️ **Si alguna se promociona:** la de feromonas es la más delicada en Meta y TikTok (productos de «mejora» íntima). La de rosa mosqueta pasa a la versión suave («conocida por ayudar a…»), sin antes y después. En orgánico van tal cual.
-- Pendiente con Organic Place: la concentración de cada ingrediente y el tipo de feromona. No cambia lo que decimos hoy, pero completaría la biblioteca.
+- ✅ **Solo beneficios, en positivo** (decisión de la dueña del 15/12). Cada beneficio va ligado al ingrediente que de verdad lleva el producto.
+- ✅ **Fuera las frases prohibidas:** sin «atrae», «elimina», «cura» ni «garantizado».
+- ⚠️ **Si se promociona algo:**
+  - la pieza de feromonas es la más delicada en Meta y TikTok;
+  - la de rosa mosqueta pasa a la versión suave;
+  - el antes y después, nunca.

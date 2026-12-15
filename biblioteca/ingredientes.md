@@ -6,7 +6,7 @@
 > - **B. Lo que sabemos de nuestro producto terminado.** Hoy casi todo está pendiente: no tenemos la lista INCI, la concentración ni la ficha técnica de Organic Place.
 > - **C. Cómo se puede decir.**
 >
-> En contenido solo se usa la columna C. Si algo de B está pendiente, no se habla de efectos.
+> En contenido solo se usa la columna C, y siempre en positivo: solo beneficios (decisión de la dueña del 15/12/2026). Las columnas A y B son internas: sirven para no prometer de más y para responder si una clienta pregunta, pero no se publican como advertencias.
 
 **Pendiente con la suplidora, para todos los productos:** lista completa de ingredientes (INCI), concentración o posición de cada activo en la lista, tipo de feromona usada, modo de uso y precauciones de la etiqueta, y fecha de vencimiento o PAO. La dueña lo pide a Organic Place; olga lo registra aquí.
 
