@@ -47,7 +47,7 @@
 
 ## Caricia Original · jabón corporal con feromonas y vitamina E
 - **Confirmado:** jabón corporal, feromonas, vitamina E, aroma dulce y suave.
-- **Modelo:** forma de corazón (la dueña lo llama «Caricia de corazón»). Es distinto de Caricia Rosa Mosqueta en forma y en ingredientes.
+- **Modelo:** forma de corazón, en **dos diseños**: uno con un corazón interior y otro con una rosa en relieve (video real del 15/12/2026). La dueña lo llama «Caricia de corazón». Es distinto de Caricia Rosa Mosqueta en forma y en ingredientes.
 - **Rol:** producto de descubrimiento y entrada a la marca.
 - **Pendiente:** [tipo de jabón (barra o líquido)] · [peso o mililitros] · [modo de uso].
 
