@@ -52,3 +52,4 @@
 - **Historia del pedido enviado (15/12):** publicada por la dueña.
 - **El panel se queda en sus 5 pestañas** (Hoy, Semana, Olga, Métricas y Números): todo va ahí, sin pestañas nuevas.
 - **Recordatorio de la dueña:** Roce Original (aceite rosado) y Caricia de corazón son edición de temporada con vitamina E. Se agregó en las piezas del 16 al 18/12 (reel de kits, guía de regalo, Caricia), y la historia de Roce del 18/12 ahora presenta solo Roce Original. Roce Rosa Mosqueta se presenta el 26/12.
+- **Roce Rosa Mosqueta con etiqueta (15/12):** la dueña mandó foto del frasco etiquetado. La oficina difuminó el fondo; mañana ella toma fotos nuevas. Ojo: la etiqueta dice «Una esencia **que** deja huella» y el eslogan oficial es «Una esencia deja huella».

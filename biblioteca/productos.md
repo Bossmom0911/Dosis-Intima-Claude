@@ -31,7 +31,7 @@
 - **Por qué elegir el Original:** si te enamora un aroma dulce y suave y quieres la versión con vitamina E, es tu aceite.
 
 ## Roce Rosa Mosqueta · aceite corporal de rosa mosqueta con feromonas
-- **Envase (fotos del 15/12/2026):** frasco de vidrio transparente con gotero, aceite dorado y pétalos secos dentro. Hay dos tapas distintas, gotero negro y gotero dorado con blanco, pero es el mismo aceite. Por ahora no tiene etiqueta. La dueña decidió presentarlo así.
+- **Envase (fotos del 15/12/2026):** frasco de vidrio transparente con gotero, aceite dorado y pétalos secos dentro. Hay dos tapas distintas, gotero negro y gotero dorado con blanco, pero es el mismo aceite. Por ahora no tiene etiqueta. La dueña decidió presentarlo así. **Actualización 15/12/2026:** ya hay frascos con etiqueta de la marca (foto de la dueña): «Dósis Íntima · Aceite afrodisíaco · Roce · Una esencia que deja huella». Foto con fondo difuminado en `material/visual/fotos/roce-rosa-mosqueta-etiqueta-mano-fondo-difuminado.jpg`; la dueña tomará fotos mejores el 16/12.
 - **Confirmado:** aceite de rosa mosqueta con feromonas. La suplidora lo comercializa como afrodisíaco. Nombre provisional.
 - **Diferencia con el Original:** el aceite de rosa mosqueta (omega 3 y 6, ver `ingredientes.md`). [Aroma, textura y velocidad de absorción frente al Original: por confirmar en mano].
 - **Por qué cuesta RD$50 más:** solo con características verificadas (el ingrediente rosa mosqueta, [textura], [aroma]). Nunca diciendo que el Original es «menos».
