@@ -29,3 +29,12 @@ Es un video de 24 s. Muestra la nota de voz de la clienta y su permiso: «¿Pode
 
 ### Referencias aprobadas (15/12/2026)
 - `referencias/2026-12-15-historia-envio-con-recibo.png` y `referencias/2026-12-15-historia-envio-stickers.png`: historias que hizo la dueña. **Son el estándar visual de referencia.** En la guía de Vimenpaq los datos personales ya vienen tapados.
+
+### Fotos recibidas el 15/12/2026 (noche)
+| Archivo `fotos/` | Contenido |
+|---|---|
+| caricia-rosa-mosqueta-cuadrado-mano.jpg | Jabón rectangular fucsia en la mano: Caricia Rosa Mosqueta (el «cuadrado rosado») |
+| aceite-gotero-negro-sin-etiqueta-mano.jpg | Frasco de aceite dorado con pétalos secos y gotero negro, **sin etiqueta** [la dueña confirma qué aceite es] |
+| aceite-gotero-dorado-sin-etiqueta-mano.jpg | Frasco de aceite dorado con pétalos secos y gotero dorado y blanco, **sin etiqueta** [la dueña confirma qué aceite es] |
+
+Son fotos con luz interior, fondo de pared y piso, y un cojín rojo de peluche a un lado. Sirven como foto de producto real dentro de un marco tipo Polaroid sobre fondo de satín, no como fondo principal. Mientras los frascos no tengan etiqueta, no se presentan como producto terminado.
