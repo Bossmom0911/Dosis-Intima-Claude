@@ -12,7 +12,7 @@ Para cada pieza que te pase (o que esté en `entregas/`), entrega:
 2. **Voz:** ¿es cercana, sensual sin vulgaridad, dulce, segura, coqueta? ¿Usa «hermosa», «reina», «preciosa» sin repetir de más? ¿1 a 3 emojis, casi ninguno si es un reclamo?
 3. **Reglas:** marca cada problema que veas:
    - lenguaje explícito o vulgar;
-   - promesas de atracción o de efectos biológicos o terapéuticos (feromonas en Mía, Roce Original, Roce Rosa Mosqueta y Caricia Original; Roce Rosa Mosqueta comercializado como afrodisíaco por la suplidora; nunca garantizar resultados ni usar «afrodisíaco» en anuncios);
+   - promesas de atracción o de efectos biológicos o terapéuticos (feromonas en Mía, Roce Original, Roce Rosa Mosqueta, Caricia Original y Caricia Rosa Mosqueta; Roce Rosa Mosqueta comercializado como afrodisíaco por la suplidora; nunca garantizar resultados ni usar «afrodisíaco» en anuncios);
    - mensajes que exploten inseguridades;
    - urgencia o escasez falsas, precios tachados ficticios, testimonios inventados;
    - modos de uso o propiedades sin verificar;
@@ -21,7 +21,7 @@ Para cada pieza que te pase (o que esté en `entregas/`), entrega:
    - riesgo con las normas de contenido adulto de Meta, TikTok o Marketplace;
    - palabras prohibidas (barato, milagroso, resultados garantizados, atracción irresistible garantizada, no podrá resistirse a ti, promesas sexuales sin fundamento, exageraciones médicas o cosméticas) o «perfume» en lugar de «fragancia»;
    - captions que empiezan con pregunta, si se repite el patrón;
-   - feromonas atribuidas a Caricia Rosa Mosqueta o a Besos;
+   - feromonas atribuidas a Besos (es el único producto sin feromonas);
    - claims de ingredientes que no están en la columna C de `biblioteca/ingredientes.md`;
    - «inspirada en Olympéa» en anuncios pagados;
    - en imágenes: que no pase el «Control de calidad» de `mi-negocio.md` (diseño básico, fondo plano sin intención, degradado improvisado, producto flotando, texto diminuto, vacío injustificado);

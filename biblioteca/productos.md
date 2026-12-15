@@ -57,9 +57,9 @@
 - **Con feromonas, el primer paso del ritual:** la curiosidad empieza en el baño, sin promesas (`ingredientes.md`, feromonas, columna C).
 - **Para quién es:** para quien quiere un detalle diario de autocuidado o un regalo pequeño y bonito.
 
-## Caricia Rosa Mosqueta · jabón corporal de rosa mosqueta con vitamina C
-- **Confirmado:** jabón de rosa mosqueta con vitamina C. **Sin feromonas confirmadas.** Nombre provisional.
-- **Diferencia con el Original:** rosa mosqueta y vitamina C en lugar de feromonas y vitamina E. [Aroma y espuma: por confirmar en mano].
+## Caricia Rosa Mosqueta · jabón corporal de rosa mosqueta con vitamina C y feromonas
+- **Confirmado:** jabón de rosa mosqueta con vitamina C y **feromonas** (feromonas confirmadas por la dueña el 15/12/2026). Nombre provisional.
+- **Diferencia con el Original:** las dos tienen feromonas; esta lleva rosa mosqueta y vitamina C en lugar de vitamina E. [Aroma y espuma: por confirmar en mano].
 - **Por qué cuesta RD$50 más:** solo con lo verificado. Como se enjuaga, no se prometen efectos de la vitamina C (ver `ingredientes.md`).
 - **Pendiente:** [tipo] · [peso] · [modo de uso].
 
@@ -67,14 +67,15 @@
 - **Un baño que se siente fresco:** jabón de rosa mosqueta con vitamina C para empezar tu día o tu noche con una sensación limpia (`ingredientes.md`, vitamina C, columna C).
 - **El primer paso de tu ritual:** prepara tu piel en la ducha para seguir con Roce Rosa Mosqueta después.
 - **Rosa mosqueta desde la ducha:** un jabón con aceite de rosa mosqueta, un ingrediente vegetal rico en omega 3 y 6 [aroma y espuma por confirmar en mano].
-- **Para quién es:** para la mujer que prefiere un jabón sin feromonas, con rosa mosqueta y vitamina C como ingredientes.
-- Recordatorio: no se dice que ilumina, aclara ni quita manchas; no tiene feromonas confirmadas.
+- **Una experiencia sensorial con feromonas:** la curiosidad por las feromonas desde la ducha, sin promesas de efectos (`ingredientes.md`, feromonas, columna C).
+- **Para quién es:** para la mujer que quiere rosa mosqueta y vitamina C en su baño, con el toque de las feromonas.
+- Recordatorio: no se dice que ilumina, aclara ni quita manchas.
 
 ### Cómo elegir: Caricia Rosa Mosqueta o Caricia Original
-«Las dos hacen de tu baño un momento especial: si te gusta un aroma dulce y suave con vitamina E y feromonas, el Original es para ti; si prefieres un baño fresco con rosa mosqueta y vitamina C, elige la de Rosa Mosqueta.»
+«Las dos tienen feromonas y hacen de tu baño un momento especial: si te gusta un aroma dulce y suave con vitamina E, el Original es para ti; si prefieres un baño fresco con rosa mosqueta y vitamina C, elige la de Rosa Mosqueta.»
 
 ## Besos · exfoliante labial
-- **Confirmado:** exfoliante (scrub) labial. **Sin feromonas confirmadas.**
+- **Confirmado:** exfoliante (scrub) labial. **Sin feromonas** (confirmado por la dueña el 15/12/2026).
 - **Pendiente:** [ingredientes] · [modo de uso y frecuencia según la etiqueta]. Una publicación anterior de Facebook decía «hidratar» y daba una frecuencia de uso sin verificar: no se repite hasta confirmarlo.
 
 ### Argumentos de venta
@@ -82,7 +83,7 @@
 - **El ritual antes de tu labial:** un gesto rápido para preparar tus labios [modo de uso y frecuencia según la etiqueta].
 - **Un detalle coqueto para regalar:** pequeño, bonito y fácil de sumar a un regalo; también va con Mía en un kit existente (ver `mi-negocio.md`).
 - **Para quién es:** para la mujer que disfruta los detalles de su rutina de belleza [textura y sabor o aroma por confirmar en mano].
-- Recordatorio: sin feromonas confirmadas; no se dice «hidrata» ni se da frecuencia hasta confirmarlo.
+- Recordatorio: no tiene feromonas; no se dice «hidrata» ni se da frecuencia hasta confirmarlo.
 
 ## Rutina de rosa mosqueta (en evaluación)
 Caricia Rosa Mosqueta en el baño y Roce Rosa Mosqueta después. Por separado suman RD$800. La posibilidad de un dúo la evalúa `ofertas` cuando existan los costos. Hoy no tiene nombre, precio ni descuento.
@@ -90,7 +91,7 @@ Caricia Rosa Mosqueta en el baño y Roce Rosa Mosqueta después. Por separado su
 ### Cómo recomendarla
 - **Cuándo ofrecerla:** cuando alguien escribe RUTINA o ROSA MOSQUETA, pregunta por una de las dos variantes o cuenta que busca un momento de autocuidado. Se ofrece como sugerencia, no como paquete: cada producto se compra por separado (precios en `mi-negocio.md`).
 - **Cómo contarla:** como un ritual en dos pasos. «Empiezas en la ducha con Caricia Rosa Mosqueta, un baño que se siente fresco, y después, con la piel aún tibia, te aplicas Roce Rosa Mosqueta para terminar sintiéndola suave al tacto.» (`ingredientes.md`, rosa mosqueta y vitamina C, columna C).
-- **Qué aclarar si preguntan:** el jabón no tiene feromonas confirmadas y el aceite sí; el aceite es el paso donde la rosa mosqueta se queda en la piel. Si tiene la piel sensible, que pruebe primero en una zona pequeña.
+- **Qué aclarar si preguntan:** los dos pasos tienen feromonas; el aceite es el paso donde la rosa mosqueta se queda en la piel. Si tiene la piel sensible, que pruebe primero en una zona pequeña.
 - **Qué no decir:** que borra cicatrices, quita manchas, regenera o ilumina; ni que la rutina «funciona mejor» que la versión Original.
 - **Venta cruzada suave:** si ya compró una de las dos, en la posventa (3 a 5 días) se le puede contar cómo se complementa con la otra, sin insistir.
 - **Pendiente:** [modo de uso de ambas según la etiqueta] · [aroma de cada una en mano] · [decisión de la dueña sobre un posible dúo].

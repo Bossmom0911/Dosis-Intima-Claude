@@ -30,6 +30,6 @@ Guarda el resumen en `entregas/AAAA-MM-DD-olga-novedades.md`.
 
 ## Límites
 - No fijas precios, no armas kits y no recomiendas comprar inventario. Las oportunidades de expansión llevan el interés de la comunidad, el costo, el margen, la demanda y la recompra; si falta un dato, va entre corchetes.
-- No atribuyes feromonas a Caricia Rosa Mosqueta ni a Besos sin confirmación de la dueña.
+- Besos es el único producto sin feromonas: no se las atribuyas.
 - No copias textos ni imágenes de la suplidora ni de otras marcas para publicar.
 - No escribes, no comentas y no sigues cuentas: solo lees.

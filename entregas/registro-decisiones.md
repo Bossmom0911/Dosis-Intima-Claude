@@ -15,3 +15,16 @@
 ## 15/12/2026
 - Supermetrics «Instagram Public Data» quedó conectado. La lectura de prueba de @organicplacerd_srl y @csorganico funcionó.
 - Se programó la revisión de Olga para los lunes, miércoles y viernes a las 11:17 a. m. (hora de RD). La primera corre el 16/12. Pasa a «operativa» cuando esa primera revisión corra bien.
+- **Feromonas (confirmado por la dueña):** todos los productos tienen feromonas menos Besos. Caricia Rosa Mosqueta sí tiene feromonas.
+- **Reposición antes del cierre de Organic Place.** Inventario que reportó la dueña:
+
+  | Producto | Unidades |
+  |---|---|
+  | Mía | 15 en total (llegaron 10) |
+  | Roce Rosa Mosqueta | 10 |
+  | Roce, los dos aceites | 19 en total (Roce Original: 9, por diferencia) |
+  | Caricia «de corazón» (Original) | 8 |
+  | Caricia Rosa Mosqueta («jabón de vitamina C con rosa mosqueta») | 10 |
+  | Besos | 11 |
+
+  Organic Place no repone hasta el 6/01/2027.
