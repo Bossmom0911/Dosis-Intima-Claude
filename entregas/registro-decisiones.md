@@ -29,3 +29,9 @@
 
   Organic Place no repone hasta el 6/01/2027.
 - **Testimonio de Caricia Original:** la clienta dio permiso para compartirlo y en el audio dice que le encantó. Se usa solo eso, sin su nombre ni sus datos. La historia y el estado quedaron para el 17/12.
+- **Reel de Besos del 15/12:** la dueña no puede grabar sus labios hoy y ya no tiene el video del 23/11. Se hizo un reel de 15 s con sus fotos reales de los kits (`entregas/videos/2026-12-15-reel-besos-ritual-fotos.mp4`), que ya está en el panel.
+- **Cosas vistas en el material real que hay que confirmar:**
+  - El programa de puntos de la tarjeta («Con 10 puntos, recibe una feromona GRATIS»): falta saber cómo se suman los puntos.
+  - El jabón redondeado del kit con Mía: falta saber qué jabón es.
+  - El logotipo dice «Dósis», con tilde.
+  - La etiqueta de Roce dice «Aceite afrodisíaco»: ojo con las normas de Meta y TikTok si algún día se pauta.
