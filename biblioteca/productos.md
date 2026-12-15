@@ -76,6 +76,11 @@
 ### Cómo elegir: Caricia Rosa Mosqueta o Caricia Original
 «Las dos tienen feromonas y hacen de tu baño un momento especial: si te gusta un aroma dulce y suave con vitamina E, el Original es para ti; si prefieres un baño fresco con rosa mosqueta y vitamina C, elige la de Rosa Mosqueta.»
 
+## Muestra de Caricia · detalle sorpresa en los pedidos
+- **Confirmado (15/12/2026):** jabón pequeño, redondo y rojizo. Es una **muestra** de Caricia que la dueña incluye como «sorpresita» en algunos pedidos, por ejemplo con Mía. No se vende por separado y no tiene precio.
+- **Cómo se comunica:** como un detalle de cariño del pedido real («Mía y su sorpresita de Caricia»). No se promete en cada pedido ni se anuncia como promoción sin la aprobación de la dueña.
+- **Pendiente:** [variante de la muestra] · [costo por muestra, para que `ofertas` lo sume al margen].
+
 ## Besos · exfoliante labial
 - **Confirmado:** exfoliante (scrub) labial. **Sin feromonas** (confirmado por la dueña el 15/12/2026).
 - **Pendiente:** [ingredientes] · [modo de uso y frecuencia según la etiqueta]. Una publicación anterior de Facebook decía «hidratar» y daba una frecuencia de uso sin verificar: no se repite hasta confirmarlo.

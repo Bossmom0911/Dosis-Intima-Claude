@@ -16,7 +16,7 @@ Las fotos son de la dueña y los envases, etiquetas y logotipo son los originale
 |---|---|
 | kit-duo-besos-cielo.jpg | Dúo Besos: Mía y Besos, con la tarjeta |
 | kit-piel-de-tentacion-cielo.jpg | Piel de Tentación: Mía y Caricia de corazón con rosa, con la tarjeta |
-| kit-mia-jabon-redondo-cielo.jpg | Mía y un jabón rojizo redondeado, con la tarjeta [la dueña confirma qué jabón es] |
+| kit-mia-jabon-redondo-cielo.jpg | Mía y la muestra de Caricia (jabón redondo rojizo, la «sorpresita»), con la tarjeta |
 | kit-duo-sensual-cielo.jpg | Dúo Sensual: Mía y Roce, con la tarjeta |
 | kit-tres-deseos-cielo.jpg | Tres Deseos: Mía, Roce y Caricia de corazón |
 | kit-experiencia-cielo.jpg | Experiencia Dosis Íntima: Mía, Roce, Caricia y Besos |
