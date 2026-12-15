@@ -11,3 +11,7 @@
 | 14/12/2026 | Olga se incorpora como función interna para seguir a Organic Place y mantener `biblioteca/`. |
 | 14/12/2026 | Suplidora: @organicplacerd_srl. Referencia: @csorganico. Precios y kits definitivos; Dúo Sensual RD$1,000; kits con Roce y Caricia Original. |
 | 14/12/2026 | Revisiones de Olga lunes, miércoles y viernes, una vez comprobado el acceso a las publicaciones reales. |
+
+## 15/12/2026
+- Supermetrics «Instagram Public Data» quedó conectado. La lectura de prueba de @organicplacerd_srl y @csorganico funcionó.
+- Se programó la revisión de Olga para los lunes, miércoles y viernes a las 11:17 a. m. (hora de RD). La primera corre el 16/12. Pasa a «operativa» cuando esa primera revisión corra bien.
