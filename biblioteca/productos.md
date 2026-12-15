@@ -30,6 +30,7 @@
 - **Por qué elegir el Original:** si te enamora un aroma dulce y suave y quieres la versión con vitamina E, es tu aceite.
 
 ## Roce Rosa Mosqueta · aceite corporal de rosa mosqueta con feromonas
+- **Envase (fotos del 15/12/2026):** frasco de vidrio transparente con gotero, aceite dorado y pétalos secos dentro. Hay dos tapas distintas, gotero negro y gotero dorado con blanco, pero es el mismo aceite. Por ahora no tiene etiqueta. La dueña decidió presentarlo así.
 - **Confirmado:** aceite de rosa mosqueta con feromonas. La suplidora lo comercializa como afrodisíaco. Nombre provisional.
 - **Diferencia con el Original:** el aceite de rosa mosqueta (omega 3 y 6, ver `ingredientes.md`). [Aroma, textura y velocidad de absorción frente al Original: por confirmar en mano].
 - **Por qué cuesta RD$50 más:** solo con características verificadas (el ingrediente rosa mosqueta, [textura], [aroma]). Nunca diciendo que el Original es «menos».
@@ -59,7 +60,8 @@
 - **Para quién es:** para quien quiere un detalle diario de autocuidado o un regalo pequeño y bonito.
 
 ## Caricia Rosa Mosqueta · jabón corporal de rosa mosqueta con vitamina C y feromonas
-- **Confirmado:** jabón de rosa mosqueta con vitamina C y **feromonas** (feromonas confirmadas por la dueña el 15/12/2026). Nombre provisional.
+- ⚠️ **Vitamina por confirmar:** el 15/12/2026 la dueña lo llamó primero «jabón de vitamina C con rosa mosqueta» y después «de rosa mosqueta con vitamina E». Hasta revisar la etiqueta, **en el contenido no se nombra la vitamina**: solo «jabón de rosa mosqueta con feromonas».
+- **Confirmado:** jabón de rosa mosqueta con vitamina [C o E] y **feromonas** (feromonas confirmadas por la dueña el 15/12/2026). Nombre provisional.
 - **Modelo:** cuadrado y rosado (confirmado por la dueña el 15/12/2026), distinto del corazón de la Original.
 - **Diferencia con el Original:** las dos tienen feromonas; esta lleva rosa mosqueta y vitamina C en lugar de vitamina E. [Aroma y espuma: por confirmar en mano].
 - **Por qué cuesta RD$50 más:** solo con lo verificado. Como se enjuaga, no se prometen efectos de la vitamina C (ver `ingredientes.md`).

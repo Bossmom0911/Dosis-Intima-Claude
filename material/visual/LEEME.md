@@ -34,7 +34,7 @@ Es un video de 24 s. Muestra la nota de voz de la clienta y su permiso: «¿Pode
 | Archivo `fotos/` | Contenido |
 |---|---|
 | caricia-rosa-mosqueta-cuadrado-mano.jpg | Jabón rectangular fucsia en la mano: Caricia Rosa Mosqueta (el «cuadrado rosado») |
-| aceite-gotero-negro-sin-etiqueta-mano.jpg | Frasco de aceite dorado con pétalos secos y gotero negro, **sin etiqueta** [la dueña confirma qué aceite es] |
-| aceite-gotero-dorado-sin-etiqueta-mano.jpg | Frasco de aceite dorado con pétalos secos y gotero dorado y blanco, **sin etiqueta** [la dueña confirma qué aceite es] |
+| aceite-gotero-negro-sin-etiqueta-mano.jpg | Frasco de aceite dorado con pétalos secos y gotero negro, **sin etiqueta**: Roce Rosa Mosqueta (mismo aceite, otra tapa) |
+| aceite-gotero-dorado-sin-etiqueta-mano.jpg | Frasco de aceite dorado con pétalos secos y gotero dorado y blanco, **sin etiqueta**: Roce Rosa Mosqueta (mismo aceite, otra tapa) |
 
-Son fotos con luz interior, fondo de pared y piso, y un cojín rojo de peluche a un lado. Sirven como foto de producto real dentro de un marco tipo Polaroid sobre fondo de satín, no como fondo principal. La dueña decidió presentarlos como opción disponible (15/12/2026), aunque no tengan etiqueta; falta confirmar qué aceite es cada uno.
+Son fotos con luz interior, fondo de pared y piso, y un cojín rojo de peluche a un lado. Sirven como foto de producto real dentro de un marco tipo Polaroid sobre fondo de satín, no como fondo principal. La dueña decidió presentarlos como opción disponible (15/12/2026), aunque no tengan etiqueta; los dos son Roce Rosa Mosqueta, confirmado.

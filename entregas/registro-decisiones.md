@@ -39,3 +39,6 @@
 - **Aceites sin etiqueta:** la dueña quiere presentarlos para que la gente sepa que existe esa opción. Falta que confirme qué aceite es cada frasco.
 - **Marketplace, línea base al 15/12/2026:** 6 publicaciones activas, 4 clics en 7 días, 0 chats, 0 seguidores nuevos y 0 calificaciones. Las publicaciones llevan el Instagram de la marca.
 - **Prioridad de la semana (pedido de la dueña):** hablar de los beneficios que reciben las clientas, con estrategia de ventas, neuromarketing ético y palabras clave. La propuesta para integrar la rosa mosqueta a los kits está en borrador: `entregas/2026-12-15-directora-beneficios-y-kits.md`.
+- **Roce Rosa Mosqueta:** los dos frascos sin etiqueta (gotero negro y gotero dorado) son el mismo aceite. Se presenta así por decisión de la dueña.
+- **Caricia Rosa Mosqueta, vitamina por confirmar:** la dueña la llamó primero «de vitamina C» y luego «con vitamina E». Hasta revisar la etiqueta, el contenido no nombra la vitamina.
+- **Feromonas, de nuevo confirmado:** todos los productos las tienen menos Besos.

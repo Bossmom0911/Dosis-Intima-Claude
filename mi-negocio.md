@@ -15,7 +15,7 @@
 | Roce Original | Aceite corporal con feromonas y vitamina E, aroma dulce y suave | 450 |
 | Roce Rosa Mosqueta | Aceite corporal de rosa mosqueta con feromonas; la suplidora lo comercializa como afrodisíaco | 500 |
 | Caricia Original | Jabón corporal con feromonas y vitamina E, aroma dulce y suave | 250 |
-| Caricia Rosa Mosqueta | Jabón corporal de rosa mosqueta con vitamina C y feromonas (confirmado el 15/12/2026) | 300 |
+| Caricia Rosa Mosqueta | Jabón corporal de rosa mosqueta con feromonas y vitamina [C o E: por confirmar con la etiqueta] | 300 |
 | Besos | Exfoliante labial (**sin feromonas**: confirmado el 15/12/2026) | 200 |
 
 - Los nombres «Roce Rosa Mosqueta» y «Caricia Rosa Mosqueta» son provisionales. Las versiones originales se mantienen.
