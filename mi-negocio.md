@@ -88,7 +88,7 @@
 - No depender de descuentos para vender.
 
 ### Costos (para márgenes)
-Costo por unidad (dado por la dueña el 15/12/2026): Mía RD$150 · Roce Original RD$150 · Roce Rosa Mosqueta RD$150 · Caricia Original RD$90 · Caricia Rosa Mosqueta RD$90 · Besos RD$50 · [costo de empaque por pedido] · [costo de la muestra de Caricia].
+Costo por unidad (dado por la dueña el 15/12/2026): Mía RD$150 · Roce Original RD$150 · Roce Rosa Mosqueta RD$150 · Caricia Original RD$90 · Caricia Rosa Mosqueta RD$90 · Besos RD$50 · Empaque por pedido: **menos de RD$50** (dueña, 15/12/2026; para los cálculos se usan RD$50) · [costo de la muestra de Caricia] · [costo de la tarjeta de gracias].
 
 | Producto | Precio | Costo | Margen bruto (antes de empaque) |
 |---|---|---|---|
@@ -108,7 +108,11 @@ Costo por unidad (dado por la dueña el 15/12/2026): Mía RD$150 · Roce Origina
 | Experiencia Dosis Íntima | 1,400 | 440 | 960 (69 %) |
 
 - Original y Rosa Mosqueta cuestan lo mismo: cambiar una por otra dentro de un kit no cambia el costo.
-- El margen real es menor: falta restar empaque, muestra (si va) y, en Gran Santo Domingo, lo que no cubra el envío.
+- El margen real es menor: hay que restar el empaque (hasta RD$50), la muestra de Caricia si va y la tarjeta de gracias.
+- **Qué lleva cada pedido (dueña, 15/12/2026):**
+  - todos los pedidos llevan una **tarjeta de gracias**;
+  - los pedidos **que no traen el jabón** llevan además una **muestra de Caricia**.
+- **Pagos (dueña, 15/12/2026):** se aceptan **transferencias**. [Por confirmar: en Santo Domingo, ¿el mensajero puede cobrar en efectivo contra entrega? El 15/12 se dijo que sí.]
 
 ## A quién le vendo
 - **Principal:** mujeres que quieren sentirse femeninas, seguras, atractivas, cuidadas y conectadas consigo mismas. Buscan productos que huelan rico, con presentación bonita, para disfrutar su rutina. No compran necesariamente por un problema: también por placer, curiosidad, amor propio, experiencia sensorial o para darse un gusto.
@@ -125,7 +129,7 @@ Costo por unidad (dado por la dueña el 15/12/2026): Mía RD$150 · Roce Origina
 ## Objetivo del mes
 - **Período:** 14/12/2026 al 13/01/2027.
 - **Qué se trabaja:** captación de nuevas clientas, conversión de consultas en pedidos, valor promedio de compra, venta cruzada, recompra, posventa personalizada, crecimiento orgánico y reconocimiento de marca.
-- **Meta numérica:** [pendiente]. Se propone en tres niveles (conservadora, realista y ambiciosa) cuando existan: ventas históricas, inventario, costos y conversaciones. No se fija una meta arbitraria.
+- **Meta de enero 2027 (dueña, 15/12/2026): 5 a 10 pedidos por semana.** Meta numérica anterior: [pendiente]. Se propone en tres niveles (conservadora, realista y ambiciosa) cuando existan: ventas históricas, inventario, costos y conversaciones. No se fija una meta arbitraria.
 
 ## Temas (pilares de contenido)
 Cada pieza tiene un propósito. No se publica por llenar espacio ni se habla todos los días solo de feromonas.
