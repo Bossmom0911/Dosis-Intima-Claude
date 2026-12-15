@@ -6,7 +6,7 @@ Lo que va entre corchetes lo completa la dueña en cada caso. Nada de esto se en
 ## 0. Cuando la clienta da su sector (siempre, en todas las zonas)
 > ¡Perfecto, hermosa! Dame un momentico para coordinar tu envío con la mensajería y te confirmo el total 💗
 
-*(No se da ningún precio de envío sin que la mensajería lo confirme.)*
+*(Gran Santo Domingo: no se da ningún precio de envío sin que la mensajería lo confirme. Provincias: el envío por Vimenpaq es fijo, RD$250, y se puede dar directo.)*
 
 ## 1. Confirmar pedido: Gran Santo Domingo
 > ¡Gracias por elegir Dosis Íntima, hermosa! 💗 Te confirmo tu pedido:
@@ -18,7 +18,7 @@ Lo que va entre corchetes lo completa la dueña en cada caso. Nada de esto se en
 ## 2. Confirmar pedido: otras provincias (Vimenpaq)
 > ¡Gracias por elegirnos, preciosa! 💗 Te comparto los detalles:
 > • [productos o kit] · RD$[precio]
-> • Envío por Vimenpaq a [provincia]: RD$[costo confirmado]
+> • Envío por Vimenpaq a [provincia]: RD$250
 > • Total: RD$[total]
 > El pago es por adelantado, por transferencia: [datos de transferencia de la dueña]. Cuando me envíes el comprobante, preparo tu pedido con mucho cariño y te digo qué día sale ✨
 

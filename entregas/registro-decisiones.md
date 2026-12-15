@@ -218,3 +218,6 @@
 
 ## 15/12/2026: tarifa de Vimenpaq
 - La dueña estima que Vimenpaq cobra unos RD$170 por envío. Queda como referencia interna hasta verificarlo con el recibo del 14/12, y se sigue confirmando antes de cotizar. Los tiempos están por confirmar.
+
+## 15/12/2026: precio del envío a provincias
+- A la clienta se le cobra RD$250 fijo por el envío a provincias por Vimenpaq; a la dueña le cuesta unos RD$170 (por verificar). Ese precio se puede dar sin coordinar antes. En el Gran Santo Domingo se sigue coordinando con la mensajería antes de cotizar.
