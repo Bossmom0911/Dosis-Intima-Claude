@@ -239,3 +239,7 @@
 - Línea Original agotada: los kits mantienen el precio de siempre con rosa mosqueta y se anuncia cuando se agote. Producto suelto: se le dice la diferencia (+RD$50). La regla de +RD$50 en kits vale solo mientras quede Original y la clienta elija rosa mosqueta (interpretación de la directora, por confirmar).
 - Mayoreo: se decide cuando llegue el momento; por ahora decide la dueña.
 - WhatsApp Business: la dueña tiene respuestas rápidas; se preparan los textos.
+
+## 15/12/2026: servicio-cliente, experta en ventas
+- La dueña pidió que la agente de servicio al cliente sea experta en ventas. Se reescribió con este método: leer la señal de compra, vender la experiencia, recomendar con preguntas, subir el pedido con kits, resolver objeciones, cerrar de forma ética, hacer posventa con recompra y referidos, y medir cada semana.
+- En cada respuesta marca la etapa y «la jugada». Mantiene todas las reglas de marca, envíos y cambios.
