@@ -51,3 +51,4 @@
 - **Reel de Besos descartado (dueña, 15/12):** «está mal». Se quitó del panel (Instagram, TikTok, Facebook y la historia que lo compartía). En su lugar, para el 16/12: reel «Cinco kits, cinco formas de regalar», hecho con las fotos reales de los kits en el cielo, sin fondos genéricos (`entregas/videos/2026-12-16-reel-cinco-kits.mp4`). El reel de kits que iba el 23/12 se adelantó al 16.
 - **Historia del pedido enviado (15/12):** publicada por la dueña.
 - **El panel se queda en sus 5 pestañas** (Hoy, Semana, Olga, Métricas y Números): todo va ahí, sin pestañas nuevas.
+- **Recordatorio de la dueña:** Roce Original (aceite rosado) y Caricia de corazón son edición de temporada con vitamina E. Se agregó en las piezas del 16 al 18/12 (reel de kits, guía de regalo, Caricia), y la historia de Roce del 18/12 ahora presenta solo Roce Original. Roce Rosa Mosqueta se presenta el 26/12.
