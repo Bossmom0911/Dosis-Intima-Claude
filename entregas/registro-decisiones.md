@@ -233,3 +233,9 @@
 - Envío del reemplazo por producto dañado: depende del caso; decide la dueña.
 - Gran Santo Domingo: el envío se paga por adelantado para confirmar el pedido, y el producto contra entrega.
 - Horario: no hay horario fijo y no se anuncia.
+
+## 15/12/2026: preguntas de organización (ronda 2)
+- Regalos: tarjeta con mensaje, entrega directa a la persona que lo recibe y paquete sin precio visible. El costo de la tarjeta está por confirmar.
+- Línea Original agotada: los kits mantienen el precio de siempre con rosa mosqueta y se anuncia cuando se agote. Producto suelto: se le dice la diferencia (+RD$50). La regla de +RD$50 en kits vale solo mientras quede Original y la clienta elija rosa mosqueta (interpretación de la directora, por confirmar).
+- Mayoreo: se decide cuando llegue el momento; por ahora decide la dueña.
+- WhatsApp Business: la dueña tiene respuestas rápidas; se preparan los textos.

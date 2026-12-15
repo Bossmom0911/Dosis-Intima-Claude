@@ -32,7 +32,10 @@
 | Experiencia Dosis Íntima | Mía + Roce + Caricia + Besos | 1,400 |
 
 - Los kits llevan las versiones **Original** de Roce y Caricia (confirmado por la dueña el 14/12/2026). Precios y kits definitivos: no volver a pedir confirmación salvo que ella comunique un cambio.
-- **Kits con rosa mosqueta (dueña, aprobación 07, 15/12/2026): +RD$50 por cada producto cambiado a rosa mosqueta.** Vale ya, si la clienta lo pide, y desde enero, cuando se agote la línea Original. El costo es el mismo, así que el margen sube RD$50 por cambio. Precios resultantes con todo en rosa mosqueta: Piel de Tentación 850 · Dúo Sensual 1,050 · Tres Deseos 1,300 · Experiencia 1,500 (Dúo Besos no cambia).
+- **Kits con rosa mosqueta (dueña, aprobación 07, 15/12/2026): +RD$50 por cada producto cambiado a rosa mosqueta.** Vale **mientras quede línea Original** y la clienta prefiera rosa mosqueta. Precios resultantes con todo en rosa mosqueta: Piel de Tentación 850 · Dúo Sensual 1,050 · Tres Deseos 1,300 · Experiencia 1,500 (Dúo Besos no cambia).
+- **Cuando se agote la línea Original (dueña, 15/12/2026):**
+  - **Kits:** pasan a llevar rosa mosqueta **al mismo precio de siempre** (800, 1,000, 1,200, 1,400). El costo es el mismo, así que el margen no cambia. Cuando se agote, se anuncia.
+  - **Producto suelto:** si piden Roce o Caricia Original, se le cuenta que se agotó por temporada, se le recomienda la versión rosa mosqueta con sus beneficios y se le explica la diferencia de precio: Roce RD$500 (+50) y Caricia RD$300 (+50).
 - Un dúo propio «Ritual Rosa Mosqueta» (jabón + aceite) sigue en evaluación, sin nombre, precio ni descuento hasta que la dueña lo apruebe.
 
 ### Envíos
@@ -68,6 +71,15 @@
 - **Producto dañado, defectuoso o equivocado:** reemplazo sin costo del producto. Quién paga el envío del reemplazo depende del caso (por ejemplo, si el daño fue de la mensajería): **decide la dueña**. No se inventan plazos.
 - **No le gustó el aroma o se arrepintió** (producto sin daño): **no hay cambio**. Se responde con cariño que, por ser productos de uso personal, no se aceptan cambios por preferencia. Se puede ayudar recomendándole cómo disfrutarlo según la etiqueta o, para otra compra, otro aroma.
 - **Horario:** no hay horario fijo y no se anuncia ninguno. Se responde en cuanto se pueda, sin prometer un tiempo de respuesta.
+
+### Regalos, mayoreo y WhatsApp (dueña, 15/12/2026)
+- **Regalos** (sobre todo hombres que regalan a su pareja), se puede ofrecer:
+  1. Una tarjeta con el mensaje que la persona dicte. [Costo de la tarjeta por confirmar.]
+  2. La entrega directa a la persona que recibe el regalo, con sus datos.
+  3. El paquete sin factura ni precio visible.
+  - Esto **no** es empaque discreto: el exterior sigue mostrando la marca.
+- **Mayoreo o reventa:** se decide cuando llegue el momento. Por ahora, cualquier pedido para revender se marca como **decide la dueña**, sin dar precios por cantidad.
+- **WhatsApp Business:** la dueña usa respuestas rápidas. No tiene configurados el mensaje de bienvenida ni el catálogo. Los textos se preparan como borrador.
 
 ### Rol de cada producto
 - **Caricia:** producto de descubrimiento y entrada a la marca.
