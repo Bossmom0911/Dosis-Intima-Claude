@@ -5,7 +5,7 @@
 > «Argumentos de venta» (14/12/2026, criterio de la dueña: beneficios cálidos, femeninos y sensoriales, sin sonar clínico ni frío). Salen solo de lo confirmado en cada ficha y de la columna C de `ingredientes.md`. Lo que va entre corchetes se completa cuando se confirme; no se publica con el corchete. Las feromonas se nombran como ingrediente y como curiosidad, nunca como promesa de atracción.
 
 ## Mía · fragancia roll-on con feromonas
-- **Confirmado:** fragancia roll-on, aroma dulce, con feromonas, inspirada en Olympéa (referencia de la dueña; ver la regla de marca sobre marcas de terceros).
+- **Confirmado:** fragancia roll-on, aroma dulce, con feromonas, inspirada en Olympéa (la dueña confirmó el 15/12/2026 que se dice en conversaciones y en orgánico; en anuncios pagados, solo con su aprobación).
 - **Rol:** producto de atracción comercial.
 - **Pendiente:** [notas olfativas según la suplidora] · [duración en la piel] · [modo de uso según la etiqueta] · [mililitros].
 - **Argumentos posibles:** formato práctico para la cartera, el ritual de aplicarla, el aroma dulce y la curiosidad por las feromonas (ver `ingredientes.md`).

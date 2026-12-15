@@ -183,3 +183,12 @@
 - La dueña conectó Instagram (@dosis_intima) con permisos de mensajes y comentarios. Se probó leyendo los mensajes directos, las conversaciones y los comentarios de las últimas 10 publicaciones, y funciona.
 - Uso: la directora lee y prepara borradores. Por la regla 6, no se envía ni se publica nada sin que la dueña apruebe el texto exacto.
 - Límite de Meta: desde aquí solo se puede responder hasta 24 h después del último mensaje de la clienta. Pasado ese plazo, la dueña responde desde la app.
+
+## 15/12/2026: conversaciones con método, envío, Olympéa y comentarios
+- **Método:** en las conversaciones se usan los beneficios de los productos con tres reglas: estrategia de venta, neuromarketing ético y SEO de conversación. Quedó en mi-negocio.md, en la setter y en servicio-cliente.
+- **Envío:** ya no hay envío gratis.
+- **Olympéa:** Mía se presenta como «inspirada en Olympéa» en conversaciones y en orgánico. En anuncios pagados, solo con aprobación. La revisión legal sigue pendiente.
+- **Comentarios:** la directora responde en público los comentarios de las próximas publicaciones, con la voz de la dueña y después de que ella apruebe el texto.
+- **Seguimientos:** los anteriores al 15/12 quedan cerrados; se trabaja de ahora en adelante.
+- **Comentarios de apoyo:** los de una amiga del 5/12 fueron solo para apoyar el contenido. No cuentan como ventas ni como clientas interesadas.
+- **Señal de demanda:** una clienta preguntó por desodorante íntimo. Quedó en Oportunidades de expansión.

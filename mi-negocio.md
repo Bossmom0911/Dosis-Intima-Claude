@@ -39,7 +39,7 @@
 - Gran Santo Domingo: mensajería local, pago contra entrega.
 - Otras provincias: Vimenpaq, pago anticipado por transferencia.
 - El envío cuesta según la ubicación; se cotiza y se confirma antes de cerrar el pedido. Tiempos de Vimenpaq: [por definir].
-- El envío gratis solo existe como promoción temporal y con las condiciones anunciadas.
+- **Ya no hay envío gratis (dueña, 15/12/2026).** La promoción de diciembre terminó. Si vuelve a haber, será una promoción temporal con condiciones anunciadas y aprobada por la dueña.
 
 ### Rol de cada producto
 - **Caricia:** producto de descubrimiento y entrada a la marca.
@@ -112,7 +112,17 @@ Cada pieza tiene un propósito. No se publica por llenar espacio ni se habla tod
 | TRES DESEOS | Información del kit | Contenido, precio y para quién es |
 | BESOS | Información del exfoliante labial (elegida por la dueña, 15/12/2026) | Qué es, precio y el Dúo Besos (sin feromonas) |
 
-Las respuestas orientan, explican y facilitan la compra sin presionar. El seguimiento: un solo mensaje amable a las 24–48 h; posventa a los 3–5 días; se respeta a quien no quiere más mensajes.
+**Método en las conversaciones (dueña, 15/12/2026):** cada respuesta usa los beneficios de nuestros productos y aplica tres reglas a la vez:
+- **Estrategia de venta:**
+  - entender qué busca la clienta;
+  - recomendar el producto o el kit que le conviene;
+  - sumar una venta cruzada natural;
+  - cerrar con un paso claro (confirmar el pedido o el sector para cotizar el envío).
+- **Neuromarketing ético:** hacer que imagine la experiencia (cómo huele y cómo se siente en la piel), contar los beneficios en positivo, usar la prueba social real (testimonios con permiso) y hablar de su momento para ella. Nada de urgencia o escasez falsa, nada de explotar inseguridades y nada de prometer atracción.
+- **SEO de conversación:** usar siempre las mismas palabras con las que la clienta busca y con las que publicamos (fragancia con feromonas, jabón corporal, aceite corporal, rosa mosqueta, vitamina E, vitamina C, exfoliante labial y el nombre de cada producto y kit), y cerrar con la palabra clave que corresponde. Así lo que dice el chat coincide con los captions, las historias y los hashtags.
+- Los beneficios salen solo de la columna C de `biblioteca/ingredientes.md`.
+
+Las respuestas orientan, explican y facilitan la compra sin presionar. El seguimiento: un solo mensaje amable a las 24–48 h; posventa a los 3–5 días; se respeta a quien no quiere más mensajes. **Corte (dueña, 15/12/2026):** los seguimientos anteriores al 15/12 están cerrados y no se retoman; se trabaja de ahora en adelante.
 
 ## Cuánto publico (referencia inicial, se ajusta con métricas)
 - **Sistema semanal (dueña, 15/12/2026):**
