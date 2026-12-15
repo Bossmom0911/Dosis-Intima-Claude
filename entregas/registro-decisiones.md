@@ -116,3 +116,9 @@
 - La dueña guardó su clave en el entorno Default (encabezado x-goog-api-key, host generativelanguage.googleapis.com).
 - Prueba gratis (listar modelos): respondió 200. Hay modelos de imagen disponibles (gemini-3.1-flash-image, gemini-3-pro-image).
 - No se ha generado ninguna imagen. Se espera su autorización de costo y tope.
+- **Plan gratis (dueña):** solo un ejemplo para el moodboard. Prueba: los modelos de imagen tienen cupo 0 en el plan gratis (error 429). No se creó nada y no hubo costo. Las imágenes con IA esperan a que la dueña decida activar la facturación.
+
+## 15/12/2026 · Contenido de hoy (pedido de la dueña: historias, estados y TikTok)
+- Hecho con imágenes de su propio perfil, que ya cumplen su estilo: Besos Scrub Labial, ¿Qué son las feromonas? y su foto con Mía.
+- Instagram: 3 historias. WhatsApp: 2 estados nuevos más el de las 8:30. TikTok: carrusel de fotos.
+- La imagen de Mía con la referencia a otra marca queda fuera de TikTok.
