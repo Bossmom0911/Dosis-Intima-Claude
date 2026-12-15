@@ -34,6 +34,7 @@ Jabón íntimo · desodorante íntimo · cuidado durante y después del afeitado
 
 | Fecha | Producto visto en Organic Place | Señales de interés de la comunidad | Costo / margen | Recomendación |
 |---|---|---|---|---|
+| 15/12/2026 | Desodorante íntimo | Una clienta lo preguntó por mensaje directo el 15/12. La dueña le respondió que todavía no lo tenemos y que le avisará cuando llegue: ella tiene el contacto, aquí no se guarda | [costo por consultar a Organic Place] | Primera señal real de demanda. Olga revisa si Organic Place lo vende y a qué costo; luego se mide el interés con una encuesta en historias. Sin compras sin aprobación |
 | 15/12/2026 | Perfume sólido premium (RD$150 c/u al por mayor) | [pendiente: encuesta o consultas] | Costo de RD$150 más el empaque; margen a calcular con un precio que la dueña decida | Evaluar después del 6/01: complemento de Mía para retocar desde la cartera |
 | 15/12/2026 | Exfoliante corporal de 8 oz (RD$180 c/u) | [pendiente] | Costo de RD$180 más el empaque | Evaluar como «paso de rutina» junto a Caricia y Roce |
 
