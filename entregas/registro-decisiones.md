@@ -93,3 +93,10 @@
 - Captions del 27/12 y el 30/12 con más fuego.
 - Banco de ideas basado en lo que más le funciona a Organic Place: teaser, humor, testimonios y sorteo.
 - Entrega: entregas/2026-12-15-directora-no-te-limites.md
+
+## 15/12/2026 · Fondos: el estilo del perfil manda
+- La dueña rechaza las infografías de los kits: se ven genéricas. El fondo de la marca es rosa y debe ser más llamativo, como el de su perfil.
+- Se revisaron 8 imágenes del perfil. El estilo quedó descrito en mi-negocio.md (estándar visual).
+- Las 5 piezas de kits (30/12 a 3/01) vuelven a «ajustar», sin imagen.
+- Prompts listos en entregas/2026-12-15-prompts-imagen-estilo-perfil.md
+- Aprendizaje: nunca usar el cielo o el jardín de las fotos como fondo final, ni degradados planos hechos a mano.
