@@ -38,3 +38,11 @@ Jabón íntimo · desodorante íntimo · cuidado durante y después del afeitado
 | 15/12/2026 | Exfoliante corporal de 8 oz (RD$180 c/u) | [pendiente] | Costo de RD$180 más el empaque | Evaluar como «paso de rutina» junto a Caricia y Roce |
 
 Antes de recomendar inventario: interés de la comunidad (comentarios, encuestas, consultas), costo, margen, demanda y potencial de recompra. Sin compras sin aprobación.
+
+## Publicación de la suplidora: aceite de rosa mosqueta (captura de la dueña, 15/12/2026)
+- La suplidora dice: «100 % puro y natural», prensado en frío, sin químicos ni aditivos; regenera (ayuda a mejorar la apariencia de cicatrices, estrías y marcas), hidrata y nutre, unifica el tono, antioxidante natural, apto para todo tipo de piel. Modo de uso: «Aplica de 2 a 3 gotas sobre la piel limpia…» (el resto queda cortado).
+- Uso en Dosis Íntima: solo los beneficios conocidos permitidos (`ingredientes.md`). No «regenera» ni «unifica el tono». No «100 % puro» para Roce Rosa Mosqueta, porque lleva feromonas y pétalos. El modo de uso queda pendiente hasta tener el texto completo y saber si aplica a nuestro aceite.
+
+## Ideas de la dueña para enero (cuando reabra el 6/01)
+- **Exfoliante de coco:** falta costo, tamaño, ingredientes, feromonas y modo de uso.
+- **Crema aclarante:** antes de decidir, revisar ingredientes completos y registro sanitario (aprobación 08).
