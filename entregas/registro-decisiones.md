@@ -152,3 +152,10 @@
   - Humanizados: 21/12 Roce Rosa Mosqueta (graba el 20/12) y 28/12 Caricia Rosa Mosqueta (graba el 27/12). Guiones listos.
   - Reutilizados: 24/12 y 31/12; el equipo los prepara el día anterior.
 - **Roce Rosa Mosqueta en Instagram:** el reel de fotos del 26/12 se quitó, porque se presenta con su voz el 21/12. En TikTok y Facebook sigue como video extra.
+
+## 15/12/2026 · «Publicamos con intención, según los números» (dueña)
+- La estrategia de cada semana sale de los números. Se revisan en el cierre del domingo y se ajusta el plan del lunes.
+- Análisis: entregas/2026-12-15-directora-estrategia-por-numeros.md
+- **Reel reutilizado del 24/12:** Caricia en la ducha (4/12), con gancho nuevo. Video en entregas/videos/2026-12-24-reel-reutilizado-caricia.mp4.
+- **Testimonio en audio:** material/testimonios/2026-12-15-testimonio-voz-kit.md. Queda pendiente la aprobación 10, por el recorte y por tapar la cara.
+- **Logo** recibido como referencia: material/visual/referencias/2026-12-15-logo-dosis-intima.jpg
