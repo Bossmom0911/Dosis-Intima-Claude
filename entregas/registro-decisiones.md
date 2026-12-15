@@ -111,3 +111,8 @@
 - **07 Kits con rosa mosqueta:** +RD$50 por cada producto cambiado. Se aplicó en mi-negocio.md. El dúo «Ritual Rosa Mosqueta» sigue en evaluación.
 - **08 Crema aclarante:** la dueña pide revisarla («elaborados profesionalmente en un laboratorio… sí, revisa todo»). Olga pide la ficha completa a Organic Place cuando reabra el 6/01. Hasta entonces no hay contenido de aclarar zonas.
 - **Nueva aprobación 09:** datos del antes y después del 22/12.
+
+## 15/12/2026 · Gemini conectado (prueba gratis superada)
+- La dueña guardó su clave en el entorno Default (encabezado x-goog-api-key, host generativelanguage.googleapis.com).
+- Prueba gratis (listar modelos): respondió 200. Hay modelos de imagen disponibles (gemini-3.1-flash-image, gemini-3-pro-image).
+- No se ha generado ninguna imagen. Se espera su autorización de costo y tope.
