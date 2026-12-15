@@ -122,6 +122,7 @@ Las respuestas orientan, explican y facilitan la compra sin presionar. El seguim
   - Todo lo que creamos debe sentirse humanizado.
   - **Nunca se crea contenido el mismo día:** las imágenes y los textos quedan listos el día anterior.
   - **Calendario fijo (dueña, 15/12/2026):**
+  - **Testimonios (dueña, 15/12/2026):** van como reel. Se suben primero como reel de prueba de Instagram; a las 24 h se agregan al perfil y se recomparten a historias.
     - La dueña graba el reel humanizado el **domingo** (de 15 a 30 s) y sale el **lunes**.
     - El reel reutilizado sale el **jueves**: la analista elige con métricas qué funcionó y se adapta con un gancho nuevo.
     - El carrusel va a mitad de semana.

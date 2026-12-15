@@ -168,3 +168,9 @@
 - Decisión de la dueña: «Ocultar datos personales, dejar fragmentos». El audio va completo. El video usa solo su voz sobre la foto del kit Tres Deseos, con subtítulos, sin su cara ni su nombre.
 - Sale el 30/12 en una historia de IG, un estado de WhatsApp y videos extra en TikTok y Facebook.
 - Aviso dado: la frase «entre las piernas» puede limitar el alcance en Meta y TikTok. Si una red lo restringe, no se cambian palabras para esquivar el filtro. Solo se publica en orgánico, nunca en anuncios pagados.
+
+## 15/12/2026: testimonios como reel de prueba
+- Los testimonios se suben como reel. Primero van como reel de prueba de Instagram; a las 24 h se agregan al perfil y se recomparten a historias. La regla quedó en mi-negocio.md.
+- La clienta del testimonio 1 tiene el kit Experiencia Dosis Íntima (los 4), así que el video se rehízo con ese kit y la palabra REGALO. Ya no va con Tres Deseos.
+- Fechas del testimonio 1: reel de prueba el 30/12; perfil, historias, WhatsApp, TikTok y Facebook el 31/12, junto a la publicación del kit Experiencia.
+- Fechas del testimonio 2 (Caricia): reel de prueba el 16/12; perfil e historias el 17/12.
