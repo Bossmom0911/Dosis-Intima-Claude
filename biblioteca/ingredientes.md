@@ -46,8 +46,9 @@
 **C. Cómo decirlo**
 - ✅ «Aceite corporal de rosa mosqueta, un aceite vegetal rico en omega 3 y 6», «textura», «aroma», «ritual después del baño», «piel suave al tacto».
 - ✅ Rutina: Caricia Rosa Mosqueta en el baño y Roce Rosa Mosqueta después, sobre la piel aún tibia.
-- ❌ «Borra cicatrices», «quita manchas», «regenera», «cura» (son claims médicos o cosméticos sin respaldo en nuestro producto).
-- ❌ «Aclara axilas, cuello o entrepierna», «quita estrías», «suaviza líneas finas». Circulan en el mercado (ver abajo), pero no están comprobados en nuestro producto y además juegan con inseguridades del cuerpo; Meta revisa con lupa los anuncios que hablan de aclarar zonas del cuerpo.
+- ✅ **Beneficio conocido (aprobado por la dueña el 15/12/2026):** «La rosa mosqueta es conocida por ayudar a mejorar la apariencia de cicatrices y estrías con uso constante. Cada piel es diferente.» También: «conocida por hidratar y nutrir la piel», «rica en antioxidantes». Siempre como fama del ingrediente, nunca como garantía. Va mejor en el aceite (se deja puesto) que en el jabón (se enjuaga).
+- ❌ «Borra cicatrices», «quita manchas», «regenera», «cura», «resultados garantizados».
+- ❌ «Aclara axilas, cuello o entrepierna», «quita estrías». Circulan en el mercado (ver abajo), pero juegan con inseguridades del cuerpo y Meta revisa con lupa los anuncios que hablan de aclarar zonas.
 
 **D. Lo que dice el mercado (grupo de emprendedoras, capturas de la dueña del 15/12/2026)**
 - Otras vendedoras le atribuyen al aceite de rosa mosqueta: aclarar axilas, cuello y entrepierna; mejorar estrías y cicatrices; «regenerar»; suavizar líneas finas. Son afirmaciones de vendedoras, no evidencia. Lo que sí está respaldado es lo de la columna A.
@@ -67,6 +68,7 @@
 
 **C. Cómo decirlo**
 - ✅ «Jabón de rosa mosqueta con vitamina C» (como ingrediente), «un baño que se siente fresco», «el primer paso de tu ritual».
+- ✅ Beneficio conocido (15/12/2026): «la vitamina C es conocida por su poder antioxidante». Sin hablar de luminosidad en el jabón: ese beneficio se estudia en sueros que se dejan puestos.
 - ❌ «Ilumina», «aclara», «antimanchas», «colágeno».
 
 ---
@@ -82,6 +84,7 @@
 
 **C. Cómo decirlo**
 - ✅ «Con vitamina E», «textura suave», «piel que se siente cuidada».
+- ✅ Beneficio conocido (15/12/2026): «la vitamina E es conocida por ser antioxidante y ayudar a mantener la piel hidratada».
 - ❌ «Repara», «antiedad», «cura resequedad».
 
 ---
