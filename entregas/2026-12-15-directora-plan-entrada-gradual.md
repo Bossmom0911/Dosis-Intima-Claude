@@ -8,7 +8,7 @@ Pedido de la dueña: entrar «chin a chin» con la rosa mosqueta, aprovechar que
 |---|---|---|---|
 | 16–20/12 (ya en el panel) | Regalos y kits (línea Original) | Todos los días | Guía de regalo, Caricia, carta, Mía |
 | 21/12 | Rosa mosqueta como **ingrediente** (aviso) | Historia + estado | Carrusel «beneficios conocidos» |
-| 22–28/12 (nuevo en el panel) | **Edición de temporada vitamina E** + Navidad. Primer producto RM: **Roce Rosa Mosqueta** (26/12) | Todos los días (Nochebuena y Navidad solo con saludo) | 22 carrusel «Edición de temporada» · 23 reel «Cinco kits» · 26 reel «Te presento Roce Rosa Mosqueta» |
+| 22–28/12 (nuevo en el panel) | **Edición de temporada vitamina E** + Navidad. Primer producto RM: **Roce Rosa Mosqueta** (26/12) | Todos los días (Nochebuena y Navidad solo con saludo) | 22 carrusel «Edición de temporada» · 26 reel «Te presento Roce Rosa Mosqueta». El reel «Cinco kits» pasó al 16/12. |
 | 29/12–4/01 | Segundo paso RM: **Caricia Rosa Mosqueta**, ritual jabón + aceite y Año Nuevo | Todos los días | Lo arma la rutina del sábado 27/12 |
 | 5–11/01 | Kits en transición (según tu decisión 07) + **exfoliante de coco** si ya hay ficha y costo | Todos los días | Lo arma la rutina del sábado 3/01 |
 
