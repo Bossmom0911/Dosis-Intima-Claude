@@ -20,7 +20,7 @@ Lo que va entre corchetes lo completa la dueña en cada caso. Nada de esto se en
 > • [productos o kit] · RD$[precio]
 > • Envío por Vimenpaq a [provincia]: RD$250
 > • Total: RD$[total]
-> El pago es por adelantado, por transferencia: [datos de transferencia de la dueña]. Cuando me envíes el comprobante, preparo tu pedido con mucho cariño y te digo qué día sale ✨
+> El pago es por adelantado, por transferencia: [datos de transferencia de la dueña]. Cuando me envíes el comprobante, preparo tu pedido con mucho cariño y lo envío ese mismo día ✨
 
 ## 3. Pago recibido
 > ¡Recibido, reina! 💗 Ya estamos preparando tu pedido. En cuanto salga te comparto [la guía de Vimenpaq / la hora aproximada de la mensajería].
@@ -32,8 +32,10 @@ Lo que va entre corchetes lo completa la dueña en cada caso. Nada de esto se en
 **Gran Santo Domingo:**
 > La mensajería entrega en unas [3.5 / 5 / 6] horas aproximadamente desde que sale tu pedido, hermosa 💗 Te aviso en cuanto vaya en camino.
 
-**Provincias (Vimenpaq; tiempos aún sin confirmar):**
-> Con gusto te ayudo, hermosa. Déjame confirmarlo para darte el dato exacto y no decirte algo que no sea. Te escribo en cuanto lo tenga 💗
+**Provincias (Vimenpaq):**
+> Tu pedido sale el mismo día en que recibo tu pago, hermosa (si es domingo, sale el lunes) 💗 Te comparto la guía de Vimenpaq para que puedas darle seguimiento hasta que llegue.
+
+*(No se promete el tiempo de llegada: depende de Vimenpaq.)*
 
 ## 6. «¿El paquete es discreto?»
 > Te cuento con total sinceridad, preciosa: por ahora nuestro empaque exterior lleva la marca Dosis Íntima. Si te preocupa algo de la entrega, dime y lo vemos juntas 🌸

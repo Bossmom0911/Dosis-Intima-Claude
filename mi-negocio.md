@@ -43,7 +43,7 @@
   4. Se da el **total**: producto + envío confirmado.
 - **Cuándo se dice el tiempo de entrega** (sugerencia de la directora, pendiente de aprobación):
   - **Gran Santo Domingo:** al confirmar el pedido, se acuerda el día y el horario en que la clienta puede recibirlo. Cuando el paquete sale, se le avisa: «Tu pedido ya va en camino; la mensajería entrega en unas [X] horas aprox.».
-  - **Provincias:** cuando llega el comprobante de pago, se le dice qué día sale. Cuando sale, se le comparte la guía con el tiempo aproximado de Vimenpaq.
+  - **Provincias:** cuando llega el comprobante de pago, se le dice que su pedido sale ese mismo día (o el lunes, si es domingo). Cuando sale, se le comparte la guía de Vimenpaq, sin prometer cuándo llega.
 - Gran Santo Domingo: mensajería local, **pago contra entrega**. La clienta paga al recibir: en efectivo al mensajero o por transferencia a la dueña.
 - **Tarifas de la mensajería local, Dimaiky Express** (tabla enviada por la dueña el 15/12/2026, en `material/envios/2026-12-15-tarifas-mensajeria-dimaiky.png`). Los tiempos son aproximados y los da la mensajería:
 
@@ -60,7 +60,7 @@
 
   - **Cómo se cobra:** la clienta paga la tarifa de la zona además del producto. Por ejemplo, Piel de Tentación RD$800 + envío a Santo Domingo Oeste RD$300 = RD$1,100, como en una venta real del 12/12. [La dueña confirma si siempre se cobra igual que la tarifa de la mensajería.]
   - **Cómo se dicen los tiempos:** como aproximados («la mensajería entrega en unas X horas»), nunca como una garantía.
-- Otras provincias: Vimenpaq, **pago anticipado** por transferencia, antes del envío. **A la clienta se le cobra RD$250 por el envío a cualquier provincia** (dueña, 15/12/2026). Es un precio fijo, así que se puede dar sin coordinar antes. A Vimenpaq le cuesta unos RD$170 (estimado de la dueña; falta verificarlo con el recibo del 14/12). Tiempos: [por confirmar].
+- Otras provincias: Vimenpaq, **pago anticipado** por transferencia, antes del envío. **A la clienta se le cobra RD$250 por el envío a cualquier provincia** (dueña, 15/12/2026). Es un precio fijo, así que se puede dar sin coordinar antes. A Vimenpaq le cuesta unos RD$170 (estimado de la dueña; falta verificarlo con el recibo del 14/12). **Cuándo sale (dueña, 15/12/2026):** el pedido se entrega a Vimenpaq el mismo día en que se recibe el pago. Si el pago llega un domingo, sale el lunes. **El tiempo de llegada no se le dice a la clienta**, porque depende de Vimenpaq. Se le comparte la guía para que dé seguimiento.
 - El envío cuesta según la ubicación; se cotiza y se confirma antes de cerrar el pedido. Tiempos de Vimenpaq: [por definir].
 - **Ya no hay envío gratis (dueña, 15/12/2026).** La promoción de diciembre terminó. Si vuelve a haber, será una promoción temporal con condiciones anunciadas y aprobada por la dueña.
 

@@ -221,3 +221,6 @@
 
 ## 15/12/2026: precio del envío a provincias
 - A la clienta se le cobra RD$250 fijo por el envío a provincias por Vimenpaq; a la dueña le cuesta unos RD$170 (por verificar). Ese precio se puede dar sin coordinar antes. En el Gran Santo Domingo se sigue coordinando con la mensajería antes de cotizar.
+
+## 15/12/2026: salida de los pedidos a provincias
+- Con el pago recibido, el pedido se entrega a Vimenpaq ese mismo día; si es domingo, el lunes. No se le dice a la clienta cuánto tarda en llegar porque depende de Vimenpaq: se le comparte la guía.
