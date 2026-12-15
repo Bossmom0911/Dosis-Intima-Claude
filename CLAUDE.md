@@ -13,6 +13,7 @@ Esta carpeta es la oficina de Dosis Íntima. La **directora** (skill `/directora
 | Datos del negocio: catálogo, precios, clienta, objetivo, pilares, palabras clave, voz, identidad visual | `mi-negocio.md` (fuente única) |
 | Fichas de producto, biblioteca de ingredientes, novedades de Organic Place, oportunidades de expansión | `biblioteca/` (lo mantiene olga) |
 | Material real: chats sin datos personales, números de la semana, fotos y videos aprobados | `material/` |
+| Tácticas de contenido guardadas por la dueña | `material/estrategia/tacticas-contenido-que-vende.md` |
 | Entregas y borradores | `entregas/AAAA-MM-DD-agente-tema.md`; videos en `entregas/videos/` |
 | Decisiones de la dueña | `entregas/registro-decisiones.md` |
 | Métricas y números de la semana | dashboard «Oficina Dosis Íntima» |
