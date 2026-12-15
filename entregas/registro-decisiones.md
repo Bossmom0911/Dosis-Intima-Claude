@@ -215,3 +215,6 @@
 - Pagos: en el Gran Santo Domingo, contra entrega, en efectivo al mensajero o por transferencia a la dueña. En provincias, por Vimenpaq, con pago anticipado.
 - Propuesta de la directora (pendiente de aprobación) sobre cuándo se dice el tiempo de entrega: en Santo Domingo, se acuerdan el día y el horario al confirmar y se da el tiempo aproximado cuando el paquete sale; en provincias, el día de salida se dice al recibir el pago y el tiempo de Vimenpaq va con la guía.
 - La dueña revisará el envío de Vimenpaq del 14/12 para conocer la tarifa y el tiempo de provincias.
+
+## 15/12/2026: tarifa de Vimenpaq
+- La dueña estima que Vimenpaq cobra unos RD$170 por envío. Queda como referencia interna hasta verificarlo con el recibo del 14/12, y se sigue confirmando antes de cotizar. Los tiempos están por confirmar.

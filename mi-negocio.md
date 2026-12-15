@@ -60,7 +60,7 @@
 
   - **Cómo se cobra:** la clienta paga la tarifa de la zona además del producto. Por ejemplo, Piel de Tentación RD$800 + envío a Santo Domingo Oeste RD$300 = RD$1,100, como en una venta real del 12/12. [La dueña confirma si siempre se cobra igual que la tarifa de la mensajería.]
   - **Cómo se dicen los tiempos:** como aproximados («la mensajería entrega en unas X horas»), nunca como una garantía.
-- Otras provincias: Vimenpaq, **pago anticipado** por transferencia, antes del envío. Tarifas y tiempos: [la dueña los revisa con el envío del 14/12].
+- Otras provincias: Vimenpaq, **pago anticipado** por transferencia, antes del envío. Referencia interna: unos **RD$170 por envío** (estimado de la dueña, 15/12/2026, falta verificarlo con el recibo del 14/12). Como en Santo Domingo, se confirma antes de cotizar. Tiempos: [por confirmar].
 - El envío cuesta según la ubicación; se cotiza y se confirma antes de cerrar el pedido. Tiempos de Vimenpaq: [por definir].
 - **Ya no hay envío gratis (dueña, 15/12/2026).** La promoción de diciembre terminó. Si vuelve a haber, será una promoción temporal con condiciones anunciadas y aprobada por la dueña.
 
