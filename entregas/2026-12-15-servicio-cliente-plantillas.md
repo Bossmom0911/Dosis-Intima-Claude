@@ -3,19 +3,24 @@
 Agente: servicio-cliente · 15/12/2026
 Lo que va entre corchetes lo completa la dueña en cada caso. Nada de esto se envía sin su aprobación.
 
+## 0. Cuando la clienta da su sector (siempre, en todas las zonas)
+> ¡Perfecto, hermosa! Dame un momentico para coordinar tu envío con la mensajería y te confirmo el total 💗
+
+*(No se da ningún precio de envío sin que la mensajería lo confirme.)*
+
 ## 1. Confirmar pedido: Gran Santo Domingo
 > ¡Gracias por elegir Dosis Íntima, hermosa! 💗 Te confirmo tu pedido:
 > • [productos o kit] · RD$[precio]
-> • Envío a [sector]: RD$[tarifa de la zona, tabla de mi-negocio.md]
-> • Total: RD$[total], **pago contra entrega**
-> Para coordinar la entrega, compárteme la dirección y un número de contacto. Te aviso cuando salga ✨
+> • Envío a [sector]: RD$[costo confirmado por la mensajería]
+> • Total: RD$[total], **pago contra entrega**: puedes pagarle al mensajero o transferirme cuando lo recibas
+> ¿Qué día y en qué horario te queda mejor recibirlo? Compárteme también la dirección y un número de contacto ✨
 
 ## 2. Confirmar pedido: otras provincias (Vimenpaq)
 > ¡Gracias por elegirnos, preciosa! 💗 Te comparto los detalles:
 > • [productos o kit] · RD$[precio]
-> • Envío por Vimenpaq a [provincia]: RD$[tarifa confirmada por la dueña]
+> • Envío por Vimenpaq a [provincia]: RD$[costo confirmado]
 > • Total: RD$[total]
-> El pago es por adelantado, por transferencia: [datos de transferencia de la dueña]. Cuando me envíes el comprobante, preparo tu pedido con mucho cariño y te comparto la guía ✨
+> El pago es por adelantado, por transferencia: [datos de transferencia de la dueña]. Cuando me envíes el comprobante, preparo tu pedido con mucho cariño y te digo qué día sale ✨
 
 ## 3. Pago recibido
 > ¡Recibido, reina! 💗 Ya estamos preparando tu pedido. En cuanto salga te comparto [la guía de Vimenpaq / la hora aproximada de la mensajería].
@@ -81,7 +86,7 @@ Lo que va entre corchetes lo completa la dueña en cada caso. Nada de esto se en
 ---
 
 **Para que la dueña confirme:**
-- Tarifas del Gran Santo Domingo: ✅ recibidas el 15/12. Falta confirmar si la clienta paga la misma tarifa de la mensajería.
+- Tarifas del Gran Santo Domingo: recibidas como referencia. El envío siempre se confirma con la mensajería antes de cotizar.
 - Tiempos de Vimenpaq.
 - Datos de transferencia: los pega ella; no se guardan aquí.
 - Modo de uso oficial de cada producto.

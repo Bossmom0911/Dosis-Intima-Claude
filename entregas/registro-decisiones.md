@@ -208,3 +208,10 @@
 ## 15/12/2026: tarifas de envío del Gran Santo Domingo
 - La dueña envió la tabla de zonas, tarifas y tiempos aproximados de la mensajería local, Dimaiky Express. Quedó en mi-negocio.md, en Envíos, y la imagen en material/envios/.
 - Las plantillas de servicio al cliente ya usan esas tarifas. Siguen pendientes los tiempos y tarifas de Vimenpaq para provincias.
+
+## 15/12/2026: el envío siempre se coordina antes de cotizar
+- Motivo: el 12/12 se cobraron RD$350 por un envío a Santo Domingo Este que costó RD$400, y la diferencia salió del pedido.
+- Regla: en todas las zonas, primero se coordina con la mensajería y después se da el total. La tabla de Dimaiky es solo una referencia interna.
+- Pagos: en el Gran Santo Domingo, contra entrega, en efectivo al mensajero o por transferencia a la dueña. En provincias, por Vimenpaq, con pago anticipado.
+- Propuesta de la directora (pendiente de aprobación) sobre cuándo se dice el tiempo de entrega: en Santo Domingo, se acuerdan el día y el horario al confirmar y se da el tiempo aproximado cuando el paquete sale; en provincias, el día de salida se dice al recibir el pago y el tiempo de Vimenpaq va con la guía.
+- La dueña revisará el envío de Vimenpaq del 14/12 para conocer la tarifa y el tiempo de provincias.

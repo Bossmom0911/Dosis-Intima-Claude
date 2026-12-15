@@ -36,8 +36,18 @@
 - Un dúo propio «Ritual Rosa Mosqueta» (jabón + aceite) sigue en evaluación, sin nombre, precio ni descuento hasta que la dueña lo apruebe.
 
 ### Envíos
-- Gran Santo Domingo: mensajería local, pago contra entrega.
+- **Regla de oro (dueña, 15/12/2026): antes de dar el precio del envío, siempre se coordina con la mensajería, en todas las zonas.** El 12/12 se cobraron RD$350 por un envío a Santo Domingo Este que costó RD$400, y la diferencia salió del pedido. Por eso la tabla de abajo es solo una referencia interna: no se le da a la clienta sin confirmar.
+  1. La clienta da su sector.
+  2. Se responde: «Dame un momentico para coordinar tu envío con la mensajería y te confirmo el total 💗».
+  3. La dueña confirma el costo con la mensajería.
+  4. Se da el **total**: producto + envío confirmado.
+- **Cuándo se dice el tiempo de entrega** (sugerencia de la directora, pendiente de aprobación):
+  - **Gran Santo Domingo:** al confirmar el pedido, se acuerda el día y el horario en que la clienta puede recibirlo. Cuando el paquete sale, se le avisa: «Tu pedido ya va en camino; la mensajería entrega en unas [X] horas aprox.».
+  - **Provincias:** cuando llega el comprobante de pago, se le dice qué día sale. Cuando sale, se le comparte la guía con el tiempo aproximado de Vimenpaq.
+- Gran Santo Domingo: mensajería local, **pago contra entrega**. La clienta paga al recibir: en efectivo al mensajero o por transferencia a la dueña.
 - **Tarifas de la mensajería local, Dimaiky Express** (tabla enviada por la dueña el 15/12/2026, en `material/envios/2026-12-15-tarifas-mensajeria-dimaiky.png`). Los tiempos son aproximados y los da la mensajería:
+
+*Referencia interna; se confirma siempre con la mensajería antes de cotizar.*
 
 | Zona | Envío | Tiempo aprox. |
 |---|---|---|
@@ -48,10 +58,9 @@
 | Boca Chica | desde RD$400 | hasta 6 h |
 | Haina, San Cristóbal, Pedro Brand | varía: se cotiza | hasta 6 h |
 
-  - **«Desde» y «varía»:** la tarifa exacta se confirma con la mensajería antes de cerrar el pedido.
   - **Cómo se cobra:** la clienta paga la tarifa de la zona además del producto. Por ejemplo, Piel de Tentación RD$800 + envío a Santo Domingo Oeste RD$300 = RD$1,100, como en una venta real del 12/12. [La dueña confirma si siempre se cobra igual que la tarifa de la mensajería.]
   - **Cómo se dicen los tiempos:** como aproximados («la mensajería entrega en unas X horas»), nunca como una garantía.
-- Otras provincias: Vimenpaq, pago anticipado por transferencia.
+- Otras provincias: Vimenpaq, **pago anticipado** por transferencia, antes del envío. Tarifas y tiempos: [la dueña los revisa con el envío del 14/12].
 - El envío cuesta según la ubicación; se cotiza y se confirma antes de cerrar el pedido. Tiempos de Vimenpaq: [por definir].
 - **Ya no hay envío gratis (dueña, 15/12/2026).** La promoción de diciembre terminó. Si vuelve a haber, será una promoción temporal con condiciones anunciadas y aprobada por la dueña.
 
