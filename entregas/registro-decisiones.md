@@ -122,3 +122,10 @@
 - Hecho con imágenes de su propio perfil, que ya cumplen su estilo: Besos Scrub Labial, ¿Qué son las feromonas? y su foto con Mía.
 - Instagram: 3 historias. WhatsApp: 2 estados nuevos más el de las 8:30. TikTok: carrusel de fotos.
 - La imagen de Mía con la referencia a otra marca queda fuera de TikTok.
+
+## 15/12/2026 · Imágenes gratis: fondo con IA + producto real
+- Método: la dueña genera solo el fondo (satén, podio y lirios) en una app gratis. El equipo coloca encima los productos reales recortados, con sombra, reflejo y títulos. Así las etiquetas quedan idénticas.
+- Primer fondo: material/visual/referencias/2026-12-15-fondo-podio-satin-lirios.png
+- Primera imagen: Dúo Besos (3/01), entregas/imagenes/2027-01-03-kit-duo-besos.png. En el panel queda «lista» y su palabra clave pasa a BESOS.
+- Script: entregas/imagenes/componer-kit-sobre-fondo.py
+- Pendiente: el recorte de Roce está cortado por un lado. Para los kits con Roce y Caricia se necesita una foto limpia de cada producto, de frente.
