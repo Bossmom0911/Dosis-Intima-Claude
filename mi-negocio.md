@@ -88,7 +88,9 @@
 - No depender de descuentos para vender.
 
 ### Costos (para márgenes)
-Costo por unidad (dado por la dueña el 15/12/2026): Mía RD$150 · Roce Original RD$150 · Roce Rosa Mosqueta RD$150 · Caricia Original RD$90 · Caricia Rosa Mosqueta RD$90 · Besos RD$50 · Empaque por pedido: **menos de RD$50** (dueña, 15/12/2026; para los cálculos se usan RD$50) · [costo de la muestra de Caricia] · [costo de la tarjeta de gracias].
+Costo por unidad (dado por la dueña el 15/12/2026): Mía RD$150 · Roce Original RD$150 · Roce Rosa Mosqueta RD$150 · Caricia Original RD$90 · Caricia Rosa Mosqueta RD$90 · Besos RD$50 · Muestra de Caricia RD$25 (se cuenta como producto, no como material).
+
+**Materiales (dueña, 15/12/2026):** tarjeta de agradecimiento RD$11.50 · etiqueta RD$11.50 · sticker RD$11.50 · bolsa holográfica RD$6.76.
 
 | Producto | Precio | Costo | Margen bruto (antes de empaque) |
 |---|---|---|---|
@@ -99,16 +101,21 @@ Costo por unidad (dado por la dueña el 15/12/2026): Mía RD$150 · Roce Origina
 | Caricia Rosa Mosqueta | 300 | 90 | 210 (70 %) |
 | Besos | 200 | 50 | 150 (75 %) |
 
-| Kit | Precio | Costo | Margen bruto (antes de empaque) |
-|---|---|---|---|
-| Dúo Besos | 750 | 200 | 550 (73 %) |
-| Piel de Tentación | 800 | 240 | 560 (70 %) |
-| Dúo Sensual | 1,000 | 300 | 700 (70 %) |
-| Tres Deseos | 1,200 | 390 | 810 (68 %) |
-| Experiencia Dosis Íntima | 1,400 | 440 | 960 (69 %) |
+**Costo completo por kit (tabla de la dueña, 15/12/2026; manda sobre el cálculo anterior):**
+
+| Kit | Precio | Productos | Materiales y empaque | Costo total | Ganancia | Margen |
+|---|---|---|---|---|---|---|
+| Dúo Besos | 750 | 200 | 48.26 | 248.26 | 501.74 | 67 % |
+| Piel de Tentación | 800 | 240 | 41.26 | 281.26 | 518.74 | 65 % |
+| Dúo Sensual | 1,000 | 350 | 50.26 | 400.26 | 599.74 | 60 % |
+| Tres Deseos | 1,200 | 440 | 50.26 | 490.26 | 709.74 | 59 % |
+| Experiencia Dosis Íntima | 1,400 | 490 | 57.26 | 547.26 | 852.74 | 61 % |
+
+- **Productos sueltos:** el costo completo depende de lo que lleve la entrega. Ejemplo real (venta de Mía, 15/12/2026): Mía 150 + muestra de Caricia 25 + tarjeta 11.50 = **RD$186.50**, ganancia RD$413.50 (69 %).
+- [Por confirmar: en la tabla de la dueña, los kits con Roce tienen RD$50 más de costo de productos (Dúo Sensual 350, Tres Deseos 440, Experiencia 490) que con el costo de Roce de RD$150. ¿Roce cuesta RD$200 o el kit incluye algo más?]
 
 - Original y Rosa Mosqueta cuestan lo mismo: cambiar una por otra dentro de un kit no cambia el costo.
-- El margen real es menor: hay que restar el empaque (hasta RD$50), la muestra de Caricia si va y la tarjeta de gracias.
+- La tabla de márgenes por producto es antes de materiales. Para el costo completo se suman los materiales que lleve la entrega y la muestra de Caricia si va.
 - **Qué lleva cada pedido (dueña, 15/12/2026):**
   - todos los pedidos llevan una **tarjeta de gracias**;
   - los pedidos **que no traen el jabón** llevan además una **muestra de Caricia**.

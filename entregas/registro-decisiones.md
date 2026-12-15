@@ -256,3 +256,7 @@
 - Empaque: menos de RD$50 por pedido.
 - Cada pedido lleva una tarjeta de gracias; los que no traen jabón llevan además una muestra de Caricia.
 - Pagos: transferencia. Falta confirmar si en Santo Domingo el mensajero puede cobrar en efectivo, como se dijo antes.
+
+## 15/12/2026: costos de materiales y costo completo por kit
+- La dueña dio el costo completo de cada kit (productos + materiales) y el de cada material: tarjeta, etiqueta y sticker RD$11.50 cada uno; bolsa holográfica RD$6.76; muestra de Caricia RD$25, que se cuenta como producto. Quedó en mi-negocio.md con la ganancia y el margen de cada kit.
+- Por confirmar: en su tabla, los kits con Roce suman RD$50 más de productos que con el costo de Roce de RD$150.
