@@ -13,7 +13,7 @@
 ---
 
 ## Feromonas
-**Dónde están:** Mía, Roce Original, Roce Rosa Mosqueta y Caricia Original, según la suplidora. **No** en Caricia Rosa Mosqueta ni en Besos, salvo que se confirme.
+**Dónde están:** Mía, Roce Original, Roce Rosa Mosqueta, Caricia Original y Caricia Rosa Mosqueta (confirmado por la dueña el 15/12/2026). **No** en Besos.
 
 **A. Evidencia general**
 - En humanos, la existencia de feromonas sexuales sigue en debate. Las moléculas más estudiadas (androstadienona y estratetraenol) no se identificaron con el método estándar de bioensayo, y revisiones críticas consideran débil la evidencia ([Wyatt, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4375873); [Wyatt, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7209928)).
@@ -47,6 +47,12 @@
 - ✅ «Aceite corporal de rosa mosqueta, un aceite vegetal rico en omega 3 y 6», «textura», «aroma», «ritual después del baño», «piel suave al tacto».
 - ✅ Rutina: Caricia Rosa Mosqueta en el baño y Roce Rosa Mosqueta después, sobre la piel aún tibia.
 - ❌ «Borra cicatrices», «quita manchas», «regenera», «cura» (son claims médicos o cosméticos sin respaldo en nuestro producto).
+- ❌ «Aclara axilas, cuello o entrepierna», «quita estrías», «suaviza líneas finas». Circulan en el mercado (ver abajo), pero no están comprobados en nuestro producto y además juegan con inseguridades del cuerpo; Meta revisa con lupa los anuncios que hablan de aclarar zonas del cuerpo.
+
+**D. Lo que dice el mercado (grupo de emprendedoras, capturas de la dueña del 15/12/2026)**
+- Otras vendedoras le atribuyen al aceite de rosa mosqueta: aclarar axilas, cuello y entrepierna; mejorar estrías y cicatrices; «regenerar»; suavizar líneas finas. Son afirmaciones de vendedoras, no evidencia. Lo que sí está respaldado es lo de la columna A.
+- Señal de demanda: hay clientas que piden el aceite de rosa mosqueta solo, sin nada más.
+- Oportunidad honesta: una pieza educativa tipo «Rosa mosqueta: lo que sí y lo que no». Nos diferencia de quien promete de más y genera confianza.
 
 ---
 
