@@ -178,3 +178,8 @@
 ## 15/12/2026: nueva agente de servicio al cliente
 - La dueña pidió una agente de servicio al cliente. Se creó `servicio-cliente`, que atiende lo que pasa después de la venta: pedidos, pago, envío, seguimiento, posventa, recompra, reclamaciones y clientas molestas. La setter sigue con la venta por palabra clave.
 - Sus primeras plantillas son borradores para aprobación: entregas/2026-12-15-servicio-cliente-plantillas.md.
+
+## 15/12/2026: conector de Instagram
+- La dueña conectó Instagram (@dosis_intima) con permisos de mensajes y comentarios. Se probó leyendo los mensajes directos, las conversaciones y los comentarios de las últimas 10 publicaciones, y funciona.
+- Uso: la directora lee y prepara borradores. Por la regla 6, no se envía ni se publica nada sin que la dueña apruebe el texto exacto.
+- Límite de Meta: desde aquí solo se puede responder hasta 24 h después del último mensaje de la clienta. Pasado ese plazo, la dueña responde desde la app.
