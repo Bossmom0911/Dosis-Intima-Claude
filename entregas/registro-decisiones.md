@@ -243,3 +243,6 @@
 ## 15/12/2026: servicio-cliente, experta en ventas
 - La dueña pidió que la agente de servicio al cliente sea experta en ventas. Se reescribió con este método: leer la señal de compra, vender la experiencia, recomendar con preguntas, subir el pedido con kits, resolver objeciones, cerrar de forma ética, hacer posventa con recompra y referidos, y medir cada semana.
 - En cada respuesta marca la etapa y «la jugada». Mantiene todas las reglas de marca, envíos y cambios.
+
+## 15/12/2026: los kits no cambian de precio
+- La dueña aclaró que los kits nunca cambian de precio: Original mientras haya y rosa mosqueta cuando se agote, siempre al mismo precio. Esto reemplaza el +RD$50 por producto en kits de la aprobación 07. Solo el producto suelto en rosa mosqueta cuesta RD$50 más (Roce RD$500, Caricia RD$300).

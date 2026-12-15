@@ -32,10 +32,8 @@
 | Experiencia Dosis Íntima | Mía + Roce + Caricia + Besos | 1,400 |
 
 - Los kits llevan las versiones **Original** de Roce y Caricia (confirmado por la dueña el 14/12/2026). Precios y kits definitivos: no volver a pedir confirmación salvo que ella comunique un cambio.
-- **Kits con rosa mosqueta (dueña, aprobación 07, 15/12/2026): +RD$50 por cada producto cambiado a rosa mosqueta.** Vale **mientras quede línea Original** y la clienta prefiera rosa mosqueta. Precios resultantes con todo en rosa mosqueta: Piel de Tentación 850 · Dúo Sensual 1,050 · Tres Deseos 1,300 · Experiencia 1,500 (Dúo Besos no cambia).
-- **Cuando se agote la línea Original (dueña, 15/12/2026):**
-  - **Kits:** pasan a llevar rosa mosqueta **al mismo precio de siempre** (800, 1,000, 1,200, 1,400). El costo es el mismo, así que el margen no cambia. Cuando se agote, se anuncia.
-  - **Producto suelto:** si piden Roce o Caricia Original, se le cuenta que se agotó por temporada, se le recomienda la versión rosa mosqueta con sus beneficios y se le explica la diferencia de precio: Roce RD$500 (+50) y Caricia RD$300 (+50).
+- **Precio de los kits (dueña, 15/12/2026; reemplaza el +RD$50 de la aprobación 07): los kits nunca cambian de precio.** Llevan la versión Original mientras haya. Cuando se agote, pasan a llevar rosa mosqueta al mismo precio (800, 1,000, 1,200, 1,400; Dúo Besos 750), y ese día se anuncia el cambio. El costo es el mismo, así que el margen no cambia.
+- **Producto suelto:** la versión rosa mosqueta cuesta RD$50 más que la Original: Roce Rosa Mosqueta RD$500 y Caricia Rosa Mosqueta RD$300. Si piden la Original suelta y ya se agotó, se le cuenta que era de temporada, se le recomienda la rosa mosqueta con sus beneficios y se le explica la diferencia.
 - Un dúo propio «Ritual Rosa Mosqueta» (jabón + aceite) sigue en evaluación, sin nombre, precio ni descuento hasta que la dueña lo apruebe.
 
 ### Envíos

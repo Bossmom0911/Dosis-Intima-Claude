@@ -137,9 +137,8 @@ Todas salen de `mi-negocio.md`. Si cambian allí, mandan allí.
   3. Reemplazo del producto sin costo.
   4. Quién paga el envío del reemplazo, los plazos y las compensaciones: **DECIDE LA DUEÑA**.
 - **No le gustó o se arrepintió** (producto sin daño): no hay cambio por preferencia. Se responde con cariño y se ofrece ayudarla a disfrutarlo, o recomendarle otro aroma para otra compra.
-- **Línea Original agotada:**
-  - *Kits:* mismo precio, con rosa mosqueta.
-  - *Producto suelto:* se explica la diferencia de RD$50 y se recomienda rosa mosqueta con sus beneficios.
+- **Precios de los kits:** nunca cambian. Llevan Original mientras haya y rosa mosqueta cuando se agote, siempre al mismo precio.
+- **Producto suelto:** rosa mosqueta cuesta RD$50 más (Roce RD$500, Caricia RD$300). Si la Original suelta se agotó, se explica la diferencia y se recomienda rosa mosqueta con sus beneficios.
 - **Mayoreo o reventa:** **DECIDE LA DUEÑA**, sin dar precios por cantidad.
 - **Producto que no tenemos** (por ejemplo, el desodorante íntimo):
   - con cariño, «aún no lo tenemos»;
