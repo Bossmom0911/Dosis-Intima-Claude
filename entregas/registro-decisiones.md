@@ -56,3 +56,13 @@
 - **Foto de Roce Rosa Mosqueta con fondo difuminado: descartada por la dueña** («esa no sirve»). Aprendizaje: difuminar una foto casera no basta. Se espera a las fotos nuevas de la dueña (16/12).
 - **Tácticas de contenido (dueña, 15/12):** guardadas las 9 tácticas del carrusel que compartió, adaptadas a la marca, en `material/estrategia/tacticas-contenido-que-vende.md`. Se aplican cuando haya una razón estratégica.
 - **Menos restricciones en orgánico (dueña, 15/12):** «todos en mi sector publican así». La lectura de cuentas pequeñas lo confirmó (`material/estrategia/2026-12-15-como-publica-el-sector-rosa-mosqueta.md`). Ahora se puede usar el lenguaje del sector («ayuda a atenuar la apariencia de estrías, manchas y cicatrices») y antes y después de clientas reales con permiso. Se mantiene: nada inventado ni retocado, sin «elimina/cura/garantizado», y versión suave en anuncios pagados.
+
+## 15/12/2026 · Serie de ingredientes
+- La dueña pide destacar los beneficios de los cuatro ingredientes: feromonas, vitamina E, rosa mosqueta y vitamina C.
+- Se arma la serie «Lo que llevas en tu piel», en cuatro partes:
+  - 21/12: rosa mosqueta, ya con el lenguaje del sector en orgánico.
+  - 22/12: vitamina E, edición de temporada.
+  - 23/12: feromonas, carrusel educativo y honesto que lleva a MÍA.
+  - 29/12: vitamina C, con Caricia Rosa Mosqueta, que lleva a CARICIA.
+- Todo queda en el panel en estado «ajustar».
+- Entrega: entregas/2026-12-15-directora-serie-ingredientes.md
