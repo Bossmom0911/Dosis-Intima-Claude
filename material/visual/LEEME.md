@@ -8,3 +8,21 @@ Archivos grandes: mejor un enlace a la carpeta (Drive u otra) en `enlaces.md`.
 | Recibido | Qué es | Uso |
 |---|---|---|
 | 15/12/2026 | Video vertical 1080×1920, 35 s, que mandó la dueña por el chat. Imagen fija de los **dos diseños de corazón de Caricia Original** (uno con corazón interior, otro con una rosa en relieve) sobre una superficie verde, con título «Caricia · Jabón corporal», el texto «Así lo cuenta una clienta» y el audio de una clienta. | **El archivo no se guarda en el repositorio**: lleva la voz de una clienta (dato personal). La dueña confirmó el permiso de la clienta y que el audio dice que le encantó (15/12/2026). Versión rosada (Polaroid, serif borgoña) entregada en el chat; piezas en el panel para el 17/12. El fondo es crema plano; en versiones nuevas va el degradado rosado. |
+
+### Fotos reales de producto y kits (recibidas el 15/12/2026)
+Las fotos son de la dueña y los envases, etiquetas y logotipo son los originales. Las fotos «cielo» muestran el kit en la bolsa holográfica rosada, sostenido en alto contra el cielo; las fotos «muro» muestran los productos sobre un muro verde de concreto. Al usarlas: **solo se mejoran** (recorte, luz, color, marco tipo Polaroid sobre degradado rosado) y nunca se alteran los envases. El concreto no puede quedar como fondo principal: la foto va enmarcada sobre el degradado. Ojo: los archivos vienen girados (orientación EXIF); al procesarlos hay que aplicar la rotación.
+
+| Archivo `fotos/` | Contenido |
+|---|---|
+| kit-duo-besos-cielo.jpg | Dúo Besos: Mía y Besos, con la tarjeta |
+| kit-piel-de-tentacion-cielo.jpg | Piel de Tentación: Mía y Caricia de corazón con rosa, con la tarjeta |
+| kit-mia-jabon-redondo-cielo.jpg | Mía y un jabón rojizo redondeado, con la tarjeta [la dueña confirma qué jabón es] |
+| kit-duo-sensual-cielo.jpg | Dúo Sensual: Mía y Roce, con la tarjeta |
+| kit-tres-deseos-cielo.jpg | Tres Deseos: Mía, Roce y Caricia de corazón |
+| kit-experiencia-cielo.jpg | Experiencia Dosis Íntima: Mía, Roce, Caricia y Besos |
+| mia-roce-muro.jpg · mia-besos-muro.jpg · mia-caricia-corazon-mano-muro.jpg · mia-caricia-roce-muro.jpg · cuatro-productos-muro.jpg | Productos sueltos sobre el muro |
+
+**Lo que se ve en el empaque real:** la bolsa holográfica rosada con zíper lleva el sticker «Dósis Íntima · Feromonas ♥ Aromas» y la tarjeta «Gracias por elegirnos». La tarjeta dice: «Preparamos tu pedido con cariño. Disfruta tu dosis de amor propio. Compra, recomienda y acumula. ¡Con 10 puntos, recibe una feromona GRATIS en tu próxima compra de una feromona!». La etiqueta de Roce dice «Aceite afrodisíaco».
+
+### Captura de pantalla del chat con la clienta (15/12/2026)
+Es un video de 24 s. Muestra la nota de voz de la clienta y su permiso: «¿Podemos usar tu testimonio?» «Sí claro» «Lo bueno se comparte». **No se guarda en el repositorio**: aparecen su foto de perfil y su chat. Sirve como prueba del permiso. Si se usa como contenido, primero hay que difuminar su cara, su nombre y su número.
