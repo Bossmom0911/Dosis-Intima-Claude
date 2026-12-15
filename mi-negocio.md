@@ -41,7 +41,7 @@
   2. Se responde: «Dame un momentico para coordinar tu envío con la mensajería y te confirmo el total 💗».
   3. La dueña confirma el costo con la mensajería.
   4. Se da el **total**: producto + envío confirmado.
-- **Cuándo se dice el tiempo de entrega** (sugerencia de la directora, pendiente de aprobación):
+- **Cuándo se dice el tiempo de entrega** (aprobado por la dueña el 15/12/2026):
   - **Gran Santo Domingo:** al confirmar el pedido, se acuerda el día y el horario en que la clienta puede recibirlo. Cuando el paquete sale, se le avisa: «Tu pedido ya va en camino; la mensajería entrega en unas [X] horas aprox.».
   - **Provincias:** cuando llega el comprobante de pago, se le dice que su pedido sale ese mismo día (o el lunes, si es domingo). Cuando sale, se le comparte la guía de Vimenpaq, sin prometer cuándo llega.
 - Gran Santo Domingo: mensajería local, **pago contra entrega**. La clienta paga al recibir: en efectivo al mensajero o por transferencia a la dueña.

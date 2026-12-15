@@ -224,3 +224,6 @@
 
 ## 15/12/2026: salida de los pedidos a provincias
 - Con el pago recibido, el pedido se entrega a Vimenpaq ese mismo día; si es domingo, el lunes. No se le dice a la clienta cuánto tarda en llegar porque depende de Vimenpaq: se le comparte la guía.
+
+## 15/12/2026: aprobación de cómo dar el tiempo de entrega
+- La dueña aprobó la propuesta. En Santo Domingo, el día y el horario se acuerdan al confirmar el pedido, y el tiempo aproximado se dice cuando el paquete sale. En provincias, el pedido sale el día del pago (el lunes, si es domingo) y se comparte la guía.
