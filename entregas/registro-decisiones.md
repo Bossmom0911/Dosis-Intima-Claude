@@ -201,3 +201,6 @@
 - **Seguimientos:** los anteriores al 15/12 quedan cerrados; se trabaja de ahora en adelante.
 - **Comentarios de apoyo:** los de una amiga del 5/12 fueron solo para apoyar el contenido. No cuentan como ventas ni como clientas interesadas.
 - **Señal de demanda:** una clienta preguntó por desodorante íntimo. Quedó en Oportunidades de expansión.
+
+## 15/12/2026: foto de la carta del 18/12
+- La dueña aprobó su foto navideña (material/visual/avatar/2026-12-15-avatar-referencia-navidad.png) para la carta de fin de año en Instagram y Facebook y para el estado de WhatsApp. Las tres piezas quedaron listas.
