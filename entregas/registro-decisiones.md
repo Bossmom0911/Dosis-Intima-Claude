@@ -159,3 +159,7 @@
 - **Reel reutilizado del 24/12:** Caricia en la ducha (4/12), con gancho nuevo. Video en entregas/videos/2026-12-24-reel-reutilizado-caricia.mp4.
 - **Testimonio en audio:** material/testimonios/2026-12-15-testimonio-voz-kit.md. Queda pendiente la aprobación 10, por el recorte y por tapar la cara.
 - **Logo** recibido como referencia: material/visual/referencias/2026-12-15-logo-dosis-intima.jpg
+
+## 15/12/2026: testimonio de Caricia rehecho
+- El video del testimonio de Caricia del 17/12 (historia de IG y estado de WhatsApp) se rehízo con el estilo del perfil: degradado rosado, título dorado, foto de satén con lirios y subtítulos con las palabras exactas de la clienta. Ya no usa la foto del muro.
+- Transcripción en material/testimonios/2026-12-15-testimonio-voz-caricia.md. El testimonio 1 (kit) sigue esperando la aprobación 10.
