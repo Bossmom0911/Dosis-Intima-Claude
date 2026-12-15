@@ -129,3 +129,12 @@
 - Primera imagen: Dúo Besos (3/01), entregas/imagenes/2027-01-03-kit-duo-besos.png. En el panel queda «lista» y su palabra clave pasa a BESOS.
 - Script: entregas/imagenes/componer-kit-sobre-fondo.py
 - Pendiente: el recorte de Roce está cortado por un lado. Para los kits con Roce y Caricia se necesita una foto limpia de cada producto, de frente.
+
+## 15/12/2026 · Los 5 kits, con imágenes de la dueña (IA gratis)
+- La dueña generó los 5 kits completos con productos en una app gratis. Originales en material/visual/ia-originales/.
+- Control de calidad, letra por letra:
+  - Las etiquetas de Mía y Roce están correctas, y Caricia de corazón es fiel a la real (cobre).
+  - La IA escribió mal la frase pequeña de Besos en 2 imágenes (Experiencia y Dúo Besos). Se corrigió a «Una esencia que deja huella.» con entregas/imagenes/fixtag.py.
+- El equipo añadió el título dorado y la cinta borgoña con el precio y la palabra clave (overlay.py).
+- Del 30/12 al 3/01, todas las piezas quedan en «lista». En Dúo Sensual, «irresistible» se cambió por «poderosa».
+- Aprendizaje: con IA, revisar siempre las letras pequeñas de las etiquetas.
