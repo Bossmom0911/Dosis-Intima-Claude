@@ -124,7 +124,12 @@ Las respuestas orientan, explican y facilitan la compra sin presionar. El seguim
 - Para lograrlo hace falta: las imágenes de referencia de la dueña [pendiente: reenviarlas], texturas reales fotografiadas o una herramienta de imagen autorizada (la clave de Gemini con facturación está pendiente de aprobar).
 
 ### Referencias visuales aprobadas (14/12/2026)
-Son un punto de partida, no una plantilla: se pueden reinterpretar, modernizar y superar. El objetivo es que Dosis Íntima se reconozca antes de leer su nombre. Archivos de referencia: `material/visual/referencias/` [pendiente: la dueña los vuelve a enviar].
+Son un punto de partida, no una plantilla: se pueden reinterpretar, modernizar y superar. El objetivo es que Dosis Íntima se reconozca antes de leer su nombre. Archivos de referencia: `material/visual/referencias/`. **El estándar real son las historias de la dueña del 15/12/2026** («Ayer lo preparamos juntas… ¡Hoy ya va en camino!»):
+- Fondo de seda o satín rosado con pétalos grandes de lirio en las esquinas, perlas y ramitas doradas, destellos de luz y un brillo dorado en el borde.
+- Título en dos líneas: la primera en serif borgoña y la segunda en serif cursiva borgoña más grande. Debajo, un subtítulo en sans con un corazón dorado.
+- Una foto real grande en marco blanco tipo Polaroid, un poco inclinado. Encima, stickers troquelados con borde blanco: «Gracias por elegirnos» con bolsa y lazo, pulgares arriba y un corazón.
+- La narrativa es de un pedido real («Mía y su sorpresita de Caricia»).
+- En la guía de envío los datos personales están tapados con bloques rosados.
 
 **1. Fondo de referencia: sensibilidad visual**
 - Rosa empolvado, nude rosado y crema, con degradados suaves y luminosos.

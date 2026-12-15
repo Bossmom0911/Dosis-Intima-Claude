@@ -26,3 +26,6 @@ Las fotos son de la dueña y los envases, etiquetas y logotipo son los originale
 
 ### Captura de pantalla del chat con la clienta (15/12/2026)
 Es un video de 24 s. Muestra la nota de voz de la clienta y su permiso: «¿Podemos usar tu testimonio?» «Sí claro» «Lo bueno se comparte». **No se guarda en el repositorio**: aparecen su foto de perfil y su chat. Sirve como prueba del permiso. Si se usa como contenido, primero hay que difuminar su cara, su nombre y su número.
+
+### Referencias aprobadas (15/12/2026)
+- `referencias/2026-12-15-historia-envio-con-recibo.png` y `referencias/2026-12-15-historia-envio-stickers.png`: historias que hizo la dueña. **Son el estándar visual de referencia.** En la guía de Vimenpaq los datos personales ya vienen tapados.
