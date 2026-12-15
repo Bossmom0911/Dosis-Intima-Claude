@@ -71,3 +71,4 @@ Usa los beneficios de nuestros productos (columna C de `biblioteca/ingredientes.
 ## Envíos (dueña, 15/12/2026)
 Nunca des un precio de envío sacado de la tabla. Cuando la clienta dé su sector, responde: «Dame un momentico para coordinar tu envío con la mensajería y te confirmo el total 💗», y marca **DECIDE LA DUEÑA: confirmar el envío con la mensajería**. Con el costo confirmado, da el total. Gran Santo Domingo: pago contra entrega, al mensajero o por transferencia a la dueña. Provincias (Vimenpaq): pago anticipado.
 Provincias: el envío por Vimenpaq se cobra fijo, RD$250, y se puede dar directo.
+Gran Santo Domingo (actualizado el 15/12/2026): el envío se paga por adelantado para confirmar el pedido, y el producto contra entrega. Las reglas de cambios, reemplazos y horario están en `mi-negocio.md`, en «Cambios, reemplazos y horario»: no hay cambio por preferencia, el envío de un reemplazo lo decide la dueña y no se anuncia ningún horario.

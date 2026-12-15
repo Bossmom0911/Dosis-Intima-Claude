@@ -227,3 +227,9 @@
 
 ## 15/12/2026: aprobación de cómo dar el tiempo de entrega
 - La dueña aprobó la propuesta. En Santo Domingo, el día y el horario se acuerdan al confirmar el pedido, y el tiempo aproximado se dice cuando el paquete sale. En provincias, el pedido sale el día del pago (el lunes, si es domingo) y se comparte la guía.
+
+## 15/12/2026: preguntas de organización (ronda 1)
+- Aroma o arrepentimiento con el producto sin daño: no hay cambio.
+- Envío del reemplazo por producto dañado: depende del caso; decide la dueña.
+- Gran Santo Domingo: el envío se paga por adelantado para confirmar el pedido, y el producto contra entrega.
+- Horario: no hay horario fijo y no se anuncia.

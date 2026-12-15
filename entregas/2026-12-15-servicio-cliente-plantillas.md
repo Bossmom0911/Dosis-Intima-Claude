@@ -12,7 +12,8 @@ Lo que va entre corchetes lo completa la dueña en cada caso. Nada de esto se en
 > ¡Gracias por elegir Dosis Íntima, hermosa! 💗 Te confirmo tu pedido:
 > • [productos o kit] · RD$[precio]
 > • Envío a [sector]: RD$[costo confirmado por la mensajería]
-> • Total: RD$[total], **pago contra entrega**: puedes pagarle al mensajero o transferirme cuando lo recibas
+> • Total: RD$[total]
+> Para confirmar tu pedido, solo necesito el **envío por adelantado** (RD$[envío]) por transferencia: [datos de transferencia de la dueña]. El producto lo pagas cuando lo recibas, al mensajero o por transferencia 💗
 > ¿Qué día y en qué horario te queda mejor recibirlo? Compárteme también la dirección y un número de contacto ✨
 
 ## 2. Confirmar pedido: otras provincias (Vimenpaq)
@@ -70,12 +71,12 @@ Lo que va entre corchetes lo completa la dueña en cada caso. Nada de esto se en
 **Después de la foto:**
 > Gracias por la foto. Ya lo estoy gestionando y te confirmo [cuándo y cómo llega el reemplazo, confirmado por la dueña].
 
-*(Plazos, reembolsos y compensaciones: DECIDE LA DUEÑA.)*
+*(Reemplazo del producto sin costo. Quién paga el envío del reemplazo, los plazos y las compensaciones: DECIDE LA DUEÑA según el caso.)*
 
-## 13. «No me gustó el aroma» o «me arrepentí»
-> Gracias por contarme con tanta confianza, preciosa. Déjame revisarlo y te respondo hoy mismo 🌸
+## 13. «No me gustó el aroma» o «me arrepentí» (producto sin daño)
+> Gracias por contarme con tanta confianza, preciosa 🌸 Como son productos de cuidado personal, no podemos aceptar cambios por preferencia, pero quiero ayudarte a disfrutarlo. [Sugerencia según la etiqueta.] Y si más adelante quieres probar otro aroma, con gusto te recomiendo cuál va más contigo.
 
-*(No se promete cambio ni devolución: DECIDE LA DUEÑA.)*
+*(Decisión de la dueña, 15/12/2026: no hay cambio por preferencia.)*
 
 ## 14. Clienta molesta (pedido tardío, mala experiencia)
 > Tienes toda la razón en sentirte así, y te pido disculpas. Déjame revisarlo ahora mismo y te escribo con una respuesta concreta [en el tiempo que la dueña pueda cumplir].
@@ -92,5 +93,4 @@ Lo que va entre corchetes lo completa la dueña en cada caso. Nada de esto se en
 - Tiempos de Vimenpaq.
 - Datos de transferencia: los pega ella; no se guardan aquí.
 - Modo de uso oficial de cada producto.
-- Qué ofrecer cuando no gusta el aroma: cambio o nada.
 - Si se ofrece otra opción de empaque.

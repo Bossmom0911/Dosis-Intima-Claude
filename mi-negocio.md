@@ -44,7 +44,7 @@
 - **Cuándo se dice el tiempo de entrega** (aprobado por la dueña el 15/12/2026):
   - **Gran Santo Domingo:** al confirmar el pedido, se acuerda el día y el horario en que la clienta puede recibirlo. Cuando el paquete sale, se le avisa: «Tu pedido ya va en camino; la mensajería entrega en unas [X] horas aprox.».
   - **Provincias:** cuando llega el comprobante de pago, se le dice que su pedido sale ese mismo día (o el lunes, si es domingo). Cuando sale, se le comparte la guía de Vimenpaq, sin prometer cuándo llega.
-- Gran Santo Domingo: mensajería local, **pago contra entrega**. La clienta paga al recibir: en efectivo al mensajero o por transferencia a la dueña.
+- Gran Santo Domingo: mensajería local. **El envío se paga por adelantado, por transferencia, para confirmar el pedido; el producto se paga contra entrega** (dueña, 15/12/2026), en efectivo al mensajero o por transferencia a la dueña. Así una entrega fallida (la clienta no está o rechaza el paquete) no le cuesta a la dueña.
 - **Tarifas de la mensajería local, Dimaiky Express** (tabla enviada por la dueña el 15/12/2026, en `material/envios/2026-12-15-tarifas-mensajeria-dimaiky.png`). Los tiempos son aproximados y los da la mensajería:
 
 *Referencia interna; se confirma siempre con la mensajería antes de cotizar.*
@@ -63,6 +63,11 @@
 - Otras provincias: Vimenpaq, **pago anticipado** por transferencia, antes del envío. **A la clienta se le cobra RD$250 por el envío a cualquier provincia** (dueña, 15/12/2026). Es un precio fijo, así que se puede dar sin coordinar antes. A Vimenpaq le cuesta unos RD$170 (estimado de la dueña; falta verificarlo con el recibo del 14/12). **Cuándo sale (dueña, 15/12/2026):** el pedido se entrega a Vimenpaq el mismo día en que se recibe el pago. Si el pago llega un domingo, sale el lunes. **El tiempo de llegada no se le dice a la clienta**, porque depende de Vimenpaq. Se le comparte la guía para que dé seguimiento.
 - El envío cuesta según la ubicación; se cotiza y se confirma antes de cerrar el pedido. Tiempos de Vimenpaq: [por definir].
 - **Ya no hay envío gratis (dueña, 15/12/2026).** La promoción de diciembre terminó. Si vuelve a haber, será una promoción temporal con condiciones anunciadas y aprobada por la dueña.
+
+### Cambios, reemplazos y horario (dueña, 15/12/2026)
+- **Producto dañado, defectuoso o equivocado:** reemplazo sin costo del producto. Quién paga el envío del reemplazo depende del caso (por ejemplo, si el daño fue de la mensajería): **decide la dueña**. No se inventan plazos.
+- **No le gustó el aroma o se arrepintió** (producto sin daño): **no hay cambio**. Se responde con cariño que, por ser productos de uso personal, no se aceptan cambios por preferencia. Se puede ayudar recomendándole cómo disfrutarlo según la etiqueta o, para otra compra, otro aroma.
+- **Horario:** no hay horario fijo y no se anuncia ninguno. Se responde en cuanto se pueda, sin prometer un tiempo de respuesta.
 
 ### Rol de cada producto
 - **Caricia:** producto de descubrimiento y entrada a la marca.
