@@ -74,3 +74,15 @@
 - La dueña comparte su propio antes y después usando Caricia + Roce Rosa Mosqueta.
   - Queda en borrador para el 22/12: «Antes de vendértelo, lo usé yo».
   - Pendiente confirmar el tiempo de uso. Solo orgánico.
+
+## 15/12/2026 · Referencias de #feromonasrd
+- La dueña trae 7 enlaces de cuentas pequeñas para adaptarlos con su avatar.
+- Se leyeron 4, todos de strella_organic_20, que parece comprarle a la misma suplidora.
+  - Análisis: material/estrategia/2026-12-15-referencias-feromonasrd-cuenta-pequena.md
+- Adaptaciones al panel:
+  - 27/12: carrusel «Beneficios de mi aceite afrodisíaco favorito» (Roce Rosa Mosqueta, con avatar). Estado: ajustar.
+  - 30/12: infografía «Ritual Tres Deseos», hecha con la foto real del kit. Estado: lista.
+- No se toman de las referencias: las promesas de atracción, amor o abundancia; la urgencia falsa; los modos de uso que no salen de la etiqueta.
+- Pendiente:
+  - captura de los 3 enlaces que no se pudieron leer;
+  - foto de referencia del avatar.
