@@ -60,7 +60,7 @@
 
 ## Caricia Rosa Mosqueta · jabón corporal de rosa mosqueta con vitamina C y feromonas
 - **Confirmado:** jabón de rosa mosqueta con vitamina C y **feromonas** (feromonas confirmadas por la dueña el 15/12/2026). Nombre provisional.
-- **Modelo:** distinto del corazón de la Original [forma por confirmar con foto real].
+- **Modelo:** cuadrado y rosado (confirmado por la dueña el 15/12/2026), distinto del corazón de la Original.
 - **Diferencia con el Original:** las dos tienen feromonas; esta lleva rosa mosqueta y vitamina C en lugar de vitamina E. [Aroma y espuma: por confirmar en mano].
 - **Por qué cuesta RD$50 más:** solo con lo verificado. Como se enjuaga, no se prometen efectos de la vitamina C (ver `ingredientes.md`).
 - **Pendiente:** [tipo] · [peso] · [modo de uso].
