@@ -246,3 +246,7 @@
 
 ## 15/12/2026: los kits no cambian de precio
 - La dueña aclaró que los kits nunca cambian de precio: Original mientras haya y rosa mosqueta cuando se agote, siempre al mismo precio. Esto reemplaza el +RD$50 por producto en kits de la aprobación 07. Solo el producto suelto en rosa mosqueta cuesta RD$50 más (Roce RD$500, Caricia RD$300).
+
+## 15/12/2026: precios confirmados
+- La dueña confirmó la lista completa de mi-negocio.md. Sueltos: Mía 600, Roce Original 450, Roce Rosa Mosqueta 500, Caricia Original 250, Caricia Rosa Mosqueta 300, Besos 200. Kits: Dúo Besos 750, Piel de Tentación 800, Dúo Sensual 1,000, Tres Deseos 1,200, Experiencia 1,400. Envío a provincias: RD$250.
+- Sus preferencias personales en Claude todavía tienen Caricia 200 y Dúo Sensual 1,050; se le recomendó corregirlas.
