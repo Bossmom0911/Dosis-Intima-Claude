@@ -86,3 +86,10 @@
 - Pendiente:
   - captura de los 3 enlaces que no se pudieron leer;
   - foto de referencia del avatar.
+
+## 15/12/2026 · «No te limites»
+- Más volumen y un tono más atrevido.
+- Serie de infografías por kit del 30/12 al 3/01, lista en el panel.
+- Captions del 27/12 y el 30/12 con más fuego.
+- Banco de ideas basado en lo que más le funciona a Organic Place: teaser, humor, testimonios y sorteo.
+- Entrega: entregas/2026-12-15-directora-no-te-limites.md
