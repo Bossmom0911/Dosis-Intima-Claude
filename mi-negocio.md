@@ -92,10 +92,10 @@ Cada pieza tiene un propósito. No se publica por llenar espacio ni se habla tod
 Las respuestas orientan, explican y facilitan la compra sin presionar. El seguimiento: un solo mensaje amable a las 24–48 h; posventa a los 3–5 días; se respeta a quien no quiere más mensajes.
 
 ## Cuánto publico (referencia inicial, se ajusta con métricas)
-- **Instagram:** 1 reel por semana; carruseles y publicaciones según la estrategia; 1 a 3 historias diarias.
+- **Instagram:** 1 reel por semana; carruseles y publicaciones según la estrategia; 1 a 3 historias diarias, todos los días sin excepción (recordatorio de la dueña, 15/12/2026).
 - **Facebook:** reutilizar el banco audiovisual; probar videos de unos 15 segundos.
 - **TikTok:** contenido demostrativo, sensorial, educativo y dinámico, ajustado a las métricas.
-- **WhatsApp Business:** estados estratégicos, seguimiento de consultas, recomendaciones, posventa y recompra.
+- **WhatsApp Business:** estados todos los días (estratégicos, con su palabra clave), seguimiento de consultas, recomendaciones, posventa y recompra.
 - **Material:** primero reutilizar fotos y videos reales. La fundadora graba piezas humanizadas de 15 a 30 segundos solo cuando hay una razón estratégica; nada de pedirle material a diario.
 - **Producción:** la oficina investiga, planifica, produce, edita, redacta y audita. La fundadora dirige, humaniza, aprueba, publica y atiende.
 
