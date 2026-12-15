@@ -47,6 +47,7 @@
 
 ## Caricia Original · jabón corporal con feromonas y vitamina E
 - **Confirmado:** jabón corporal, feromonas, vitamina E, aroma dulce y suave.
+- **Modelo:** forma de corazón (la dueña lo llama «Caricia de corazón»). Es distinto de Caricia Rosa Mosqueta en forma y en ingredientes.
 - **Rol:** producto de descubrimiento y entrada a la marca.
 - **Pendiente:** [tipo de jabón (barra o líquido)] · [peso o mililitros] · [modo de uso].
 
@@ -59,6 +60,7 @@
 
 ## Caricia Rosa Mosqueta · jabón corporal de rosa mosqueta con vitamina C y feromonas
 - **Confirmado:** jabón de rosa mosqueta con vitamina C y **feromonas** (feromonas confirmadas por la dueña el 15/12/2026). Nombre provisional.
+- **Modelo:** distinto del corazón de la Original [forma por confirmar con foto real].
 - **Diferencia con el Original:** las dos tienen feromonas; esta lleva rosa mosqueta y vitamina C en lugar de vitamina E. [Aroma y espuma: por confirmar en mano].
 - **Por qué cuesta RD$50 más:** solo con lo verificado. Como se enjuaga, no se prometen efectos de la vitamina C (ver `ingredientes.md`).
 - **Pendiente:** [tipo] · [peso] · [modo de uso].
