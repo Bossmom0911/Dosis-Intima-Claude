@@ -115,7 +115,19 @@ Cada pieza tiene un propósito. No se publica por llenar espacio ni se habla tod
 Las respuestas orientan, explican y facilitan la compra sin presionar. El seguimiento: un solo mensaje amable a las 24–48 h; posventa a los 3–5 días; se respeta a quien no quiere más mensajes.
 
 ## Cuánto publico (referencia inicial, se ajusta con métricas)
-- **Instagram:** 1 reel por semana; carruseles y publicaciones según la estrategia; 1 a 3 historias diarias, todos los días sin excepción (recordatorio de la dueña, 15/12/2026).
+- **Sistema semanal (dueña, 15/12/2026):**
+  - **2 reels por semana:** uno **humanizado**, donde la dueña habla de nuestros productos, y otro que **reutiliza algo que ya funcionó**.
+  - **1 carrusel por semana.**
+  - **Historias todos los días**, sin excepción, de 1 a 3 diarias.
+  - Todo lo que creamos debe sentirse humanizado.
+  - **Nunca se crea contenido el mismo día:** las imágenes y los textos quedan listos el día anterior.
+  - **Calendario fijo (dueña, 15/12/2026):**
+    - La dueña graba el reel humanizado el **domingo** (de 15 a 30 s) y sale el **lunes**.
+    - El reel reutilizado sale el **jueves**: la analista elige con métricas qué funcionó y se adapta con un gancho nuevo.
+    - El carrusel va a mitad de semana.
+  - Además siguen las **publicaciones de una imagen** (por ejemplo, las series de kits).
+  - Los **2 reels van a Instagram, TikTok y Facebook**. En TikTok y Facebook se suman videos o fotos extra reutilizando material.
+  - Los carruseles que sobran se reparten, uno por semana.
 - **Facebook:** reutilizar el banco audiovisual; probar videos de unos 15 segundos.
 - **TikTok:** contenido demostrativo, sensorial, educativo y dinámico, ajustado a las métricas.
 - **WhatsApp Business:** estados todos los días (estratégicos, con su palabra clave), seguimiento de consultas, recomendaciones, posventa y recompra.

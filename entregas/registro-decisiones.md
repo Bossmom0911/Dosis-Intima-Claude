@@ -138,3 +138,17 @@
 - El equipo añadió el título dorado y la cinta borgoña con el precio y la palabra clave (overlay.py).
 - Del 30/12 al 3/01, todas las piezas quedan en «lista». En Dúo Sensual, «irresistible» se cambió por «poderosa».
 - Aprendizaje: con IA, revisar siempre las letras pequeñas de las etiquetas.
+
+## 15/12/2026 · Sistema semanal de contenido (dueña)
+- **Cada semana:**
+  - 2 reels: el humanizado se graba el domingo y sale el lunes; el reutilizado sale el jueves y lo elige la analista con métricas.
+  - 1 carrusel a mitad de semana.
+  - Historias todos los días.
+  - Publicaciones de una imagen además.
+- **En las tres redes:** los 2 reels van a Instagram, TikTok y Facebook, y en TikTok y Facebook hay extras.
+- **Reglas:** todo humanizado. Nunca se crea contenido el mismo día: queda listo el día anterior. Guardado en mi-negocio.md.
+- **Carruseles repartidos:** rosa mosqueta 23/12 · vitamina C 29/12 · vitamina E 6/01 · feromonas 13/01 · beneficios de Roce Rosa Mosqueta 20/01. La serie de ingredientes se renumeró 1/4 a 4/4.
+- **Reels nuevos en el panel:**
+  - Humanizados: 21/12 Roce Rosa Mosqueta (graba el 20/12) y 28/12 Caricia Rosa Mosqueta (graba el 27/12). Guiones listos.
+  - Reutilizados: 24/12 y 31/12; el equipo los prepara el día anterior.
+- **Roce Rosa Mosqueta en Instagram:** el reel de fotos del 26/12 se quitó, porque se presenta con su voz el 21/12. En TikTok y Facebook sigue como video extra.
