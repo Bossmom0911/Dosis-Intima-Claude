@@ -99,6 +99,19 @@ Las respuestas orientan, explican y facilitan la compra sin presionar. El seguim
 - **Material:** primero reutilizar fotos y videos reales. La fundadora graba piezas humanizadas de 15 a 30 segundos solo cuando hay una razón estratégica; nada de pedirle material a diario.
 - **Producción:** la oficina investiga, planifica, produce, edita, redacta y audita. La fundadora dirige, humaniza, aprueba, publica y atiende.
 
+## Canales: dónde se vende y dónde se prueba (plan de la dueña, 15/12/2026)
+- **Facebook Marketplace es el área de ventas.** Hay 6 publicaciones activas: los 5 kits y Mía con su muestra de Caricia.
+- **Instagram, TikTok y Facebook son el área de prueba:** contenido, comunidad y confianza, que llevan a la conversación y a la venta.
+- **Marketplace, primero orgánico:** se mide una semana, hasta el 22/12/2026. Después la dueña decide un *boost* de **US$1 por día durante 4 días** [pendiente: si es por publicación o en total, y en cuáles publicaciones].
+- **Promoción pagada mensual, alternando plataformas** (borrador): una semana al mes en Instagram y Facebook; en el siguiente ciclo, una semana en TikTok; y así se alterna. Presupuesto, fechas y piezas se aprueban antes de cada ciclo.
+- **Normas de las plataformas:**
+  - Todo *boost* y todo anuncio pasan por la revisión de anuncios de Meta o de TikTok, que es más estricta que lo orgánico.
+  - Las palabras «afrodisíaco» y «feromonas» y las promesas de atracción pueden llevar a rechazo o a alcance limitado. La etiqueta de Roce dice «Aceite afrodisíaco».
+  - Antes de pautar, la guardiana revisa cada pieza y la dueña decide. No se cambian palabras para evadir filtros.
+  - TikTok es en general más restrictivo con productos de bienestar íntimo.
+- **Cómo se mide Marketplace:** Supermetrics no lee Marketplace. La dueña anota cada semana, por publicación, las vistas, los guardados, los mensajes y las ventas (Marketplace muestra los números de cada publicación). La analista los compara en el cierre.
+- **Quién ejecuta:** la oficina prepara textos, piezas, presupuesto y medición. Pagar, activar y publicar los hace siempre la dueña.
+
 ## Mi voz
 - **Cómo hablo:** femenina, coqueta, dulce, elegante, cercana, segura, natural, sensual sin vulgaridad, humana. Como si yo le hablara directo a mi clienta. Nada robótico, ni excesivamente comercial, ni con cara de texto hecho por IA. Despertar curiosidad y dar confianza; vender sin que cada pieza parezca venta agresiva. Uso natural de «hermosa», «reina», «preciosa» sin repetir de más; 1 a 3 emojis (💗✨🌸💋); #DosisIntimaRD.
 - **Reglas de estilo:** decir **fragancia**, nunca «perfume». No empezar los captions con pregunta de forma repetida.

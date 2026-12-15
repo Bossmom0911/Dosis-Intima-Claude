@@ -35,3 +35,5 @@
   - El jabón redondeado del kit con Mía: falta saber qué jabón es.
   - El logotipo dice «Dósis», con tilde.
   - La etiqueta de Roce dice «Aceite afrodisíaco»: ojo con las normas de Meta y TikTok si algún día se pauta.
+- **Canales (plan de la dueña):** Marketplace es el área de ventas, con 6 publicaciones (5 kits y Mía con su muestra). Instagram, TikTok y Facebook son el área de prueba. Marketplace se deja una semana en orgánico (hasta el 22/12) y luego se evalúa un *boost* de US$1 por día durante 4 días. La promoción pagada mensual de una semana se alterna entre Instagram con Facebook y TikTok. Todo es borrador hasta que la dueña apruebe presupuesto y piezas.
+- **Aceites sin etiqueta:** la dueña quiere presentarlos para que la gente sepa que existe esa opción. Falta que confirme qué aceite es cada frasco.
