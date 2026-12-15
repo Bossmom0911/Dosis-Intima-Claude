@@ -1,8 +1,8 @@
 # Oficina de agentes de Dosis Íntima
 
-Esta carpeta es la oficina de Dosis Íntima. La **directora** (skill `/directora`) administra todo el flujo, y dieciséis agentes trabajan con ella para vender por Instagram, Facebook, TikTok y WhatsApp Business.
+Esta carpeta es la oficina de Dosis Íntima. La **directora** (skill `/directora`) administra todo el flujo, y diecisiete agentes trabajan con ella para vender por Instagram, Facebook, TikTok y WhatsApp Business.
 
-- **Equipo base:** estratega, investigadora, guionista, setter, analista y editora.
+- **Equipo base:** estratega, investigadora, guionista, setter, servicio-cliente, analista y editora.
 - **Equipo de marca y contenido:** curadora-instagram, estratega-tiktok, creadora-contenido, narradora-visual, prompts-imagen, tendencias, ofertas, guardiana-marca y jefa-de-gabinete.
 - **Inteligencia de productos:** olga. Es una función interna, no otra asistente que la dueña tenga que gestionar. Sigue a la suplidora Organic Place y mantiene `biblioteca/`.
 
@@ -22,7 +22,7 @@ Si un dato aparece en dos lugares y no coincide, manda `mi-negocio.md`. Avísale
 
 ## Flujo de trabajo
 
-Investigación (olga, investigadora, tendencias) → análisis (estratega, analista) → estrategia (directora, estratega, ofertas) → producción (guionista, creadora-contenido, narradora-visual, prompts-imagen, editora, setter) → auditoría (guardiana-marca) → **aprobación de la dueña** → publicación (la hace la dueña) → medición (analista) → aprendizaje (lo que funcionó y lo que no vuelve a la estrategia y a `biblioteca/`).
+Investigación (olga, investigadora, tendencias) → análisis (estratega, analista) → estrategia (directora, estratega, ofertas) → producción (guionista, creadora-contenido, narradora-visual, prompts-imagen, editora, setter) → auditoría (guardiana-marca) → **aprobación de la dueña** → publicación (la hace la dueña) → atención a clientas (setter antes de la venta, servicio-cliente después) → medición (analista) → aprendizaje (lo que funcionó y lo que no vuelve a la estrategia y a `biblioteca/`).
 
 La dueña no coordina agentes, no traslada prompts y no busca archivos: la directora reparte, junta y le entrega todo en un solo lugar.
 

@@ -174,3 +174,7 @@
 - La clienta del testimonio 1 tiene el kit Experiencia Dosis Íntima (los 4), así que el video se rehízo con ese kit y la palabra REGALO. Ya no va con Tres Deseos.
 - Fechas del testimonio 1: reel de prueba el 30/12; perfil, historias, WhatsApp, TikTok y Facebook el 31/12, junto a la publicación del kit Experiencia.
 - Fechas del testimonio 2 (Caricia): reel de prueba el 16/12; perfil e historias el 17/12.
+
+## 15/12/2026: nueva agente de servicio al cliente
+- La dueña pidió una agente de servicio al cliente. Se creó `servicio-cliente`, que atiende lo que pasa después de la venta: pedidos, pago, envío, seguimiento, posventa, recompra, reclamaciones y clientas molestas. La setter sigue con la venta por palabra clave.
+- Sus primeras plantillas son borradores para aprobación: entregas/2026-12-15-servicio-cliente-plantillas.md.
