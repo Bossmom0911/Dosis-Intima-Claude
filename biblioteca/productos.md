@@ -19,6 +19,7 @@
 
 ## Roce Original · aceite corporal con feromonas y vitamina E
 - **Confirmado:** aceite corporal, feromonas, vitamina E, aroma dulce y suave.
+- **De temporada (suplidora, 15/12/2026):** desde enero de 2027 no habrá reposición; se vende lo que queda (9 al 15/12). Costo RD$150.
 - **Rol:** experiencia sensorial.
 - **Pendiente:** [aceite base] · [modo de uso] · [mililitros].
 
@@ -48,6 +49,7 @@
 
 ## Caricia Original · jabón corporal con feromonas y vitamina E
 - **Confirmado:** jabón corporal, feromonas, vitamina E, aroma dulce y suave.
+- **De temporada (suplidora, 15/12/2026):** desde enero de 2027 no habrá reposición; se vende lo que queda (8 al 15/12). Costo RD$90.
 - **Modelo:** forma de corazón, en **dos diseños**: uno con un corazón interior y otro con una rosa en relieve (video real del 15/12/2026). La dueña lo llama «Caricia de corazón». Es distinto de Caricia Rosa Mosqueta en forma y en ingredientes.
 - **Rol:** producto de descubrimiento y entrada a la marca.
 - **Pendiente:** [tipo de jabón (barra o líquido)] · [peso o mililitros] · [modo de uso].
@@ -60,7 +62,7 @@
 - **Para quién es:** para quien quiere un detalle diario de autocuidado o un regalo pequeño y bonito.
 
 ## Caricia Rosa Mosqueta · jabón corporal de rosa mosqueta con vitamina C y feromonas
-- ⚠️ **Vitamina por confirmar:** el 15/12/2026 la dueña lo llamó primero «jabón de vitamina C con rosa mosqueta» y después «de rosa mosqueta con vitamina E». Hasta revisar la etiqueta, **en el contenido no se nombra la vitamina**: solo «jabón de rosa mosqueta con feromonas».
+- ⚠️ **Vitamina por confirmar:** el 15/12/2026 la dueña lo llamó primero «jabón de vitamina C con rosa mosqueta» y después «de rosa mosqueta con vitamina E». Hasta revisar la etiqueta, **en el contenido no se nombra la vitamina**: solo «jabón de rosa mosqueta con feromonas». Pista: la suplidora dice que la línea con vitamina E es la Original (de temporada), así que lo más probable es vitamina C; falta la confirmación de la dueña.
 - **Confirmado:** jabón de rosa mosqueta con vitamina [C o E] y **feromonas** (feromonas confirmadas por la dueña el 15/12/2026). Nombre provisional.
 - **Modelo:** cuadrado y rosado (confirmado por la dueña el 15/12/2026), distinto del corazón de la Original.
 - **Diferencia con el Original:** las dos tienen feromonas; esta lleva rosa mosqueta y vitamina C en lugar de vitamina E. [Aroma y espuma: por confirmar en mano].

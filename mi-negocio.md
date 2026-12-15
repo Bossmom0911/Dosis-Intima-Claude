@@ -18,7 +18,8 @@
 | Caricia Rosa Mosqueta | Jabón corporal de rosa mosqueta con feromonas y vitamina [C o E: por confirmar con la etiqueta] | 300 |
 | Besos | Exfoliante labial (**sin feromonas**: confirmado el 15/12/2026) | 200 |
 
-- Los nombres «Roce Rosa Mosqueta» y «Caricia Rosa Mosqueta» son provisionales. Las versiones originales se mantienen.
+- Los nombres «Roce Rosa Mosqueta» y «Caricia Rosa Mosqueta» son provisionales.
+- **Temporada (dato de la suplidora, 15/12/2026):** Roce Original y Caricia Original (con vitamina E) son de temporada. Desde enero de 2027 la suplidora solo tendrá la línea de rosa mosqueta. Lo que queda en inventario se vende hasta agotarse (Roce Original 9, Caricia Original 8 al 15/12).
 - Todos los productos tienen feromonas menos Besos (confirmado por la dueña el 15/12/2026).
 
 ### Kits (RD$) — precios y composiciones sin cambios hasta nueva autorización
@@ -30,7 +31,7 @@
 | Tres Deseos | Mía + Roce + Caricia | 1,200 |
 | Experiencia Dosis Íntima | Mía + Roce + Caricia + Besos | 1,400 |
 
-- Los kits llevan las versiones **Original** de Roce y Caricia (confirmado por la dueña el 14/12/2026). Precios y kits definitivos: no volver a pedir confirmación salvo que ella comunique un cambio.
+- Los kits llevan las versiones **Original** de Roce y Caricia (confirmado por la dueña el 14/12/2026). Como la línea Original es de temporada, cuando se agote los kits tendrán que pasar a rosa mosqueta: precio de esa transición **pendiente de decisión de la dueña**. Precios y kits definitivos: no volver a pedir confirmación salvo que ella comunique un cambio.
 - Las variantes de rosa mosqueta **no** entran en los kits hasta nueva autorización. Jabón + aceite de rosa mosqueta suman RD$800 por separado; un posible dúo queda en evaluación, sin nombre, precio ni descuento hasta que la dueña lo apruebe.
 
 ### Envíos
@@ -48,7 +49,27 @@
 - No depender de descuentos para vender.
 
 ### Costos (para márgenes)
-[costo de Mía] · [costo de Roce Original] · [costo de Roce Rosa Mosqueta] · [costo de Caricia Original] · [costo de Caricia Rosa Mosqueta] · [costo de Besos] · [costo de empaque por pedido]
+Costo por unidad (dado por la dueña el 15/12/2026): Mía RD$150 · Roce Original RD$150 · Roce Rosa Mosqueta RD$150 · Caricia Original RD$90 · Caricia Rosa Mosqueta RD$90 · Besos RD$50 · [costo de empaque por pedido] · [costo de la muestra de Caricia].
+
+| Producto | Precio | Costo | Margen bruto (antes de empaque) |
+|---|---|---|---|
+| Mía | 600 | 150 | 450 (75 %) |
+| Roce Original | 450 | 150 | 300 (67 %) |
+| Roce Rosa Mosqueta | 500 | 150 | 350 (70 %) |
+| Caricia Original | 250 | 90 | 160 (64 %) |
+| Caricia Rosa Mosqueta | 300 | 90 | 210 (70 %) |
+| Besos | 200 | 50 | 150 (75 %) |
+
+| Kit | Precio | Costo | Margen bruto (antes de empaque) |
+|---|---|---|---|
+| Dúo Besos | 750 | 200 | 550 (73 %) |
+| Piel de Tentación | 800 | 240 | 560 (70 %) |
+| Dúo Sensual | 1,000 | 300 | 700 (70 %) |
+| Tres Deseos | 1,200 | 390 | 810 (68 %) |
+| Experiencia Dosis Íntima | 1,400 | 440 | 960 (69 %) |
+
+- Original y Rosa Mosqueta cuestan lo mismo: cambiar una por otra dentro de un kit no cambia el costo.
+- El margen real es menor: falta restar empaque, muestra (si va) y, en Gran Santo Domingo, lo que no cubra el envío.
 
 ## A quién le vendo
 - **Principal:** mujeres que quieren sentirse femeninas, seguras, atractivas, cuidadas y conectadas consigo mismas. Buscan productos que huelan rico, con presentación bonita, para disfrutar su rutina. No compran necesariamente por un problema: también por placer, curiosidad, amor propio, experiencia sensorial o para darse un gusto.

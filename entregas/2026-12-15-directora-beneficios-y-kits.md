@@ -84,3 +84,12 @@ Se vende lo que ella va a **sentir y vivir**: el ritual, el aroma, su momento y 
 1. Elegir entre la opción A, la B o las dos.
 2. El costo de cada producto, para confirmar el margen.
 3. ✅ Los dos frascos son Roce Rosa Mosqueta. Falta confirmar si Caricia Rosa Mosqueta lleva vitamina C o vitamina E.
+
+
+## Actualización 15/12: costos, márgenes y transición de enero
+Costos por unidad (dueña): aceites y Mía RD$150, jabones RD$90, Besos RD$50. Márgenes antes de empaque: kits entre 68 % y 73 %; opción A suma RD$50 de margen por cambio; Ritual Rosa Mosqueta (opción B) a RD$800 cuesta 240 y deja 560 (70 %). Tabla completa en `mi-negocio.md` › Costos.
+
+La línea Original es de temporada: desde enero solo habrá rosa mosqueta. Cuando se agoten Roce Original (9) y Caricia Original (8), los kits pasan a rosa mosqueta. Dos caminos (borrador, decide la dueña):
+1. **Mismo precio de kit con rosa mosqueta.** El margen no cambia porque cuestan igual, y el kit gana valor frente a comprar por separado.
+2. **Precio rosa mosqueta (+RD$50 por producto cambiado).** Más margen, kits más caros.
+Mientras quede Original, se puede decir con honestidad «edición de temporada», sin cuenta regresiva ni presión.
