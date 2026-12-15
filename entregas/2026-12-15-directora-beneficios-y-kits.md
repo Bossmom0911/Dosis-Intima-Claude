@@ -56,7 +56,7 @@ Se vende lo que ella va a **sentir y vivir**: el ritual, el aroma, su momento y 
 | **Roce Original** (RD$450) | Aroma dulce y suave, textura suave con vitamina E | Después del baño, un rato sin prisa, sola o en pareja | «Tu piel suave al tacto y oliendo dulce, en tu momento sin prisa» | ROCE |
 | **Roce Rosa Mosqueta** (RD$500) | Aceite de rosa mosqueta, rico en omega 3 y 6, que se queda en la piel | Ritual largo de autocuidado, con la piel aún tibia | «Rosa mosqueta en tu piel: el cierre perfecto de tu ritual» | ROSA MOSQUETA |
 | **Caricia Original** (RD$250) | Baño con aroma dulce, con vitamina E, en forma de corazón | Cada día; un regalito bonito | «Un corazón que convierte tu baño en un momento tuyo» | CARICIA |
-| **Caricia Rosa Mosqueta** (RD$300) | Baño que se siente fresco, con rosa mosqueta [vitamina por confirmar] | Primer paso del ritual de rosa mosqueta | «Empieza tu ritual desde la ducha» | RUTINA |
+| **Caricia Rosa Mosqueta** (RD$300) | Baño que se siente fresco, con rosa mosqueta y vitamina C | Primer paso del ritual de rosa mosqueta | «Empieza tu ritual desde la ducha» | RUTINA |
 | **Besos** (RD$200) | Mimo para los labios antes del labial | Arreglarse para las fiestas | «El paso secreto antes de tu labial favorito» | RUTINA |
 | **Kits** | Regalo completo, bonito y listo, en bolsa holográfica con tarjeta | Navidad, aniversario, sorpresa | «Ábrelo y siente que alguien pensó en ti» | REGALO / TRES DESEOS |
 

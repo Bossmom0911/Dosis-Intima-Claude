@@ -18,7 +18,7 @@
 - **Para quién es:** para la mujer que disfruta oler bien y darse un gusto, y un regalo con intención para quien quiere sorprender a una mujer especial.
 
 ## Roce Original · aceite corporal con feromonas y vitamina E
-- **Confirmado:** aceite corporal, feromonas, vitamina E, aroma dulce y suave.
+- **Confirmado:** aceite corporal **rosado**, feromonas, vitamina E, aroma dulce y suave (color confirmado por la dueña el 15/12/2026).
 - **De temporada (suplidora, 15/12/2026):** desde enero de 2027 no habrá reposición; se vende lo que queda (9 al 15/12). Costo RD$150.
 - **Rol:** experiencia sensorial.
 - **Pendiente:** [aceite base] · [modo de uso] · [mililitros].
@@ -62,8 +62,8 @@
 - **Para quién es:** para quien quiere un detalle diario de autocuidado o un regalo pequeño y bonito.
 
 ## Caricia Rosa Mosqueta · jabón corporal de rosa mosqueta con vitamina C y feromonas
-- ⚠️ **Vitamina por confirmar:** el 15/12/2026 la dueña lo llamó primero «jabón de vitamina C con rosa mosqueta» y después «de rosa mosqueta con vitamina E». Hasta revisar la etiqueta, **en el contenido no se nombra la vitamina**: solo «jabón de rosa mosqueta con feromonas». Pista: la suplidora dice que la línea con vitamina E es la Original (de temporada), así que lo más probable es vitamina C; falta la confirmación de la dueña.
-- **Confirmado:** jabón de rosa mosqueta con vitamina [C o E] y **feromonas** (feromonas confirmadas por la dueña el 15/12/2026). Nombre provisional.
+- **Vitamina C (resuelto el 15/12/2026):** la dueña aclaró que los jabones de corazón (Caricia Original) y el aceite rosado (Roce Original) son los de vitamina E. Este jabón cuadrado de rosa mosqueta es el de vitamina C, como dijo en su primer mensaje. Ya se puede nombrar la vitamina C, sin prometer efectos (se enjuaga).
+- **Confirmado:** jabón de rosa mosqueta con vitamina C y **feromonas** (feromonas confirmadas por la dueña el 15/12/2026). Nombre provisional.
 - **Modelo:** cuadrado y rosado (confirmado por la dueña el 15/12/2026), distinto del corazón de la Original.
 - **Diferencia con el Original:** las dos tienen feromonas; esta lleva rosa mosqueta y vitamina C en lugar de vitamina E. [Aroma y espuma: por confirmar en mano].
 - **Por qué cuesta RD$50 más:** solo con lo verificado. Como se enjuaga, no se prometen efectos de la vitamina C (ver `ingredientes.md`).

@@ -44,3 +44,4 @@
 - **Feromonas, de nuevo confirmado:** todos los productos las tienen menos Besos.
 - **Costos por unidad (dueña, 15/12/2026):** Mía, Roce Original y Roce Rosa Mosqueta RD$150; Caricia Original y Caricia Rosa Mosqueta RD$90; Besos RD$50. Faltan empaque por pedido y muestra de Caricia. Márgenes en `mi-negocio.md` › Costos.
 - **Línea Original de temporada (suplidora):** Roce Original y Caricia Original (vitamina E) no se reponen desde enero de 2027; solo rosa mosqueta. Los kits tendrán que pasar a rosa mosqueta al agotarse; precio de la transición pendiente de decisión de la dueña.
+- **Vitaminas, resuelto:** jabones de corazón (Caricia Original) y aceite rosado (Roce Original) llevan vitamina E; el jabón cuadrado de rosa mosqueta lleva vitamina C. Se levanta la alerta: el contenido ya puede nombrar la vitamina C, sin prometer efectos.
