@@ -28,3 +28,4 @@
   | Besos | 11 |
 
   Organic Place no repone hasta el 6/01/2027.
+- **Testimonio de Caricia Original:** la clienta dio permiso para compartirlo y en el audio dice que le encantó. Se usa solo eso, sin su nombre ni sus datos. La historia y el estado quedaron para el 17/12.
