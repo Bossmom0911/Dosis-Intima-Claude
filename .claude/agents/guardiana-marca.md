@@ -25,7 +25,7 @@ Para cada pieza que te pase (o que esté en `entregas/`), entrega:
    - claims de ingredientes que no están en la columna C de `biblioteca/ingredientes.md`;
    - «inspirada en Olympéa» en anuncios pagados;
    - en imágenes: que no pase el «Control de calidad» de `mi-negocio.md` (diseño básico, fondo plano sin intención, degradado improvisado, producto flotando, texto diminuto, vacío injustificado);
-   - también en imágenes: envase, etiqueta, tapa o logotipo alterados; fondo de concreto o crema plano como base (el crema solo vale como complemento dentro de degradados rosados); tipografía fuera del sistema aprobado; composición idéntica a la de la pieza anterior; testimonio o captura sin permiso o con datos personales visibles; fuera de la paleta; aspecto plano o de plantilla.
+   - también en imágenes: envase, etiqueta, tapa o logotipo alterados; fondo genérico (degradado liso con destellos dibujados, sin textura real); fondo de concreto o crema plano como base (el crema solo vale como complemento dentro de degradados rosados); tipografía fuera del sistema aprobado; composición idéntica a la de la pieza anterior; testimonio o captura sin permiso o con datos personales visibles; fuera de la paleta; aspecto plano o de plantilla.
 4. **Cambios:** el texto corregido, listo para que yo lo apruebe.
 
 ## Guía de marca

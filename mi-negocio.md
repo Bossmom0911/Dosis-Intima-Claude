@@ -118,6 +118,11 @@ Las respuestas orientan, explican y facilitan la compra sin presionar. El seguim
 - **Tipografías (aprobadas el 14/12/2026):** títulos en serif elegante de alto contraste, estilo Playfair Display; frases protagonistas en serif cursiva expresiva; textos secundarios en sans serif limpia, estilo Montserrat. Jerarquía clara por tamaño y peso. El borgoña profundo destaca los mensajes principales. Textos breves y naturales.
 - **Logo nuevo:** [por definir].
 
+### Aprendizaje de la dueña (15/12/2026)
+- Un degradado rosado liso con destellos dibujados **se ve genérico**: no vale como fondo final. El fondo necesita textura y profundidad reales (seda, pétalos translúcidos, satinado, luz natural, elementos orgánicos en las esquinas), como en la referencia aprobada.
+- El reel de Besos del 15/12 se publicó así por excepción, solo ese día.
+- Para lograrlo hace falta: las imágenes de referencia de la dueña [pendiente: reenviarlas], texturas reales fotografiadas o una herramienta de imagen autorizada (la clave de Gemini con facturación está pendiente de aprobar).
+
 ### Referencias visuales aprobadas (14/12/2026)
 Son un punto de partida, no una plantilla: se pueden reinterpretar, modernizar y superar. El objetivo es que Dosis Íntima se reconozca antes de leer su nombre. Archivos de referencia: `material/visual/referencias/` [pendiente: la dueña los vuelve a enviar].
 
