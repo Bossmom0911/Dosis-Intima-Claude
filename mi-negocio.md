@@ -37,6 +37,20 @@
 
 ### Envíos
 - Gran Santo Domingo: mensajería local, pago contra entrega.
+- **Tarifas de la mensajería local, Dimaiky Express** (tabla enviada por la dueña el 15/12/2026, en `material/envios/2026-12-15-tarifas-mensajeria-dimaiky.png`). Los tiempos son aproximados y los da la mensajería:
+
+| Zona | Envío | Tiempo aprox. |
+|---|---|---|
+| Santo Domingo Este | RD$250 | hasta 3.5 h |
+| Santo Domingo Oeste, Distrito Nacional, Villa Mella, Guaricanos, Punta Villa Mella | RD$300 | hasta 3.5 h |
+| Los Alcarrizos, Herrera, Pantoja, Los Girasoles | desde RD$350 | hasta 5 h |
+| Valiente, La Caleta | RD$400 | hasta 5 h |
+| Boca Chica | desde RD$400 | hasta 6 h |
+| Haina, San Cristóbal, Pedro Brand | varía: se cotiza | hasta 6 h |
+
+  - **«Desde» y «varía»:** la tarifa exacta se confirma con la mensajería antes de cerrar el pedido.
+  - **Cómo se cobra:** la clienta paga la tarifa de la zona además del producto. Por ejemplo, Piel de Tentación RD$800 + envío a Santo Domingo Oeste RD$300 = RD$1,100, como en una venta real del 12/12. [La dueña confirma si siempre se cobra igual que la tarifa de la mensajería.]
+  - **Cómo se dicen los tiempos:** como aproximados («la mensajería entrega en unas X horas»), nunca como una garantía.
 - Otras provincias: Vimenpaq, pago anticipado por transferencia.
 - El envío cuesta según la ubicación; se cotiza y se confirma antes de cerrar el pedido. Tiempos de Vimenpaq: [por definir].
 - **Ya no hay envío gratis (dueña, 15/12/2026).** La promoción de diciembre terminó. Si vuelve a haber, será una promoción temporal con condiciones anunciadas y aprobada por la dueña.

@@ -6,7 +6,7 @@ Lo que va entre corchetes lo completa la dueña en cada caso. Nada de esto se en
 ## 1. Confirmar pedido: Gran Santo Domingo
 > ¡Gracias por elegir Dosis Íntima, hermosa! 💗 Te confirmo tu pedido:
 > • [productos o kit] · RD$[precio]
-> • Envío a [sector]: RD$[tarifa confirmada por la dueña]
+> • Envío a [sector]: RD$[tarifa de la zona, tabla de mi-negocio.md]
 > • Total: RD$[total], **pago contra entrega**
 > Para coordinar la entrega, compárteme la dirección y un número de contacto. Te aviso cuando salga ✨
 
@@ -23,7 +23,11 @@ Lo que va entre corchetes lo completa la dueña en cada caso. Nada de esto se en
 ## 4. Pedido enviado
 > ¡Tu Dosis Íntima ya va en camino! ✨ [Guía de Vimenpaq: número / La mensajería llega aprox. a: hora confirmada]. Cualquier cosa, aquí estoy.
 
-## 5. «¿Cuánto tarda?» (si no hay un tiempo confirmado)
+## 5. «¿Cuánto tarda?»
+**Gran Santo Domingo:**
+> La mensajería entrega en unas [3.5 / 5 / 6] horas aproximadamente desde que sale tu pedido, hermosa 💗 Te aviso en cuanto vaya en camino.
+
+**Provincias (Vimenpaq; tiempos aún sin confirmar):**
 > Con gusto te ayudo, hermosa. Déjame confirmarlo para darte el dato exacto y no decirte algo que no sea. Te escribo en cuanto lo tenga 💗
 
 ## 6. «¿El paquete es discreto?»
@@ -77,7 +81,7 @@ Lo que va entre corchetes lo completa la dueña en cada caso. Nada de esto se en
 ---
 
 **Para que la dueña confirme:**
-- Tarifas de envío por zona.
+- Tarifas del Gran Santo Domingo: ✅ recibidas el 15/12. Falta confirmar si la clienta paga la misma tarifa de la mensajería.
 - Tiempos de Vimenpaq.
 - Datos de transferencia: los pega ella; no se guardan aquí.
 - Modo de uso oficial de cada producto.

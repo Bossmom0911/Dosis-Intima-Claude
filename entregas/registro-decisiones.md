@@ -204,3 +204,7 @@
 
 ## 15/12/2026: foto de la carta del 18/12
 - La dueña aprobó su foto navideña (material/visual/avatar/2026-12-15-avatar-referencia-navidad.png) para la carta de fin de año en Instagram y Facebook y para el estado de WhatsApp. Las tres piezas quedaron listas.
+
+## 15/12/2026: tarifas de envío del Gran Santo Domingo
+- La dueña envió la tabla de zonas, tarifas y tiempos aproximados de la mensajería local, Dimaiky Express. Quedó en mi-negocio.md, en Envíos, y la imagen en material/envios/.
+- Las plantillas de servicio al cliente ya usan esas tarifas. Siguen pendientes los tiempos y tarifas de Vimenpaq para provincias.
