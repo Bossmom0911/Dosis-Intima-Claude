@@ -163,3 +163,8 @@
 ## 15/12/2026: testimonio de Caricia rehecho
 - El video del testimonio de Caricia del 17/12 (historia de IG y estado de WhatsApp) se rehízo con el estilo del perfil: degradado rosado, título dorado, foto de satén con lirios y subtítulos con las palabras exactas de la clienta. Ya no usa la foto del muro.
 - Transcripción en material/testimonios/2026-12-15-testimonio-voz-caricia.md. El testimonio 1 (kit) sigue esperando la aprobación 10.
+
+## 15/12/2026: aprobación 10, testimonio de voz del kit
+- Decisión de la dueña: «Ocultar datos personales, dejar fragmentos». El audio va completo. El video usa solo su voz sobre la foto del kit Tres Deseos, con subtítulos, sin su cara ni su nombre.
+- Sale el 30/12 en una historia de IG, un estado de WhatsApp y videos extra en TikTok y Facebook.
+- Aviso dado: la frase «entre las piernas» puede limitar el alcance en Meta y TikTok. Si una red lo restringe, no se cambian palabras para esquivar el filtro. Solo se publica en orgánico, nunca en anuncios pagados.
