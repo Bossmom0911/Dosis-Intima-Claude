@@ -47,7 +47,8 @@
 - ✅ «Aceite corporal de rosa mosqueta, un aceite vegetal rico en omega 3 y 6», «textura», «aroma», «ritual después del baño», «piel suave al tacto».
 - ✅ Rutina: Caricia Rosa Mosqueta en el baño y Roce Rosa Mosqueta después, sobre la piel aún tibia.
 - ✅ **Beneficio conocido (aprobado por la dueña el 15/12/2026):** «La rosa mosqueta es conocida por ayudar a mejorar la apariencia de cicatrices y estrías con uso constante. Cada piel es diferente.» También: «conocida por hidratar y nutrir la piel», «rica en antioxidantes». Siempre como fama del ingrediente, nunca como garantía. Va mejor en el aceite (se deja puesto) que en el jabón (se enjuaga).
-- ❌ «Borra cicatrices», «quita manchas», «regenera», «cura», «resultados garantizados».
+- ✅ **Orgánico, lenguaje del sector (dueña, 15/12/2026):** «ayuda a atenuar la apariencia de estrías, manchas y cicatrices», «hidratación profunda», «nutre la piel», «rica en antioxidantes», con «cada piel es diferente». Va en el aceite. En el jabón, que se enjuaga, se habla del ingrediente sin efectos.
+- ❌ «Elimina», «borra», «cura», «resultados garantizados», y cualquier resultado inventado. En anuncios pagados, solo «conocida por ayudar a…».
 - ❌ «Aclara axilas, cuello o entrepierna», «quita estrías». Circulan en el mercado (ver abajo), pero juegan con inseguridades del cuerpo y Meta revisa con lupa los anuncios que hablan de aclarar zonas.
 
 **D. Lo que dice el mercado (grupo de emprendedoras, capturas de la dueña del 15/12/2026)**
