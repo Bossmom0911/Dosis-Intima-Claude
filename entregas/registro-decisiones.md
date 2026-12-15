@@ -100,3 +100,14 @@
 - Las 5 piezas de kits (30/12 a 3/01) vuelven a «ajustar», sin imagen.
 - Prompts listos en entregas/2026-12-15-prompts-imagen-estilo-perfil.md
 - Aprendizaje: nunca usar el cielo o el jardín de las fotos como fondo final, ni degradados planos hechos a mano.
+
+## 15/12/2026 · Respuestas del panel (aprobaciones 01 a 08, anotadas en la ronda diaria)
+- **01 Supermetrics:** no se contrata. «Los hacemos del browser, es gratis». Desde el 28/12, las métricas salen de lo que la dueña consulte o exporte gratis en Meta Business Suite y TikTok Studio.
+- **02 Imágenes con IA de pago:** respondió «Todavía no» en el panel. Después, en el chat, pidió conectar Gemini. Pendiente: que guarde su clave en el entorno. Antes de generar imágenes con costo, se le pide autorización explícita con el precio.
+- **03 CEO 2.0:** vive en Base44. Más adelante se evalúa una conexión de solo lectura, sin tocar finanzas ni inventario.
+- **04 Reels:** «tú elaboras estrategia». La directora decide la mezcla de formatos según las métricas.
+- **05 Palabra clave para Besos:** BESOS. Se agregó a mi-negocio.md. El estado de WhatsApp del 15/12 se ajustó: solo texto, sin el video descartado.
+- **06 Carta del 18/12:** la dueña escribió su historia. Ya está en las piezas de Instagram y Facebook con sus palabras sin cambios. Solo falta la foto.
+- **07 Kits con rosa mosqueta:** +RD$50 por cada producto cambiado. Se aplicó en mi-negocio.md. El dúo «Ritual Rosa Mosqueta» sigue en evaluación.
+- **08 Crema aclarante:** la dueña pide revisarla («elaborados profesionalmente en un laboratorio… sí, revisa todo»). Olga pide la ficha completa a Organic Place cuando reabra el 6/01. Hasta entonces no hay contenido de aclarar zonas.
+- **Nueva aprobación 09:** datos del antes y después del 22/12.

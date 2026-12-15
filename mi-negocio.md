@@ -31,8 +31,9 @@
 | Tres Deseos | Mía + Roce + Caricia | 1,200 |
 | Experiencia Dosis Íntima | Mía + Roce + Caricia + Besos | 1,400 |
 
-- Los kits llevan las versiones **Original** de Roce y Caricia (confirmado por la dueña el 14/12/2026). Como la línea Original es de temporada, cuando se agote los kits tendrán que pasar a rosa mosqueta: precio de esa transición **pendiente de decisión de la dueña**. Precios y kits definitivos: no volver a pedir confirmación salvo que ella comunique un cambio.
-- Las variantes de rosa mosqueta **no** entran en los kits hasta nueva autorización. Jabón + aceite de rosa mosqueta suman RD$800 por separado; un posible dúo queda en evaluación, sin nombre, precio ni descuento hasta que la dueña lo apruebe.
+- Los kits llevan las versiones **Original** de Roce y Caricia (confirmado por la dueña el 14/12/2026). Precios y kits definitivos: no volver a pedir confirmación salvo que ella comunique un cambio.
+- **Kits con rosa mosqueta (dueña, aprobación 07, 15/12/2026): +RD$50 por cada producto cambiado a rosa mosqueta.** Vale ya, si la clienta lo pide, y desde enero, cuando se agote la línea Original. El costo es el mismo, así que el margen sube RD$50 por cambio. Precios resultantes con todo en rosa mosqueta: Piel de Tentación 850 · Dúo Sensual 1,050 · Tres Deseos 1,300 · Experiencia 1,500 (Dúo Besos no cambia).
+- Un dúo propio «Ritual Rosa Mosqueta» (jabón + aceite) sigue en evaluación, sin nombre, precio ni descuento hasta que la dueña lo apruebe.
 
 ### Envíos
 - Gran Santo Domingo: mensajería local, pago contra entrega.
@@ -109,6 +110,7 @@ Cada pieza tiene un propósito. No se publica por llenar espacio ni se habla tod
 | ROSA MOSQUETA | Nuevas variantes | Qué es, qué contiene cada una, rutina jabón + aceite |
 | RUTINA | Recomendaciones de cuidado corporal | Rutina sugerida con productos del catálogo |
 | TRES DESEOS | Información del kit | Contenido, precio y para quién es |
+| BESOS | Información del exfoliante labial (elegida por la dueña, 15/12/2026) | Qué es, precio y el Dúo Besos (sin feromonas) |
 
 Las respuestas orientan, explican y facilitan la compra sin presionar. El seguimiento: un solo mensaje amable a las 24–48 h; posventa a los 3–5 días; se respeta a quien no quiere más mensajes.
 
