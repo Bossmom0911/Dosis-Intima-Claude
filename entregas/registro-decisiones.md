@@ -287,3 +287,4 @@
 - El frasco con capullos de rosa y gotero negro es Roce Rosa Mosqueta (feromonas).
 - La barra rosada es Caricia Rosa Mosqueta (feromonas, rosa mosqueta, vitamina C).
 - **Nombres de las líneas (16/12/2026):** la original es la de rosa mosqueta; la rosada con vitamina E es la de temporada (Roce de Temporada, Caricia de Temporada). Se renombró en mi-negocio, biblioteca, agentes, plantillas y el texto de renovación de Marketplace. Precios sin cambio.
+- **Reel de prueba Caricia (16/12/2026):** la dueña decide esperar un día más para ver si mejoran las métricas antes de hacer una versión nueva.
