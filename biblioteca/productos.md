@@ -96,7 +96,7 @@
   1. Se mojan los labios.
   2. Se aplica el scrub y se frota con suavidad unos 30 segundos.
   3. Se retira.
-  4. Se aplica un hidratante labial. [La dueña completa el último paso: el mensaje quedó cortado en «luego de…».]
+  4. Se aplica un hidratante labial, y listo. (Confirmado por la dueña el 16/12/2026: este modo de uso reemplaza el de las publicaciones viejas de Marketplace, que decían «déjalo un minuto, enjuaga… 1 a 2 veces por semana».)
 - **Pendiente:** [ingredientes].
 
 ### Argumentos de venta
