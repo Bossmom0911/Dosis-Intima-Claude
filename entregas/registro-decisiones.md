@@ -288,3 +288,4 @@
 - La barra rosada es Caricia Rosa Mosqueta (feromonas, rosa mosqueta, vitamina C).
 - **Nombres de las líneas (16/12/2026):** la original es la de rosa mosqueta; la rosada con vitamina E es la de temporada (Roce de Temporada, Caricia de Temporada). Se renombró en mi-negocio, biblioteca, agentes, plantillas y el texto de renovación de Marketplace. Precios sin cambio.
 - **Reel de prueba Caricia (16/12/2026):** la dueña decide esperar un día más para ver si mejoran las métricas antes de hacer una versión nueva.
+- **Canva conectado y probado (16/12/2026):** la directora puede buscar diseños, subir fotos reales y crear o editar diseños en la cuenta de la dueña. No hay Brand Kit (lista vacía). Primera prueba: «Dosis Íntima · Carrusel 4/6 · Dúo Sensual» con fotos y logo reales. La dueña descarga y publica.
