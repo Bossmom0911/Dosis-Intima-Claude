@@ -12,7 +12,7 @@
 | Producto | Qué es | Precio |
 |---|---|---|
 | Mía | Fragancia roll-on con feromonas, aroma dulce, inspirada en Olympéa | 600 |
-| Roce Original | Aceite corporal rosado con feromonas y vitamina E, aroma dulce y suave | 450 |
+| Roce Original | Aceite corporal rosado con feromonas y vitamina E, aroma dulce y suave; la dueña lo presenta como aceite afrodisíaco (16/12/2026), igual que dice la etiqueta | 450 |
 | Roce Rosa Mosqueta | Aceite corporal de rosa mosqueta con feromonas; la suplidora lo comercializa como afrodisíaco | 500 |
 | Caricia Original | Jabón corporal con feromonas y vitamina E, aroma dulce y suave | 250 |
 | Caricia Rosa Mosqueta | Jabón corporal de rosa mosqueta con feromonas y vitamina C (confirmado el 15/12/2026) | 300 |

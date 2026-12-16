@@ -280,3 +280,8 @@
 
 ## 16/12/2026: forma de trabajar
 - La dueña pidió no sobrecargarla de información: cada cosa se prepara y se le muestra cuando llega su momento, no por adelantado. Los guiones por palabra clave quedan para cuando hagan falta.
+
+## 16/12/2026 · Identificación de las fotos de la azotea
+- El frasquito de tapa rosada con líquido rosado es el aceite afrodisíaco con vitamina E (Roce Original). Roce Original también se presenta como afrodisíaco, sin garantizar efectos.
+- El frasco con capullos de rosa y gotero negro es Roce Rosa Mosqueta (feromonas).
+- La barra rosada es Caricia Rosa Mosqueta (feromonas, rosa mosqueta, vitamina C).

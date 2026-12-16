@@ -19,7 +19,7 @@
 - **Para quién es:** para la mujer que disfruta oler bien y darse un gusto, y un regalo con intención para quien quiere sorprender a una mujer especial.
 
 ## Roce Original · aceite corporal con feromonas y vitamina E
-- **Confirmado:** aceite corporal **rosado**, feromonas, vitamina E, aroma dulce y suave (color confirmado por la dueña el 15/12/2026).
+- **Confirmado:** aceite corporal **rosado**, feromonas, vitamina E, aroma dulce y suave (color confirmado por la dueña el 15/12/2026). **16/12/2026:** la dueña lo llama «aceite afrodisíaco con vitamina E»; la etiqueta de la marca dice «Aceite afrodisíaco · Roce». Sin garantizar efectos; en anuncios no se usa «afrodisíaco» como argumento (Meta y TikTok restringen la «mejora sexual»).
 - **De temporada (suplidora, 15/12/2026):** desde enero de 2027 no habrá reposición; se vende lo que queda (9 al 15/12). Costo RD$150.
 - **Rol:** experiencia sensorial.
 - **Modo de uso (dado por la dueña el 16/12/2026):** después del baño, sobre la piel.
