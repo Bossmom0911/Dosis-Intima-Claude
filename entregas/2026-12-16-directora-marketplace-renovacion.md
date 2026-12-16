@@ -1,70 +1,137 @@
-# Marketplace: renovación de la semana del 22/12 y boost del kit Experiencia (BORRADOR)
+# Marketplace: renovación de la semana del 22/12 y boost del kit Experiencia (BORRADOR v2)
 
 Directora · 16/12/2026 · Plan de la dueña en `mi-negocio.md`, «Plan de Marketplace».
-Todo es borrador. Publicar, renovar, pagar y activar lo hace la dueña.
+Versión 2: parte de los textos reales de las 6 publicaciones (capturas de la dueña del 16/12) y conserva su estructura, que ya funciona.
+Todo es borrador. Renovar, pagar y activar lo hace la dueña.
 
 ## Calendario
 | Día | Qué pasa |
 |---|---|
-| Hasta el lun 22/12 | Las 6 publicaciones corren en orgánico. El 22/12 anotas por publicación: vistas, guardados, mensajes y ventas. |
-| Lun 22/12 | Renuevas las 6 publicaciones con los textos de abajo. |
-| Mié 23/12 → sáb 26/12 | Boost de la publicación del kit Experiencia: US$1 por día durante 4 días (US$4 en total). |
-| Dom 27/12 | Anotas los números del boost para el cierre de la semana. |
+| Hasta el lun 22/12 | Las 6 publicaciones corren en orgánico, sin tocarlas. El 22/12 anotas por publicación: vistas, guardados, mensajes y ventas. |
+| Lun 22/12 | Renuevas las 6 con los textos de abajo. |
+| Mié 23/12 → sáb 26/12 | Boost de la publicación del kit Experiencia: US$1 por día durante 4 días. |
+| Dom 27/12 | Anotas los números del boost. |
 
-## Textos de renovación
-Van como contenido orgánico, con el lenguaje del sector y los beneficios ligados al ingrediente.
-- La línea Original es de temporada: quedaban 9 Roce y 8 Caricia el 15/12. Por eso dice «mientras haya», que es un dato real.
-- Si la línea Original se agota antes de renovar, se quita la opción del rosado.
+## Qué cambia en la renovación (y por qué)
+1. **Elegir versión:** aceite y jabón Original (rosado, con vitamina E, mientras haya) o de rosa mosqueta, **al mismo precio del kit**. Así el ahorro en rosa mosqueta es mayor, y es real: se compara con el precio suelto de rosa mosqueta (Roce RD$500, Caricia RD$300).
+2. **Envíos actualizados:**
+   - Santo Domingo: el envío se paga por adelantado para confirmar el pedido, y el producto contra entrega.
+   - Provincias: RD$250 por Vimenpaq, con el pago por adelantado.
+3. **Modo de uso de Besos:** el que diste el 16/12 reemplaza el de las publicaciones actuales, que decía «déjalo un minuto, enjuaga… 1 a 2 veces por semana».
+4. **Nombre del kit:** la publicación del Dúo Sensual dice «El Dúo Roce trae…». Lo cambié a **Dúo Sensual**, que es el nombre oficial.
+5. **Publicación con boost (Experiencia):** como es un anuncio pagado, sigue las reglas de anuncios: sin «afrodisíaco», sin «inspirada en Olympéa» y sin promesas. Las otras 5 son orgánicas y mantienen tu lenguaje.
+6. **Lo que se queda igual:** tu primera línea con 🤍, el «Por separado… Te ahorras», «Producto nuevo», 📍 Santo Domingo Este, la pregunta del sector y el IG.
 
-### 1. Experiencia Dosis Íntima · RD$1,400 (es la publicación que va con boost)
-> **Experiencia Dosis Íntima: tu ritual completo** 💗
-> Los 4 en un solo regalo:
-> • **Mía:** fragancia roll-on con feromonas, aroma dulce
-> • **Roce:** aceite corporal con feromonas
-> • **Caricia:** jabón corporal con feromonas
-> • **Besos:** exfoliante labial
-> ✨ **Ahora eliges tu versión:** aceite y jabón **Original** (rosado, con vitamina E, mientras haya) o de **rosa mosqueta** (el jabón con vitamina C). Mismo precio del kit.
-> RD$1,400 · Envío en Santo Domingo y a todo el país. Escríbeme y te confirmo el total con envío.
-> #DosisIntimaRD
+**Antes de renovar, revisa el stock de la línea Original.** Si ya se agotó, se quita la opción del rosado.
+
+---
+
+### 1. Experiencia Dosis Íntima · RD$1,400 · CON BOOST
+**Título:** Kit Experiencia Dosis Íntima – Fragancia, aceite, jabón y exfoliante labial
+
+> La experiencia completa de Dosis Íntima en un solo kit. 🤍
+>
+> El Kit Experiencia trae los 4: Mía, nuestra fragancia roll-on con feromonas de aroma dulce y suave; Roce, nuestro aceite corporal; Caricia, nuestro jabón en forma de corazón; y Besos, nuestro exfoliante labial para unos labios suaves.
+>
+> ✨ Ahora eliges tu versión: aceite y jabón Original (rosados, con vitamina E) o de rosa mosqueta (el jabón con vitamina C). Mismo precio del kit.
+>
+> Por separado: RD$1,500 en Original o RD$1,600 en rosa mosqueta. En kit: RD$1,400. Te ahorras hasta RD$200.
+>
+> Producto nuevo.
+> 📍 Santo Domingo Este.
+> 🚚 Santo Domingo: el envío se paga por adelantado y el producto, al recibir. Provincias: envío por Vimenpaq RD$250, pago por adelantado.
+>
+> ¿En qué sector estás? Escríbenos y te confirmamos disponibilidad y el total con envío. ✨
+> IG: @dosis_intima
 
 ### 2. Tres Deseos · RD$1,200
-> **Tres Deseos: Mía + Roce + Caricia** 💗
-> Fragancia, aceite y jabón con feromonas para tu momento de cuidado: te bañas con Caricia, consientes tu piel con Roce y terminas con tu Mía.
-> ✨ **Elige tu versión:** Original rosado con vitamina E (mientras haya) o rosa mosqueta. Mismo precio.
-> RD$1,200 · Escríbeme y te confirmo el total con envío.
+> Tres deseos en un solo kit. 🤍
+>
+> ¿Quieres consentirte completa? El Kit Tres Deseos trae Mía, nuestra feromona en roll-on de aroma dulce y suave, más Roce, nuestro aceite afrodisíaco, más Caricia, nuestro jabón en forma de corazón.
+>
+> ✨ Elige tu versión: Original rosado con vitamina E (mientras haya) o rosa mosqueta. Mismo precio.
+>
+> Por separado: RD$1,300 en Original o RD$1,400 en rosa mosqueta. En kit: RD$1,200. Te ahorras hasta RD$200.
+>
+> Producto nuevo.
+> 📍 Santo Domingo Este.
+> 🚚 Santo Domingo: el envío se paga por adelantado y el producto, al recibir. Provincias: envío por Vimenpaq RD$250, pago por adelantado.
+>
+> ¿En qué sector estás? Escríbenos y te confirmamos disponibilidad y el total con envío. ✨
+> IG: @dosis_intima
 
 ### 3. Dúo Sensual · RD$1,000
-> **Dúo Sensual: Mía + Roce** 💗
-> Tu fragancia con feromonas y tu aceite corporal para después del baño.
-> ✨ **Elige tu aceite:** el rosado Original con vitamina E (mientras haya) o el de rosa mosqueta. Mismo precio.
-> RD$1,000 · Escríbeme y te confirmo el total con envío.
+> Un aroma que se siente y un aceite que enciende la piel. 🤍
+>
+> ¿Quieres un dúo para consentirte? El Dúo Sensual trae Mía, nuestra feromona en roll-on de aroma dulce y suave, más Roce, nuestro aceite afrodisíaco.
+>
+> ✨ Elige tu aceite: el rosado Original con vitamina E (mientras haya) o el de rosa mosqueta. Mismo precio.
+>
+> Por separado: RD$1,050 con el rosado o RD$1,100 con rosa mosqueta. En dúo: RD$1,000. Te ahorras hasta RD$100.
+>
+> Producto nuevo.
+> 📍 Santo Domingo Este.
+> 🚚 Santo Domingo: el envío se paga por adelantado y el producto, al recibir. Provincias: envío por Vimenpaq RD$250, pago por adelantado.
+>
+> ¿En qué sector estás? Escríbenos y te confirmamos disponibilidad y el total con envío. ✨
+> IG: @dosis_intima
+
+*(Quité «y sentirte más deseada» por precaución: se acerca a prometer atracción. Si quieres mantenerlo, es tu decisión en orgánico.)*
 
 ### 4. Piel de Tentación · RD$800
-> **Piel de Tentación: Mía + Caricia** 💗
-> Ducha y fragancia: tu piel suavecita y ese olorcito dulce que se queda.
-> ✨ **Elige tu jabón:** Original con vitamina E (mientras haya) o rosa mosqueta con vitamina C. Mismo precio.
-> RD$800 · Escríbeme y te confirmo el total con envío.
+> Tu piel también es una forma de tentación. 🤍
+>
+> ¿Quieres un combo suave y listo para regalarte o regalar? El Kit Piel de Tentación trae Mía, nuestra feromona en roll-on de aroma dulce y suave, más Caricia, nuestro jabón en forma de corazón.
+>
+> ✨ Elige tu jabón: Original rosado con vitamina E (mientras haya) o de rosa mosqueta con vitamina C. Mismo precio.
+>
+> Por separado: RD$850 en Original o RD$900 en rosa mosqueta. En kit: RD$800. Te ahorras hasta RD$100.
+>
+> Producto nuevo.
+> 📍 Santo Domingo Este.
+> 🚚 Santo Domingo: el envío se paga por adelantado y el producto, al recibir. Provincias: envío por Vimenpaq RD$250, pago por adelantado.
+>
+> ¿En qué sector estás? Escríbenos y te confirmamos disponibilidad y el total con envío. ✨
+> IG: @dosis_intima
 
 ### 5. Dúo Besos · RD$750
-> **Dúo Besos: Mía + Besos** 💗
-> Tu fragancia con feromonas y tu exfoliante labial para unos labios suavecitos. Un detalle lindo para ti o para regalar.
-> RD$750 · Escríbeme y te confirmo el total con envío.
+> Labios suaves y un aroma para recordar. 🤍
+>
+> ¿Quieres consentir tus labios y dejar tu aroma? El Dúo Besos trae Mía, nuestra feromona en roll-on de aroma dulce y suave, más Besos, nuestro exfoliante labial para unos labios suaves.
+>
+> Cómo usar Besos: dos noches por semana. Humedece tus labios, aplica el scrub, frota suave unos 30 segundos, retíralo y aplica tu hidratante.
+>
+> Por separado: Mía RD$600 + Besos RD$200 son RD$800. En dúo: RD$750. Te ahorras RD$50.
+>
+> Producto nuevo.
+> 📍 Santo Domingo Este.
+> 🚚 Santo Domingo: el envío se paga por adelantado y el producto, al recibir. Provincias: envío por Vimenpaq RD$250, pago por adelantado.
+>
+> ¿En qué sector estás? Escríbenos y te confirmamos disponibilidad y el total con envío. ✨
+> IG: @dosis_intima
 
-*(No cambia: no lleva aceite ni jabón.)*
+*(El modo de uso de Besos también va en la Experiencia si quieres; lo dejé fuera para que el texto pagado sea corto.)*
 
-### 6. Mía + muestra de Caricia · RD$600
-> **Mía: fragancia roll-on con feromonas** 💗
-> Aroma dulce, inspirada en Olympéa, en un roll-on que cabe en tu cartera. Va con una muestra de nuestro jabón Caricia de regalo.
-> ✨ ¿Quieres el ritual completo? También tenemos el aceite Roce en rosado o en rosa mosqueta.
-> RD$600 · Escríbeme y te confirmo el total con envío.
+### 6. Mía · RD$600
+**Título (se queda):** Feromona para mujer Mía – Aroma dulce y suave | Dosis Íntima
 
-## Boost del kit Experiencia (anuncio pagado: reglas más estrictas)
-- **Texto:** la versión de arriba sirve tal cual. No lleva «afrodisíaco» ni «inspirada en Olympéa», no tiene promesas de atracción, no usa antes y después y no da beneficios más allá de «conocida por ayudar a…».
-- **Aviso de normas:** Meta revisa cada boost. La política de comercio de Meta restringe los productos para adultos y de bienestar sexual, y la palabra «feromonas» puede hacer que el anuncio se rechace o llegue a menos gente.
-  - Si Meta lo rechaza, **no cambiamos palabras para esquivar el filtro**. Me pasas el motivo y tú decides si se apela, se usa otra publicación o se deja en orgánico.
-- **Foto:** la imagen del kit Experiencia hecha el 15/12 (satén rosado y podio dorado), con los envases y etiquetas intactos.
-- **Público:** República Dominicana, mujeres de 25 a 34 años, más hombres de la misma edad que buscan regalo. Lo eliges tú en Meta.
-- **Cómo lo medimos** (lo anotas el 27/12):
-  - vistas, clics o mensajes y ventas del kit durante los 4 días;
-  - comparado con su semana orgánica.
-  - Si deja al menos una venta, el boost se pagó solo: la Experiencia deja RD$902.74 de ganancia y US$4 son aproximadamente RD$250, según la tasa del día.
+> Tu aroma también es una forma de expresarte. 🤍
+>
+> ¿Buscas una feromona para mujer suave y fácil de usar todos los días? Mía de Dosis Íntima es roll-on, de aroma dulce y suave, inspirada en Olympéa. Práctica, delicada y pensada para acompañar tu rutina y esos momentos que dedicas a ti. Aplícala en tus puntos de calor: cuello, detrás de las orejas, escote y muñecas.
+>
+> RD$600 por unidad. Incluye una muestrita de nuestro jabón Caricia de regalo.
+> ✨ ¿Quieres el ritual completo? Pregúntame por nuestros kits con aceite Roce, rosado o de rosa mosqueta.
+>
+> 📍 Santo Domingo Este.
+> 🚚 Santo Domingo: el envío se paga por adelantado y el producto, al recibir. Provincias: envío por Vimenpaq RD$250, pago por adelantado.
+>
+> ¿En qué sector estás? Escríbenos y te confirmamos disponibilidad y el total con envío. ✨
+> IG: @dosis_intima
+
+---
+
+## Boost del kit Experiencia
+- **Monto:** US$1 por día durante 4 días (del 23 al 26/12), unos RD$250 en total según la tasa del día. Lo pagas y lo activas tú.
+- **Público:** República Dominicana; mujeres de 25 a 34 años y hombres de esa edad que buscan regalo. Lo eliges tú en Meta.
+- **Aviso de normas:** Meta revisa cada boost. Su política de comercio restringe los productos para adultos y de bienestar sexual, y «feromonas» puede llevar a rechazo o a menos alcance. Si lo rechaza, **no cambiamos palabras para esquivar el filtro**: me pasas el motivo y decides si se apela, se usa otra publicación o se queda en orgánico.
+- **Cómo se mide:** vistas, mensajes y ventas del kit en esos 4 días, comparados con su semana orgánica. Con una sola venta (RD$902.74 de ganancia), el boost se paga solo.

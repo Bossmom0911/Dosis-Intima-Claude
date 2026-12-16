@@ -275,3 +275,4 @@
 - La suplidora vuelve de vacaciones el 6 o 7/01/2027.
 - Borrador: entregas/2026-12-16-directora-marketplace-renovacion.md.
 - WhatsApp: no se conecta ningún bot no oficial (riesgo de bloqueo). La agente trabaja con las conversaciones que la dueña pega aquí. La API oficial de WhatsApp queda para más adelante, porque tiene costo y requiere aprobación.
+- Renovación v2: hecha a partir de los textos reales de las 6 publicaciones. Cambios: elegir la versión (con el ahorro real de hasta RD$200), envíos actualizados, modo de uso de Besos del 16/12, nombre «Dúo Sensual» en lugar de «Dúo Roce» y texto de anuncio para el kit Experiencia con boost.
