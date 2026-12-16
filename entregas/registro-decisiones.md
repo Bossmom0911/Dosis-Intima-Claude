@@ -268,3 +268,10 @@
 - **Mía:** en los puntos de calor (cuello, detrás de las orejas, escote, muñecas, detrás de las rodillas). Que ella también se la pone en la entrepierna se dice solo en conversación privada y como su experiencia, nunca en contenido público.
 - **Besos:** dos noches por semana; labios húmedos, frotar 30 s, retirar e hidratar. Falta el último paso (el mensaje quedó cortado).
 - Quedó en biblioteca/productos.md.
+
+## 16/12/2026: plan de Marketplace y WhatsApp
+- Marketplace: semana orgánica hasta el 22/12. Esa semana se renuevan las 6 publicaciones con la opción de elegir aceite y jabón Original (rosado) o rosa mosqueta, al mismo precio del kit. A mitad de semana, boost de US$4 (US$1 por día durante 4 días) solo para el kit Experiencia. La dueña paga y activa.
+- Orden de la promoción pagada: Marketplace, luego Instagram y Facebook, y TikTok de último.
+- La suplidora vuelve de vacaciones el 6 o 7/01/2027.
+- Borrador: entregas/2026-12-16-directora-marketplace-renovacion.md.
+- WhatsApp: no se conecta ningún bot no oficial (riesgo de bloqueo). La agente trabaja con las conversaciones que la dueña pega aquí. La API oficial de WhatsApp queda para más adelante, porque tiene costo y requiere aprobación.

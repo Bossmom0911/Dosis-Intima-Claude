@@ -197,8 +197,13 @@ Las respuestas orientan, explican y facilitan la compra sin presionar. El seguim
 ## Canales: dónde se vende y dónde se prueba (plan de la dueña, 15/12/2026)
 - **Facebook Marketplace es el área de ventas.** Hay 6 publicaciones activas: los 5 kits y Mía con su muestra de Caricia.
 - **Instagram, TikTok y Facebook son el área de prueba:** contenido, comunidad y confianza, que llevan a la conversación y a la venta.
-- **Marketplace, primero orgánico:** se mide una semana, hasta el 22/12/2026. Después la dueña decide un *boost* de **US$1 por día durante 4 días** [pendiente: si es por publicación o en total, y en cuáles publicaciones].
-- **Promoción pagada mensual, alternando plataformas** (borrador): una semana al mes en Instagram y Facebook; en el siguiente ciclo, una semana en TikTok; y así se alterna. Presupuesto, fechas y piezas se aprueban antes de cada ciclo.
+- **Plan de Marketplace (dueña, 16/12/2026):**
+  1. **Semana del 16 al 22/12:** las 6 publicaciones corren en orgánico y se miden.
+  2. **Semana del 22/12: renovación.** Se renuevan las mismas publicaciones con un texto nuevo que cuenta que la clienta puede **elegir su aceite: el rosado Original (vitamina E) o el de rosa mosqueta**, y también su jabón cuando el kit lo lleva, al mismo precio del kit.
+  3. **A mitad de esa semana:** *boost* de **US$4 en total (US$1 por día durante 4 días)** solo para la publicación del **kit Experiencia Dosis Íntima (los 4 productos)**. Lo paga y lo activa la dueña.
+  - **Por qué:** dar más exposición antes de que la suplidora vuelva de vacaciones (6 o 7 de enero de 2027), sumar algunas ventas y crecer de a poco.
+  - **Orden de la promoción pagada:** primero Marketplace, después Instagram y Facebook, y TikTok de último.
+- **Promoción pagada mensual, alternando plataformas** (borrador): después de Marketplace, una semana en Instagram y Facebook; en el siguiente ciclo, una semana en TikTok, que va de último. Presupuesto, fechas y piezas se aprueban antes de cada ciclo.
 - **Normas de las plataformas:**
   - Todo *boost* y todo anuncio pasan por la revisión de anuncios de Meta o de TikTok, que es más estricta que lo orgánico.
   - Las palabras «afrodisíaco» y «feromonas» y las promesas de atracción pueden llevar a rechazo o a alcance limitado. La etiqueta de Roce dice «Aceite afrodisíaco».
