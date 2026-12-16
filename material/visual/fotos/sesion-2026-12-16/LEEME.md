@@ -19,3 +19,5 @@
 | 14 | Caricia de Temporada, dos diseños | sí |
 
 Nota: en estas fotos el sol directo deja franjas de brillo sobre algunas etiquetas (Mía y Roce). No se borran porque eso alteraría la etiqueta. Para repetir 03, 07 y 09: tomarlas con la pared clara detrás, no con la ventana.
+
+**Aclaración de la dueña (16/12/2026):** el fondo blanco no es para publicar. Es el paso intermedio para que el equipo pueda usar los productos en los diseños. Los recortes transparentes están en `recortes/` (01, 02, 04, 05, 06, 08, 09 y 10 a 14). La 09 ahora sí sale completa, con Mía, Roce Rosa Mosqueta y el jabón. En la 08, Mía queda medio fuera del encuadre en la foto original, así que el recorte sale sin ella. Las 03 y 07 siguen sin servir: la pera blanca del gotero se pierde contra la ventana. Primeras pruebas sobre satín en `entregas/imagenes/2026-12-16-sesion-sobre-satin/`.
