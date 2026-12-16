@@ -289,3 +289,8 @@
 - **Nombres de las líneas (16/12/2026):** la original es la de rosa mosqueta; la rosada con vitamina E es la de temporada (Roce de Temporada, Caricia de Temporada). Se renombró en mi-negocio, biblioteca, agentes, plantillas y el texto de renovación de Marketplace. Precios sin cambio.
 - **Reel de prueba Caricia (16/12/2026):** la dueña decide esperar un día más para ver si mejoran las métricas antes de hacer una versión nueva.
 - **Canva conectado y probado (16/12/2026):** la directora puede buscar diseños, subir fotos reales y crear o editar diseños en la cuenta de la dueña. No hay Brand Kit (lista vacía). Primera prueba: «Dosis Íntima · Carrusel 4/6 · Dúo Sensual» con fotos y logo reales. La dueña descarga y publica.
+
+## 16/12/2026: reel del testimonio de Caricia, versión 2
+- Métricas del día 2 (105 reproducciones, 1 s de promedio, 98.1 % de salto): el reel de prueba no mejoró. La dueña pidió la v2 con el diseño en Canva, en el estilo del carrusel.
+- V2: entra directo en «Y ya tú sabes, este jabón es el final», con el título dorado «Ese jabón es el final» desde el primer cuadro. Fondo de satín rosado con podio, los corazones reales de Caricia de Temporada en movimiento, subtítulos grandes en píldora borgoña, «Caricia de Temporada · RD$250» y «Escríbeme CARICIA». 24 s. Sin datos de la clienta.
+- Archivo: entregas/videos/2026-12-16-reel-testimonio-caricia-v2.mp4. En Canva: «Dosis Íntima · Reel testimonio Caricia v2» (DAHd5QfWvlU). Borrador: la publica la dueña, primero como reel de prueba.
