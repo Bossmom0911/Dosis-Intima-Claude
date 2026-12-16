@@ -12,14 +12,15 @@
 | Producto | Qué es | Precio |
 |---|---|---|
 | Mía | Fragancia roll-on con feromonas, aroma dulce, inspirada en Olympéa | 600 |
-| Roce Original | Aceite corporal rosado con feromonas y vitamina E, aroma dulce y suave; la dueña lo presenta como aceite afrodisíaco (16/12/2026), igual que dice la etiqueta | 450 |
+| Roce de Temporada | Aceite corporal rosado con feromonas y vitamina E, aroma dulce y suave; la dueña lo presenta como aceite afrodisíaco (16/12/2026), igual que dice la etiqueta | 450 |
 | Roce Rosa Mosqueta | Aceite corporal de rosa mosqueta con feromonas; la suplidora lo comercializa como afrodisíaco | 500 |
-| Caricia Original | Jabón corporal con feromonas y vitamina E, aroma dulce y suave | 250 |
+| Caricia de Temporada | Jabón corporal con feromonas y vitamina E, aroma dulce y suave | 250 |
 | Caricia Rosa Mosqueta | Jabón corporal de rosa mosqueta con feromonas y vitamina C (confirmado el 15/12/2026) | 300 |
 | Besos | Exfoliante labial (**sin feromonas**: confirmado el 15/12/2026) | 200 |
 
 - Los nombres «Roce Rosa Mosqueta» y «Caricia Rosa Mosqueta» son provisionales.
-- **Temporada (dato de la suplidora, 15/12/2026):** Roce Original y Caricia Original (con vitamina E) son de temporada. Desde enero de 2027 la suplidora solo tendrá la línea de rosa mosqueta. Lo que queda en inventario se vende hasta agotarse (Roce Original 9, Caricia Original 8 al 15/12).
+- **Nombres (dueña, 16/12/2026):** la línea **original** de la marca es la de **rosa mosqueta**. La línea rosada con vitamina E es la **de temporada** (Roce de Temporada y Caricia de Temporada). Antes la llamábamos «Original»; ya no se usa así. Cuando la dueña dice «el original», habla de rosa mosqueta. Con las clientas se dice «rosa mosqueta» y «el rosado de temporada».
+- **Temporada (dato de la suplidora, 15/12/2026):** Roce de Temporada y Caricia de Temporada (rosados, con vitamina E) son de temporada. Desde enero de 2027 la suplidora solo tendrá la línea de rosa mosqueta. Lo que queda en inventario se vende hasta agotarse (Roce de Temporada 9, Caricia de Temporada 8 al 15/12).
 - Todos los productos tienen feromonas menos Besos (confirmado por la dueña el 15/12/2026).
 
 ### Kits (RD$) — precios y composiciones sin cambios hasta nueva autorización
@@ -31,9 +32,9 @@
 | Tres Deseos | Mía + Roce + Caricia | 1,200 |
 | Experiencia Dosis Íntima | Mía + Roce + Caricia + Besos | 1,400 |
 
-- Los kits llevan las versiones **Original** de Roce y Caricia (confirmado por la dueña el 14/12/2026). Precios y kits definitivos: no volver a pedir confirmación salvo que ella comunique un cambio.
-- **Precio de los kits (dueña, 15/12/2026; reemplaza el +RD$50 de la aprobación 07): los kits nunca cambian de precio.** Llevan la versión Original mientras haya. Cuando se agote, pasan a llevar rosa mosqueta al mismo precio (800, 1,000, 1,200, 1,400; Dúo Besos 750), y ese día se anuncia el cambio. El costo es el mismo, así que el margen no cambia.
-- **Producto suelto:** la versión rosa mosqueta cuesta RD$50 más que la Original: Roce Rosa Mosqueta RD$500 y Caricia Rosa Mosqueta RD$300. Si piden la Original suelta y ya se agotó, se le cuenta que era de temporada, se le recomienda la rosa mosqueta con sus beneficios y se le explica la diferencia.
+- Los kits llevan las versiones **de temporada** de Roce y Caricia (confirmado por la dueña el 14/12/2026). Precios y kits definitivos: no volver a pedir confirmación salvo que ella comunique un cambio.
+- **Precio de los kits (dueña, 15/12/2026; reemplaza el +RD$50 de la aprobación 07): los kits nunca cambian de precio.** Llevan la versión de temporada mientras haya. Cuando se agote, pasan a llevar rosa mosqueta al mismo precio (800, 1,000, 1,200, 1,400; Dúo Besos 750), y ese día se anuncia el cambio. El costo es el mismo, así que el margen no cambia.
+- **Producto suelto:** la versión rosa mosqueta cuesta RD$50 más que la de temporada: Roce Rosa Mosqueta RD$500 y Caricia Rosa Mosqueta RD$300. Si piden la de temporada suelta y ya se agotó, se le cuenta que era de temporada, se le recomienda la rosa mosqueta con sus beneficios y se le explica la diferencia.
 - Un dúo propio «Ritual Rosa Mosqueta» (jabón + aceite) sigue en evaluación, sin nombre, precio ni descuento hasta que la dueña lo apruebe.
 
 ### Envíos
@@ -88,16 +89,16 @@
 - No depender de descuentos para vender.
 
 ### Costos (para márgenes)
-Costo por unidad (dado por la dueña el 15/12/2026): Mía RD$150 · Roce Original RD$150 · Roce Rosa Mosqueta RD$150 · Caricia Original RD$90 · Caricia Rosa Mosqueta RD$90 · Besos RD$50 · Muestra de Caricia RD$25 (se cuenta como producto, no como material).
+Costo por unidad (dado por la dueña el 15/12/2026): Mía RD$150 · Roce de Temporada RD$150 · Roce Rosa Mosqueta RD$150 · Caricia de Temporada RD$90 · Caricia Rosa Mosqueta RD$90 · Besos RD$50 · Muestra de Caricia RD$25 (se cuenta como producto, no como material).
 
 **Materiales (dueña, 15/12/2026):** tarjeta de agradecimiento RD$11.50 · etiqueta RD$11.50 · sticker RD$11.50 · bolsa holográfica RD$6.76.
 
 | Producto | Precio | Costo | Margen bruto (antes de empaque) |
 |---|---|---|---|
 | Mía | 600 | 150 | 450 (75 %) |
-| Roce Original | 450 | 150 | 300 (67 %) |
+| Roce de Temporada | 450 | 150 | 300 (67 %) |
 | Roce Rosa Mosqueta | 500 | 150 | 350 (70 %) |
-| Caricia Original | 250 | 90 | 160 (64 %) |
+| Caricia de Temporada | 250 | 90 | 160 (64 %) |
 | Caricia Rosa Mosqueta | 300 | 90 | 210 (70 %) |
 | Besos | 200 | 50 | 150 (75 %) |
 
@@ -114,7 +115,7 @@ Costo por unidad (dado por la dueña el 15/12/2026): Mía RD$150 · Roce Origina
 - **Productos sueltos:** el costo completo depende de lo que lleve la entrega. Ejemplo real (venta de Mía, 15/12/2026): Mía 150 + muestra de Caricia 25 + tarjeta 11.50 = **RD$186.50**, ganancia RD$413.50 (69 %).
 - **Roce cuesta RD$150 (confirmado el 15/12/2026).** La tabla original de la dueña tenía RD$50 de más en el costo de productos de Dúo Sensual, Tres Deseos y Experiencia; aquí ya está corregido.
 
-- Original y Rosa Mosqueta cuestan lo mismo: cambiar una por otra dentro de un kit no cambia el costo.
+- La versión de temporada y la de rosa mosqueta cuestan lo mismo: cambiar una por otra dentro de un kit no cambia el costo.
 - La tabla de márgenes por producto es antes de materiales. Para el costo completo se suman los materiales que lleve la entrega y la muestra de Caricia si va.
 - **Qué lleva cada pedido (dueña, 15/12/2026):**
   - todos los pedidos llevan una **tarjeta de gracias**;
@@ -154,8 +155,8 @@ Cada pieza tiene un propósito. No se publica por llenar espacio ni se habla tod
 |---|---|---|
 | REGALO | Recomendaciones para regalar | Recomendación personalizada de kit según la ocasión y el presupuesto |
 | MÍA | Información de la fragancia | Aroma, cómo se aplica (según etiqueta), precio y kits con Mía |
-| CARICIA | Información de los jabones | Diferencias Original vs Rosa Mosqueta, precios |
-| ROCE | Información de los aceites | Diferencias Original vs Rosa Mosqueta, precios |
+| CARICIA | Información de los jabones | Diferencias de temporada vs rosa mosqueta, precios |
+| ROCE | Información de los aceites | Diferencias de temporada vs rosa mosqueta, precios |
 | ROSA MOSQUETA | Nuevas variantes | Qué es, qué contiene cada una, rutina jabón + aceite |
 | RUTINA | Recomendaciones de cuidado corporal | Rutina sugerida con productos del catálogo |
 | TRES DESEOS | Información del kit | Contenido, precio y para quién es |
@@ -199,7 +200,7 @@ Las respuestas orientan, explican y facilitan la compra sin presionar. El seguim
 - **Instagram, TikTok y Facebook son el área de prueba:** contenido, comunidad y confianza, que llevan a la conversación y a la venta.
 - **Plan de Marketplace (dueña, 16/12/2026):**
   1. **Semana del 16 al 22/12:** las 6 publicaciones corren en orgánico y se miden.
-  2. **Semana del 22/12: renovación.** Se renuevan las mismas publicaciones con un texto nuevo que cuenta que la clienta puede **elegir su aceite: el rosado Original (vitamina E) o el de rosa mosqueta**, y también su jabón cuando el kit lo lleva, al mismo precio del kit.
+  2. **Semana del 22/12: renovación.** Se renuevan las mismas publicaciones con un texto nuevo que cuenta que la clienta puede **elegir su aceite: el rosado de temporada (vitamina E) o el de rosa mosqueta**, y también su jabón cuando el kit lo lleva, al mismo precio del kit.
   3. **A mitad de esa semana:** *boost* de **US$4 en total (US$1 por día durante 4 días)** solo para la publicación del **kit Experiencia Dosis Íntima (los 4 productos)**. Lo paga y lo activa la dueña.
   - **Por qué:** dar más exposición antes de que la suplidora vuelva de vacaciones (6 o 7 de enero de 2027), sumar algunas ventas y crecer de a poco.
   - **Orden de la promoción pagada:** primero Marketplace, después Instagram y Facebook, y TikTok de último.

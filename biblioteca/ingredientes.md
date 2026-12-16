@@ -13,7 +13,7 @@
 ---
 
 ## Feromonas
-**Dónde están:** Mía, Roce Original, Roce Rosa Mosqueta, Caricia Original y Caricia Rosa Mosqueta (confirmado por la dueña el 15/12/2026). **No** en Besos.
+**Dónde están:** Mía, Roce de Temporada, Roce Rosa Mosqueta, Caricia de Temporada y Caricia Rosa Mosqueta (confirmado por la dueña el 15/12/2026). **No** en Besos.
 
 **A. Evidencia general**
 - En humanos, la existencia de feromonas sexuales sigue en debate. Las moléculas más estudiadas (androstadienona y estratetraenol) no se identificaron con el método estándar de bioensayo, y revisiones críticas consideran débil la evidencia ([Wyatt, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4375873); [Wyatt, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7209928)).
@@ -75,7 +75,7 @@
 ---
 
 ## Vitamina E (tocoferol y derivados)
-**Dónde está:** Roce Original y Caricia Original (y de forma natural en el aceite de rosa mosqueta).
+**Dónde está:** Roce de Temporada y Caricia de Temporada (y de forma natural en el aceite de rosa mosqueta).
 
 **A. Evidencia general**
 - Es antioxidante y emoliente; en cosmética también protege los aceites de la oxidación. Se potencia con la vitamina C ([vitaminas C y E](https://pubmed.ncbi.nlm.nih.gov/18045356/); [Instituto Linus Pauling](https://lpi.oregonstate.edu/mic/health-disease/skin-health/vitamin-E)).

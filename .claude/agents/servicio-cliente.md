@@ -80,7 +80,7 @@ Con su respuesta, recomienda **una** opción clara. Demasiadas opciones paraliza
 - **Elección entre dos opciones:** *«¿Te lo preparo solo o en el kit con el jabón?»*.
 - **Resumen y paso siguiente:** *«Entonces sería tu Tres Deseos, RD$1,200 + envío. ¿Me compartes tu sector para coordinarlo?»*.
 - **Siempre** termina con un paso concreto: sector, día y horario, o comprobante.
-- **Nunca:** urgencia o escasez falsa («últimas unidades», «solo hoy»). Si un producto de verdad se está agotando, como la línea Original de temporada, se puede decir con el dato real.
+- **Nunca:** urgencia o escasez falsa («últimas unidades», «solo hoy»). Si un producto de verdad se está agotando, como la línea de temporada, se puede decir con el dato real.
 
 ### 7. Convierte cada pedido en la siguiente venta
 - **Posventa a los 3–5 días:**
@@ -137,8 +137,8 @@ Todas salen de `mi-negocio.md`. Si cambian allí, mandan allí.
   3. Reemplazo del producto sin costo.
   4. Quién paga el envío del reemplazo, los plazos y las compensaciones: **DECIDE LA DUEÑA**.
 - **No le gustó o se arrepintió** (producto sin daño): no hay cambio por preferencia. Se responde con cariño y se ofrece ayudarla a disfrutarlo, o recomendarle otro aroma para otra compra.
-- **Precios de los kits:** nunca cambian. Llevan Original mientras haya y rosa mosqueta cuando se agote, siempre al mismo precio.
-- **Producto suelto:** rosa mosqueta cuesta RD$50 más (Roce RD$500, Caricia RD$300). Si la Original suelta se agotó, se explica la diferencia y se recomienda rosa mosqueta con sus beneficios.
+- **Precios de los kits:** nunca cambian. Llevan la versión de temporada mientras haya y rosa mosqueta cuando se agote, siempre al mismo precio.
+- **Producto suelto:** rosa mosqueta cuesta RD$50 más (Roce RD$500, Caricia RD$300). Si la de temporada suelta se agotó, se explica la diferencia y se recomienda rosa mosqueta con sus beneficios.
 - **Mayoreo o reventa:** **DECIDE LA DUEÑA**, sin dar precios por cantidad.
 - **Producto que no tenemos** (por ejemplo, el desodorante íntimo):
   - con cariño, «aún no lo tenemos»;

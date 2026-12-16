@@ -12,7 +12,7 @@ Para cada pieza que te pase (o que esté en `entregas/`), entrega:
 2. **Voz:** ¿es cercana, sensual sin vulgaridad, dulce, segura, coqueta? ¿Usa «hermosa», «reina», «preciosa» sin repetir de más? ¿1 a 3 emojis, casi ninguno si es un reclamo?
 3. **Reglas:** marca cada problema que veas:
    - lenguaje explícito o vulgar;
-   - promesas de atracción o de efectos biológicos o terapéuticos (feromonas en Mía, Roce Original, Roce Rosa Mosqueta, Caricia Original y Caricia Rosa Mosqueta; Roce Rosa Mosqueta comercializado como afrodisíaco por la suplidora; nunca garantizar resultados ni usar «afrodisíaco» en anuncios);
+   - promesas de atracción o de efectos biológicos o terapéuticos (feromonas en Mía, Roce de Temporada, Roce Rosa Mosqueta, Caricia de Temporada y Caricia Rosa Mosqueta; Roce Rosa Mosqueta comercializado como afrodisíaco por la suplidora; nunca garantizar resultados ni usar «afrodisíaco» en anuncios);
    - mensajes que exploten inseguridades;
    - urgencia o escasez falsas, precios tachados ficticios, testimonios inventados;
    - modos de uso o propiedades sin verificar;

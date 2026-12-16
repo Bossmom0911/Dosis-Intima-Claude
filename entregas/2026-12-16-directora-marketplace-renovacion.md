@@ -13,7 +13,7 @@ Todo es borrador. Renovar, pagar y activar lo hace la dueña.
 | Dom 27/12 | Anotas los números del boost. |
 
 ## Qué cambia en la renovación (y por qué)
-1. **Elegir versión:** aceite y jabón Original (rosado, con vitamina E, mientras haya) o de rosa mosqueta, **al mismo precio del kit**. Así el ahorro en rosa mosqueta es mayor, y es real: se compara con el precio suelto de rosa mosqueta (Roce RD$500, Caricia RD$300).
+1. **Elegir versión:** aceite y jabón rosados de temporada (con vitamina E, mientras haya) o de rosa mosqueta, **al mismo precio del kit**. Así el ahorro en rosa mosqueta es mayor, y es real: se compara con el precio suelto de rosa mosqueta (Roce RD$500, Caricia RD$300).
 2. **Envíos actualizados:**
    - Santo Domingo: el envío se paga por adelantado para confirmar el pedido, y el producto contra entrega.
    - Provincias: RD$250 por Vimenpaq, con el pago por adelantado.
@@ -22,7 +22,7 @@ Todo es borrador. Renovar, pagar y activar lo hace la dueña.
 5. **Publicación con boost (Experiencia):** como es un anuncio pagado, sigue las reglas de anuncios: sin «afrodisíaco», sin «inspirada en Olympéa» y sin promesas. Las otras 5 son orgánicas y mantienen tu lenguaje.
 6. **Lo que se queda igual:** tu primera línea con 🤍, el «Por separado… Te ahorras», «Producto nuevo», 📍 Santo Domingo Este, la pregunta del sector y el IG.
 
-**Antes de renovar, revisa el stock de la línea Original.** Si ya se agotó, se quita la opción del rosado.
+**Antes de renovar, revisa el stock de la línea de temporada.** Si ya se agotó, se quita la opción del rosado.
 
 ---
 
@@ -33,9 +33,9 @@ Todo es borrador. Renovar, pagar y activar lo hace la dueña.
 >
 > El Kit Experiencia trae los 4: Mía, nuestra fragancia roll-on con feromonas de aroma dulce y suave; Roce, nuestro aceite corporal; Caricia, nuestro jabón en forma de corazón; y Besos, nuestro exfoliante labial para unos labios suaves.
 >
-> ✨ Ahora eliges tu versión: aceite y jabón Original (rosados, con vitamina E) o de rosa mosqueta (el jabón con vitamina C). Mismo precio del kit.
+> ✨ Ahora eliges tu versión: aceite y jabón rosados de temporada (con vitamina E) o de rosa mosqueta (el jabón con vitamina C). Mismo precio del kit.
 >
-> Por separado: RD$1,500 en Original o RD$1,600 en rosa mosqueta. En kit: RD$1,400. Te ahorras hasta RD$200.
+> Por separado: RD$1,500 en la versión de temporada o RD$1,600 en rosa mosqueta. En kit: RD$1,400. Te ahorras hasta RD$200.
 >
 > Producto nuevo.
 > 📍 Santo Domingo Este.
@@ -49,9 +49,9 @@ Todo es borrador. Renovar, pagar y activar lo hace la dueña.
 >
 > ¿Quieres consentirte completa? El Kit Tres Deseos trae Mía, nuestra feromona en roll-on de aroma dulce y suave, más Roce, nuestro aceite afrodisíaco, más Caricia, nuestro jabón en forma de corazón.
 >
-> ✨ Elige tu versión: Original rosado con vitamina E (mientras haya) o rosa mosqueta. Mismo precio.
+> ✨ Elige tu versión: rosado de temporada con vitamina E (mientras haya) o rosa mosqueta. Mismo precio.
 >
-> Por separado: RD$1,300 en Original o RD$1,400 en rosa mosqueta. En kit: RD$1,200. Te ahorras hasta RD$200.
+> Por separado: RD$1,300 en la versión de temporada o RD$1,400 en rosa mosqueta. En kit: RD$1,200. Te ahorras hasta RD$200.
 >
 > Producto nuevo.
 > 📍 Santo Domingo Este.
@@ -65,7 +65,7 @@ Todo es borrador. Renovar, pagar y activar lo hace la dueña.
 >
 > ¿Quieres un dúo para consentirte? El Dúo Sensual trae Mía, nuestra feromona en roll-on de aroma dulce y suave, más Roce, nuestro aceite afrodisíaco.
 >
-> ✨ Elige tu aceite: el rosado Original con vitamina E (mientras haya) o el de rosa mosqueta. Mismo precio.
+> ✨ Elige tu aceite: el rosado de temporada con vitamina E (mientras haya) o el de rosa mosqueta. Mismo precio.
 >
 > Por separado: RD$1,050 con el rosado o RD$1,100 con rosa mosqueta. En dúo: RD$1,000. Te ahorras hasta RD$100.
 >
@@ -83,9 +83,9 @@ Todo es borrador. Renovar, pagar y activar lo hace la dueña.
 >
 > ¿Quieres un combo suave y listo para regalarte o regalar? El Kit Piel de Tentación trae Mía, nuestra feromona en roll-on de aroma dulce y suave, más Caricia, nuestro jabón en forma de corazón.
 >
-> ✨ Elige tu jabón: Original rosado con vitamina E (mientras haya) o de rosa mosqueta con vitamina C. Mismo precio.
+> ✨ Elige tu jabón: rosado de temporada con vitamina E (mientras haya) o de rosa mosqueta con vitamina C. Mismo precio.
 >
-> Por separado: RD$850 en Original o RD$900 en rosa mosqueta. En kit: RD$800. Te ahorras hasta RD$100.
+> Por separado: RD$850 en la versión de temporada o RD$900 en rosa mosqueta. En kit: RD$800. Te ahorras hasta RD$100.
 >
 > Producto nuevo.
 > 📍 Santo Domingo Este.

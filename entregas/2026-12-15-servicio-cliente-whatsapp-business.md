@@ -18,7 +18,7 @@ Lo que va entre corchetes se completa en cada caso.
 
 | Atajo | Texto |
 |---|---|
-| /precios | Te comparto los precios, reina 💗 Mía (fragancia con feromonas) RD$600 · Roce aceite corporal: Original RD$450, Rosa Mosqueta RD$500 · Caricia jabón corporal: Original RD$250, Rosa Mosqueta RD$300 · Besos exfoliante labial RD$200. ¿Te cuento de los kits? ✨ |
+| /precios | Te comparto los precios, reina 💗 Mía (fragancia con feromonas) RD$600 · Roce aceite corporal: rosado de temporada RD$450, Rosa Mosqueta RD$500 · Caricia jabón corporal: de temporada RD$250, Rosa Mosqueta RD$300 · Besos exfoliante labial RD$200. ¿Te cuento de los kits? ✨ |
 | /kits | Nuestros kits 💗 Dúo Besos (Mía + Besos) RD$750 · Piel de Tentación (Mía + Caricia) RD$800 · Dúo Sensual (Mía + Roce) RD$1,000 · Tres Deseos (Mía + Roce + Caricia) RD$1,200 · Experiencia Dosis Íntima (los 4) RD$1,400. ¿Es para ti o para regalar? ✨ |
 | /sector | ¡Perfecto, hermosa! Dame un momentico para coordinar tu envío con la mensajería y te confirmo el total 💗 |
 | /totalsd | Tu pedido: [productos] RD$[precio] + envío a [sector] RD$[envío confirmado] = RD$[total]. Para confirmarlo, solo necesito el envío por adelantado (RD$[envío]) por transferencia: [datos]. El producto lo pagas cuando lo recibas 💗 ¿Qué día y en qué horario te queda mejor? |
