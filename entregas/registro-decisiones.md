@@ -282,7 +282,7 @@
 - La dueña pidió no sobrecargarla de información: cada cosa se prepara y se le muestra cuando llega su momento, no por adelantado. Los guiones por palabra clave quedan para cuando hagan falta.
 
 ## 16/12/2026 · Identificación de las fotos de la azotea
-- Roce Original es el frasco de tapa blanca: aceite rosado con feromonas y vitamina E. También se presenta como afrodisíaco, sin garantizar efectos. El frasquito rojo de tapa rosada es otro producto [por confirmar].
+- Roce Original es el frasco de tapa blanca: aceite rosado con feromonas y vitamina E. También se presenta como afrodisíaco, sin garantizar efectos. El frasquito rojo de tapa rosada también es Roce de Temporada, el aceite afrodisíaco con vitamina E (confirmado el 16/12).
 - Roce Rosa Mosqueta se muestra con etiqueta y sin ella para que la clienta vea el aceite.
 - El frasco con capullos de rosa y gotero negro es Roce Rosa Mosqueta (feromonas).
 - La barra rosada es Caricia Rosa Mosqueta (feromonas, rosa mosqueta, vitamina C).
