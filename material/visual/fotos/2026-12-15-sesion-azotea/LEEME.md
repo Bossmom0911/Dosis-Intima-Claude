@@ -4,8 +4,8 @@ Luz de atardecer sobre un muro de concreto. Sirven como **referencia y para reco
 
 | Archivo | Qué se ve (identificado por la dueña el 16/12/2026) |
 |---|---|
-| 01 | Frasquito con tapa rosada y líquido rosado: según la dueña, el aceite afrodisíaco con vitamina E (Roce Original). [Confirmar si es otra presentación de Roce Original] |
-| 02 | Roce Original con etiqueta de la marca («Aceite afrodisíaco · Roce»), gotero blanco |
+| 01 | Frasquito rojo con tapa rosada: es un producto distinto de Roce Original (dueña, 16/12). [La dueña confirma qué es] |
+| 02 | Roce Original: tapa blanca, aceite rosado con feromonas y vitamina E, con etiqueta de la marca |
 | 03 | Roce Rosa Mosqueta sin etiqueta: gotero negro, capullos de rosa, con feromonas |
 | 04 | Roce Rosa Mosqueta sin etiqueta + Roce Original con etiqueta |
 | 05 | Roce Rosa Mosqueta con etiqueta (gotero dorado) + frasquito de 01 |
@@ -13,3 +13,5 @@ Luz de atardecer sobre un muro de concreto. Sirven como **referencia y para reco
 | 07 | Roce Rosa Mosqueta con etiqueta (gotero dorado) + Roce Rosa Mosqueta sin etiqueta (gotero negro) |
 | 08 | Roce Rosa Mosqueta con etiqueta, Roce Rosa Mosqueta sin etiqueta y Roce Original |
 | 09 | Roce Rosa Mosqueta con etiqueta + frasquito de 01 + Caricia Rosa Mosqueta (barra rosada: feromonas, rosa mosqueta y vitamina C) |
+
+**Roce Rosa Mosqueta con y sin etiqueta (dueña, 16/12):** es el mismo aceite, con pétalos de rosa roja dentro; solo cambia la tapa (dorada con etiqueta, negra sin etiqueta). Se muestran los dos para que la clienta vea el aceite con etiqueta y sin ella.
