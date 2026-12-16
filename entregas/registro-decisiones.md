@@ -261,3 +261,10 @@
 - La dueña dio el costo completo de cada kit (productos + materiales) y el de cada material: tarjeta, etiqueta y sticker RD$11.50 cada uno; bolsa holográfica RD$6.76; muestra de Caricia RD$25, que se cuenta como producto. Quedó en mi-negocio.md con la ganancia y el margen de cada kit.
 - Por confirmar: en su tabla, los kits con Roce suman RD$50 más de productos que con el costo de Roce de RD$150.
 - Corrección: la dueña confirmó que Roce cuesta RD$150. El costo de productos de Dúo Sensual queda en 300, el de Tres Deseos en 390 y el de Experiencia en 440 (en su tabla había RD$50 de más).
+
+## 16/12/2026: modos de uso dados por la dueña
+- **Caricia:** en el baño, como cualquier jabón.
+- **Roce:** después del baño, sobre la piel.
+- **Mía:** en los puntos de calor (cuello, detrás de las orejas, escote, muñecas, detrás de las rodillas). Que ella también se la pone en la entrepierna se dice solo en conversación privada y como su experiencia, nunca en contenido público.
+- **Besos:** dos noches por semana; labios húmedos, frotar 30 s, retirar e hidratar. Falta el último paso (el mensaje quedó cortado).
+- Quedó en biblioteca/productos.md.

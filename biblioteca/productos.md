@@ -7,12 +7,13 @@
 ## Mía · fragancia roll-on con feromonas
 - **Confirmado:** fragancia roll-on, aroma dulce, con feromonas, inspirada en Olympéa (la dueña confirmó el 15/12/2026 que se dice en conversaciones y en orgánico; en anuncios pagados, solo con su aprobación).
 - **Rol:** producto de atracción comercial.
-- **Pendiente:** [notas olfativas según la suplidora] · [duración en la piel] · [modo de uso según la etiqueta] · [mililitros].
+- **Modo de uso (dado por la dueña el 16/12/2026):** se aplica en los puntos de calor del cuerpo: cuello, detrás de las orejas, escote, muñecas y detrás de las rodillas. La dueña cuenta que ella también se la pone en la entrepierna. Eso se dice solo en conversación privada y como experiencia suya; no va en publicaciones ni anuncios por las normas de contenido adulto.
+- **Pendiente:** [notas olfativas según la suplidora] · [duración en la piel] · [mililitros].
 - **Argumentos posibles:** formato práctico para la cartera, el ritual de aplicarla, el aroma dulce y la curiosidad por las feromonas (ver `ingredientes.md`).
 
 ### Argumentos de venta
 - **Un aroma dulce que se queda contigo:** una fragancia dulce para sentirte arreglada y oler rico, sea un día cualquiera o una noche especial.
-- **El ritual del roll-on:** un gesto pequeño y tuyo; la aplicas con calma en los puntos que tú elijas [modo de uso según la etiqueta].
+- **El ritual del roll-on:** un gesto pequeño y tuyo; la aplicas con calma en tus puntos de calor: cuello, detrás de las orejas, escote y muñecas.
 - **Te acompaña en la cartera:** el formato roll-on es práctico para llevarla contigo y retocarte cuando quieras [mililitros por confirmar].
 - **Con feromonas, para las curiosas:** parte de su encanto es la curiosidad por las feromonas y el ritual de ponértela; te contamos con honestidad qué son y qué dice la ciencia (`ingredientes.md`, columna C).
 - **Para quién es:** para la mujer que disfruta oler bien y darse un gusto, y un regalo con intención para quien quiere sorprender a una mujer especial.
@@ -21,7 +22,8 @@
 - **Confirmado:** aceite corporal **rosado**, feromonas, vitamina E, aroma dulce y suave (color confirmado por la dueña el 15/12/2026).
 - **De temporada (suplidora, 15/12/2026):** desde enero de 2027 no habrá reposición; se vende lo que queda (9 al 15/12). Costo RD$150.
 - **Rol:** experiencia sensorial.
-- **Pendiente:** [aceite base] · [modo de uso] · [mililitros].
+- **Modo de uso (dado por la dueña el 16/12/2026):** después del baño, sobre la piel.
+- **Pendiente:** [aceite base] · [mililitros].
 
 ### Argumentos de venta
 - **Aroma dulce y suave sobre tu piel:** un aceite que perfuma con delicadeza, para disfrutar cómo hueles después del baño.
@@ -35,7 +37,8 @@
 - **Confirmado:** aceite de rosa mosqueta con feromonas. La suplidora lo comercializa como afrodisíaco. Nombre provisional.
 - **Diferencia con el Original:** el aceite de rosa mosqueta (omega 3 y 6, ver `ingredientes.md`). [Aroma, textura y velocidad de absorción frente al Original: por confirmar en mano].
 - **Por qué cuesta RD$50 más:** solo con características verificadas (el ingrediente rosa mosqueta, [textura], [aroma]). Nunca diciendo que el Original es «menos».
-- **Pendiente:** [porcentaje de rosa mosqueta] · [modo de uso] · [mililitros].
+- **Modo de uso (dado por la dueña el 16/12/2026):** después del baño, sobre la piel.
+- **Pendiente:** [porcentaje de rosa mosqueta] · [mililitros].
 
 ### Argumentos de venta
 - **Rosa mosqueta en un aceite que se queda en tu piel:** un aceite vegetal rico en omega 3 y 6, en el formato donde el ingrediente se queda más tiempo contigo (`ingredientes.md`, rosa mosqueta, columnas B y C).
@@ -52,7 +55,8 @@
 - **De temporada (suplidora, 15/12/2026):** desde enero de 2027 no habrá reposición; se vende lo que queda (8 al 15/12). Costo RD$90.
 - **Modelo:** forma de corazón, en **dos diseños**: uno con un corazón interior y otro con una rosa en relieve (video real del 15/12/2026). La dueña lo llama «Caricia de corazón». Es distinto de Caricia Rosa Mosqueta en forma y en ingredientes.
 - **Rol:** producto de descubrimiento y entrada a la marca.
-- **Pendiente:** [tipo de jabón (barra o líquido)] · [peso o mililitros] · [modo de uso].
+- **Modo de uso (dado por la dueña el 16/12/2026):** en el baño, como cualquier jabón.
+- **Pendiente:** [tipo de jabón (barra o líquido)] · [peso o mililitros].
 
 ### Argumentos de venta
 - **La puerta de entrada a la marca:** una forma sencilla de conocer Dosis Íntima y empezar tu ritual desde el baño.
@@ -67,7 +71,8 @@
 - **Modelo:** cuadrado y rosado (confirmado por la dueña el 15/12/2026), distinto del corazón de la Original.
 - **Diferencia con el Original:** las dos tienen feromonas; esta lleva rosa mosqueta y vitamina C en lugar de vitamina E. [Aroma y espuma: por confirmar en mano].
 - **Por qué cuesta RD$50 más:** solo con lo verificado. Como se enjuaga, no se prometen efectos de la vitamina C (ver `ingredientes.md`).
-- **Pendiente:** [tipo] · [peso] · [modo de uso].
+- **Modo de uso (dado por la dueña el 16/12/2026):** en el baño, como cualquier jabón.
+- **Pendiente:** [tipo] · [peso].
 
 ### Argumentos de venta
 - **Un baño que se siente fresco:** jabón de rosa mosqueta con vitamina C para empezar tu día o tu noche con una sensación limpia (`ingredientes.md`, vitamina C, columna C).
@@ -87,11 +92,16 @@
 
 ## Besos · exfoliante labial
 - **Confirmado:** exfoliante (scrub) labial. **Sin feromonas** (confirmado por la dueña el 15/12/2026).
-- **Pendiente:** [ingredientes] · [modo de uso y frecuencia según la etiqueta]. Una publicación anterior de Facebook decía «hidratar» y daba una frecuencia de uso sin verificar: no se repite hasta confirmarlo.
+- **Modo de uso (dado por la dueña el 16/12/2026):** dos veces por semana, de noche.
+  1. Se mojan los labios.
+  2. Se aplica el scrub y se frota con suavidad unos 30 segundos.
+  3. Se retira.
+  4. Se aplica un hidratante labial. [La dueña completa el último paso: el mensaje quedó cortado en «luego de…».]
+- **Pendiente:** [ingredientes].
 
 ### Argumentos de venta
 - **Un mimo para tus labios:** un exfoliante labial para regalarte un pequeño momento de cuidado.
-- **El ritual antes de tu labial:** un gesto rápido para preparar tus labios [modo de uso y frecuencia según la etiqueta].
+- **El ritual antes de tu labial:** un gesto rápido, dos noches por semana, para que tus labios queden suavecitos antes de hidratarlos.
 - **Un detalle coqueto para regalar:** pequeño, bonito y fácil de sumar a un regalo; también va con Mía en un kit existente (ver `mi-negocio.md`).
 - **Para quién es:** para la mujer que disfruta los detalles de su rutina de belleza [textura y sabor o aroma por confirmar en mano].
 - Recordatorio: no tiene feromonas; no se dice «hidrata» ni se da frecuencia hasta confirmarlo.
