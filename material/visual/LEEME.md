@@ -47,3 +47,15 @@ Antes de usar cualquier foto de la sesión, el equipo corrige el fondo. Primero 
 **Fondo, versión 3 (dueña, 16/12/2026):** la dueña envió el fondo de su carrusel (satín rosado claro, velos de tela, flor y destellos dorados): `referencias/2026-12-16-fondo-carrusel-satin-dorado.png`. **Este es el fondo por defecto** para las fotos de producto. Encima va el podio rosado con borde dorado, que se tomó del fondo anterior, y dos lirios pequeños a los lados. La mitad de arriba queda libre para el logo y el título, como en el carrusel. El fondo de la versión 2 queda solo como respaldo.
 
 **Alta resolución (dueña, 16/12/2026: «Mejora calidad y resolución»):** las composiciones de producto ahora salen en **2160×2700** (4:5, el doble que antes). El fondo, el podio y los lirios se ampliaron con un modelo gratuito de superresolución (EDSR, local, sin costo). A los productos se les dio un ajuste suave de contraste, color, brillo y nitidez, sin tocar etiquetas, tapas ni proporciones. Las fotos de Temporada (11, 13, 14) se ampliaron al doble: están en `fotos/sesion-2026-12-16/recortes/alta-resolucion/`.
+
+## ESTÁNDAR DE DISEÑO (dueña, 16/12/2026): «No cambies nada, así es que deben verse»
+Referencia obligatoria: `referencias/2026-12-16-estandar-diseno-duo-sensual.png`, hecha por la dueña con ChatGPT. Toda pieza de producto sigue este modelo:
+- Fondo de satín rosado claro, con luz suave y sin elementos de plantilla.
+- Logo real en círculo, arriba al centro.
+- Título grande en dorado, en letra script elegante, con brillo.
+- Divisor: líneas doradas finas con un corazón al centro, y debajo el subtítulo (los productos) en rosa oscuro o borgoña.
+- Productos grandes y nítidos, con sus etiquetas fieles, sobre un podio rosado con borde dorado.
+- A un lado, tres beneficios con íconos de línea dorada en círculos y separadores dorados (solo beneficios aprobados en `biblioteca/`).
+- Precio en un botón rosa oscuro con texto blanco, con líneas doradas a los lados.
+- Pie de página: «Dosis Íntima · Una esencia deja huella».
+En este estándar, los acentos en rosa oscuro o borgoña (subtítulo, botón y pie de página) están aprobados por la dueña.
