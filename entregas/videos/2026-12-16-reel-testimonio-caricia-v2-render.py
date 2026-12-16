@@ -3,7 +3,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 D='/tmp/claude-0/s/309678713591/scratchpad/'
 W,H,FPS=1080,1920,25
 DUR=24.2
-GOLD=(183,154,96); BORD=(101,47,64); CREAM=(255,248,246)
+GOLD=(183,154,96); BORD=(150,110,178); ROSE=(201,130,148); CREAM=(255,248,246)
 # background
 bg=Image.open('/home/user/dosis-intima-claude/material/visual/referencias/2026-12-15-fondo-podio-satin-lirios.png').convert('RGB')
 s=H/bg.height; bg=bg.resize((round(bg.width*s),H),Image.LANCZOS)
@@ -24,7 +24,7 @@ def degreen(c):
 hc=degreen(Image.open(D+'v2/hearts-cut.png').convert('RGBA'))
 hw=600; hc=hc.resize((hw,round(hc.height*hw/hc.width)),Image.LANCZOS)
 # soft shadow
-sh=Image.new('RGBA',(W,H)); sd=ImageDraw.Draw(sh); sd.ellipse((300,1235,780,1300),fill=(120,60,70,90)); sh=sh.filter(ImageFilter.GaussianBlur(22))
+sh=Image.new('RGBA',(W,H)); sd=ImageDraw.Draw(sh); sd.ellipse((300,1235,780,1300),fill=(170,110,130,90)); sh=sh.filter(ImageFilter.GaussianBlur(22))
 logo=Image.open(D+'fix/canva-logo.png').convert('RGBA').resize((170,170),Image.LANCZOS)
 F=lambda f,n: ImageFont.truetype(D+'v1/'+f,n)
 fT=F('pfi.ttf',96); fS=F('pfi.ttf',46); fSm=F('mont.ttf',30); fSub=F('mont.ttf',58); fC=F('mont.ttf',40); fP=F('pf.ttf',44)
@@ -38,7 +38,7 @@ gl=Image.new('RGBA',(W,H)); gd=ImageDraw.Draw(gl)
 for yy,tt,ff_ in ((262,'Ese jabón es el final',fT),(390,'Así lo cuenta una clienta',fS)):
     ww=gd.textlength(tt,font=ff_); gd.text(((W-ww)/2,yy),tt,font=ff_,fill=(255,250,248,255),stroke_width=10,stroke_fill=(255,250,248,255))
 static.alpha_composite(gl.filter(ImageFilter.GaussianBlur(14))); d=ImageDraw.Draw(static)
-ctext(d,262,'Ese jabón es el final',fT,(160,128,70),shadow=(101,47,64,90))
+ctext(d,262,'Ese jabón es el final',fT,(160,128,70),shadow=(201,130,148,110))
 ctext(d,390,'Así lo cuenta una clienta',fS,BORD)
 # bottom: product + CTA button
 ctext(d,1585,'Caricia de Temporada · RD$250',fP,BORD)
@@ -74,8 +74,8 @@ for i in range(N):
             lines=wrap(d,txt); lh=74; top=1395-(len(lines)-1)*lh/2
             mw=max(d.textlength(l,font=fSub) for l in lines)+70
             ov=Image.new('RGBA',(W,H)); od=ImageDraw.Draw(ov)
-            od.rounded_rectangle(((W-mw)/2,top-18,(W+mw)/2,top+lh*len(lines)+4),radius=30,fill=BORD+(225,))
+            od.rounded_rectangle(((W-mw)/2,top-18,(W+mw)/2,top+lh*len(lines)+4),radius=30,fill=ROSE+(235,))
             fr.alpha_composite(ov); d=ImageDraw.Draw(fr)
-            for k,l in enumerate(lines): ctext(d,top+k*lh,l,fSub,CREAM)
+            for k,l in enumerate(lines): ctext(d,top+k*lh,l,fSub,(255,255,255),shadow=(150,80,100,120))
     ff.stdin.write(fr.convert('RGB').tobytes())
 ff.stdin.close(); ff.wait()
