@@ -299,3 +299,5 @@
 - Regla (dueña, 16/12/2026): en Instagram solo se pueden usar 5 hashtags por publicación. Anotado en mi-negocio.md.
 - Publicado (16/12/2026): el reel v2 del testimonio de Caricia está en prueba en Instagram y en Facebook. Métricas a revisar el 17 o el 18/12.
 - Regla (dueña, 16/12/2026): la dueña hará una sesión de fotos de producto. Antes de usar las fotos, el equipo corrige los fondos al estándar de satín rosado. Detalle en material/visual/LEEME.md.
+
+- **Flujo de imágenes (dueña, 16/12/2026):** «Yo lo hago en mi app de Gemini y tú corriges». La dueña genera los diseños en su app de Gemini y me los envía. La directora los corrige: cambia los envases que Gemini haya deformado por los recortes reales (`fotos/sesion-2026-12-16/recortes/`), revisa textos, precios, reglas de la marca y normas de Meta y TikTok, y entrega la versión final en alta resolución. El fondo de referencia es `referencias/2026-12-16-fondo-carrusel-satin-dorado.png`.
