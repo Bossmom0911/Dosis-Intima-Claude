@@ -1,0 +1,2 @@
+# Carrusel «Guía para regalar con intención» (hecho por la dueña, agendado en IG el 16/12/2026 a las 8:30)
+6 láminas: portada, Dúo Besos 750, Piel de Tentación 800, Dúo Sensual 1,000, Tres Deseos 1,200, Experiencia 1,400. Cumple el estándar visual (satín rosado, podio con borde dorado, lirios, títulos dorados en serif itálica). Nota: las etiquetas pequeñas generadas con IA tienen letras deformadas; para la próxima, montar las etiquetas reales.
