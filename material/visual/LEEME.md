@@ -38,3 +38,6 @@ Es un video de 24 s. Muestra la nota de voz de la clienta y su permiso: «¿Pode
 | aceite-gotero-dorado-sin-etiqueta-mano.jpg | Frasco de aceite dorado con pétalos secos y gotero dorado y blanco, **sin etiqueta**: Roce Rosa Mosqueta (mismo aceite, otra tapa) |
 
 Son fotos con luz interior, fondo de pared y piso, y un cojín rojo de peluche a un lado. Sirven como foto de producto real dentro de un marco tipo Polaroid sobre fondo de satín, no como fondo principal. La dueña decidió presentarlos como opción disponible (15/12/2026), aunque no tengan etiqueta; los dos son Roce Rosa Mosqueta, confirmado.
+
+## Fotos de la sesión de producto (regla de la dueña, 16/12/2026)
+Antes de usar cualquier foto de la sesión, el equipo corrige el fondo. Primero se recorta el producto real, sin tocar el envase, la etiqueta, la tapa ni las proporciones. Luego se pone sobre el fondo del estándar visual: satín rosado, podio con borde dorado y lirios, sin concreto ni cielo. Por último se le da la sombra de contacto y la luz del fondo. La foto original queda guardada en `fotos/sesion-AAAA-MM-DD/originales/` y la corregida en `fotos/sesion-AAAA-MM-DD/fondo-corregido/`. Antes de entregarla se revisa contra el «Control de calidad» de mi-negocio.md: sin bordes raros, sin reflejos verdes, sin producto flotando y con la etiqueta legible. La que no pase el control no se usa.

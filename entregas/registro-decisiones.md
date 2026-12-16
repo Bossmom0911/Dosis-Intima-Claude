@@ -298,3 +298,4 @@
 - Aprobado por la dueña (16/12/2026): «Me gustó la versión 2». Se toma como aprobada la versión en rosa y lila (entregas/videos/2026-12-16-reel-testimonio-caricia-v2.mp4). Va primero como reel de prueba; si retiene mejor, pasa al feed.
 - Regla (dueña, 16/12/2026): en Instagram solo se pueden usar 5 hashtags por publicación. Anotado en mi-negocio.md.
 - Publicado (16/12/2026): el reel v2 del testimonio de Caricia está en prueba en Instagram y en Facebook. Métricas a revisar el 17 o el 18/12.
+- Regla (dueña, 16/12/2026): la dueña hará una sesión de fotos de producto. Antes de usar las fotos, el equipo corrige los fondos al estándar de satín rosado. Detalle en material/visual/LEEME.md.
