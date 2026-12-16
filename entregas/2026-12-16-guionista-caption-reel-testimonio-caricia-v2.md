@@ -13,7 +13,7 @@ Un momento para ti, cada vez que te bañas.
 
 Escríbeme CARICIA y te comparto los detalles 💋
 
-#DosisIntimaRD #jaboncorporal #feromonas #vitaminaE #cuidadofemenino #autocuidado #SantoDomingo #RepublicaDominicana
+#DosisIntimaRD #jaboncorporal #feromonas #autocuidado #RepublicaDominicana
 
 ## Texto de portada (si Instagram la pide)
 Ese jabón es el final

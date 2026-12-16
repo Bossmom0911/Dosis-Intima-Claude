@@ -296,3 +296,4 @@
 - Archivo: entregas/videos/2026-12-16-reel-testimonio-caricia-v2.mp4. En Canva: «Dosis Íntima · Reel testimonio Caricia v2» (DAHd5QfWvlU). Borrador: la publica la dueña, primero como reel de prueba.
 - Ajuste pedido por la dueña (16/12/2026): «No me gusta el borgoña, solo rosa o lilac». En el reel v2, la píldora de subtítulos pasó a rosa y el botón y los textos pequeños a lila. El archivo y el diseño de Canva quedaron actualizados. Pendiente: confirmar si quita el borgoña de toda la identidad visual (hoy está en mi-negocio.md).
 - Aprobado por la dueña (16/12/2026): «Me gustó la versión 2». Se toma como aprobada la versión en rosa y lila (entregas/videos/2026-12-16-reel-testimonio-caricia-v2.mp4). Va primero como reel de prueba; si retiene mejor, pasa al feed.
+- Regla (dueña, 16/12/2026): en Instagram solo se pueden usar 5 hashtags por publicación. Anotado en mi-negocio.md.
