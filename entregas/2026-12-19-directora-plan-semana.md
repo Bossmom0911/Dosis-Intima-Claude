@@ -44,3 +44,8 @@ Las historias que dicen «Diseñar» se arman con el estándar aprobado (`materi
   - Usan la fecha de Navidad que ya estaba aprobada.
   - Dicen «aceite con feromonas y rosa mosqueta», sin prometer atracción.
 - En TikTok, la palabra «afrodisíaco» que aparece en el reel puede tener una revisión más estricta.
+
+## Aprendizaje del cierre del 20/12 (para el plan del sábado 26)
+- **Mejor pieza:** TikTok del 19/12, testimonio con voz real y humor (3.5 s de promedio). Repetir el formato con los testimonios autorizados.
+- **Peor pieza:** el primer reel de prueba de Caricia en Instagram (1 s de promedio y 98.1 % de salto). El producto y la frase más fuerte van en el primer segundo.
+- **Cambio único:** un video de TikTok al día, usando los que ya están en el panel. Detalle en `entregas/2026-12-20-analista-semana.md`.
